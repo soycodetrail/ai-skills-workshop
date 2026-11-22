@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T14:36:10.154Z",
+  "updatedAt": "2026-11-22T18:20:49.902Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -10551,6 +10551,91 @@
       "bg": "",
       "tool": "video",
       "hot": 379
+    },
+    {
+      "name": "D3.js 定制可视化",
+      "desc": "当标准图表库不够用时，用 D3.js 做出版级定制交互可视化：力导向图、树图、和弦图、自定义地理投影与编排过渡，框架无关",
+      "url": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+      "category": "dataviz",
+      "tags": [
+        "D3.js",
+        "交互可视化",
+        "力导向图",
+        "框架无关",
+        "出版级"
+      ],
+      "icon": "🎨",
+      "bg": "",
+      "tool": "visual",
+      "hot": 254
+    },
+    {
+      "name": "Kinema 长篇连载指挥层",
+      "desc": "把「AI 写长篇必崩」五个根因逐一钉死：卷纲+伏笔账本+人设卡全部落盘，十章一批、七门复核，Agent 写作、引擎做确定性体检",
+      "url": "https://github.com/chillzhuang/Kinema",
+      "category": "longform",
+      "tags": [
+        "长篇连载",
+        "伏笔追踪",
+        "七门复核",
+        "工程化",
+        "文风一致"
+      ],
+      "icon": "✍️",
+      "bg": "",
+      "tool": "writing",
+      "hot": 248
+    },
+    {
+      "name": "关键情感时刻",
+      "desc": "先定情感高光再倒推世界与人物：Rodriguez 关键瞬间法，用类型学清单找到故事真正由哪些情感体验定义",
+      "url": "https://github.com/jwynia/agent-skills",
+      "category": "methodology",
+      "tags": [
+        "情感节拍",
+        "故事结构",
+        "类型学",
+        "小说方法论",
+        "关键瞬间"
+      ],
+      "icon": "✍️",
+      "bg": "",
+      "tool": "writing",
+      "hot": 192
+    },
+    {
+      "name": "华尔街式财经解读短片",
+      "desc": "「小Lin说」那种财经/科技解读短片：真人真新闻真画面作证据，图形只演钱和关系，横竖屏双体系+真人口播逐字对齐",
+      "url": "https://github.com/HeyChengC/wallstreet-explainer",
+      "category": "prompting",
+      "tags": [
+        "财经解读",
+        "真人口播",
+        "逐字对齐",
+        "竖屏模板",
+        "新闻解说"
+      ],
+      "icon": "🎬",
+      "bg": "",
+      "tool": "video",
+      "hot": 819
+    },
+    {
+      "name": "原稿校字幕 SRT Enhancer",
+      "desc": "拿原始逐字稿当标准答案，语义比对修正 SRT 的错别字、专名与中英数字空格，时间戳一丝不动",
+      "url": "https://github.com/dean9703111/ai-agent-skill-for-video-workflow",
+      "category": "subtitle",
+      "tags": [
+        "SRT校对",
+        "逐字稿对齐",
+        "中文排版",
+        "专名修正",
+        "ASR纠错"
+      ],
+      "icon": "🎬",
+      "bg": "",
+      "tool": "video",
+      "hot": 227
     }
   ],
   "categories": [

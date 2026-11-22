@@ -4,7 +4,7 @@
 >
 > 👈 **返回主站对应模块**：[AI 技能工坊](https://soycodetrail.top/skills)  ·  🏠 全站：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-22 14:36:10 UTC
+> 🤖 本仓库内容由脚本自动同步自主站，**与网站保持实时同步**（source 数据变更 → GitHub Actions 推送即更新）。最近同步：2026-11-22 18:20:49 UTC
 
 ## 📚 系列展示站（更多精选内容，互相导流）
 
@@ -12,7 +12,7 @@
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块 ↗](https://soycodetrail.top/dsh-plugins) · [在线浏览 ↗](https://soycodetrail.github.io/deepseek-harness-plugins/)
 - [开源书籍宝库](https://github.com/soycodetrail/ai-books-treasury) · [主站模块 ↗](https://soycodetrail.top/books) · [在线浏览 ↗](https://soycodetrail.github.io/ai-books-treasury/)
 
-## 📑 内容导航（674 个条目 / 20 个分类）
+## 📑 内容导航（679 个条目 / 20 个分类）
 
 - [🎨 PPT 制作](#cat-ppt-制作)
 - [🎨 动画 3D](#cat-动画-3d)
@@ -462,6 +462,8 @@
   标签：Grafana / 仪表盘 / 监控可视化 / HTTP API / 官方
 - [Chart Designer 图表设计决策器](https://github.com/claude-office-skills/skills) — 先选对图表类型再写代码：决策树匹配数据关系，产出 ECharts/Chart.js 配置与色盲友好配色，避免「图表选错」的低级错误  
   标签：图表选型 / ECharts / Chart.js / 色盲友好 / 数据可视化
+- [D3.js 定制可视化](https://github.com/chrisvoncsefalvay/claude-d3js-skill) — 当标准图表库不够用时，用 D3.js 做出版级定制交互可视化：力导向图、树图、和弦图、自定义地理投影与编排过渡，框架无关  
+  标签：D3.js / 交互可视化 / 力导向图 / 框架无关 / 出版级
 
 <a id="cat-设计-ui" name="cat-设计-ui"></a>
 
@@ -727,6 +729,8 @@
   标签：视频设计 / 分镜 / 声画节奏 / 导演方法论 / 风格包
 - [鱼亦乐导演式视频提示词](https://github.com/ttfake92-lab/skills) — 像导演一样把脚本/分镜/一句话拆成可直接生成的分段视频提示词：短视频档与电影精品档双档位，适配 Seedance/即梦/LibTV  
   标签：视频提示词 / 导演式 / Seedance / 即梦 / 分镜
+- [华尔街式财经解读短片](https://github.com/HeyChengC/wallstreet-explainer) — 「小Lin说」那种财经/科技解读短片：真人真新闻真画面作证据，图形只演钱和关系，横竖屏双体系+真人口播逐字对齐  
+  标签：财经解读 / 真人口播 / 逐字对齐 / 竖屏模板 / 新闻解说
 
 <a id="cat-全链路" name="cat-全链路"></a>
 
@@ -910,6 +914,8 @@
   标签：字幕 / 视频 / 字节官方 / 短视频 / 自动嵌入
 - [YouTube Captions 字幕导出](https://github.com/artemchuikin/youtube-skills) — 读取任意公开 YouTube 视频的带时间戳字幕：引用/翻译/无障碍/导出 SRT、VTT  
   标签：YouTube / 字幕 / SRT / VTT / 无障碍
+- [原稿校字幕 SRT Enhancer](https://github.com/dean9703111/ai-agent-skill-for-video-workflow) — 拿原始逐字稿当标准答案，语义比对修正 SRT 的错别字、专名与中英数字空格，时间戳一丝不动  
+  标签：SRT校对 / 逐字稿对齐 / 中文排版 / 专名修正 / ASR纠错
 
 <a id="cat-ai-视频" name="cat-ai-视频"></a>
 
@@ -1192,6 +1198,8 @@
   标签：技术文档 / README / RFC / 教程 / 事实核验
 - [人文学科长篇写作伙伴](https://github.com/tizzy916/humanities-writing-companion) — 历史/哲学/文学/艺术的长篇论证写作全流程：从研究问题、文献地图到四层评审与对抗式审阅  
   标签：人文社科 / 长篇写作 / 学术论证 / 文献地图 / 中英双语
+- [Kinema 长篇连载指挥层](https://github.com/chillzhuang/Kinema) — 把「AI 写长篇必崩」五个根因逐一钉死：卷纲+伏笔账本+人设卡全部落盘，十章一批、七门复核，Agent 写作、引擎做确定性体检  
+  标签：长篇连载 / 伏笔追踪 / 七门复核 / 工程化 / 文风一致
 
 <a id="cat-去-ai-味" name="cat-去-ai-味"></a>
 
@@ -1402,6 +1410,8 @@
   标签：去 AI 味 / 评测驱动 / 事实保全 / 声音复刻 / CI 门禁
 - [ARA 科研严谨性六维评审](https://github.com/Orchestra-Research/AI-Research-SKILLs) — 给研究成果做 Level-2 语义评审：从证据相关性、可证伪性、范围校准、论证连贯、探索完整性、方法严谨六维打分，输出 Strong Accept→Reject 建议  
   标签：科研评审 / 可证伪性 / 六维评分 / 同行评审 / 质量把关
+- [关键情感时刻](https://github.com/jwynia/agent-skills) — 先定情感高光再倒推世界与人物：Rodriguez 关键瞬间法，用类型学清单找到故事真正由哪些情感体验定义  
+  标签：情感节拍 / 故事结构 / 类型学 / 小说方法论 / 关键瞬间
 
 <a id="cat-resume-build" name="cat-resume-build"></a>
 
