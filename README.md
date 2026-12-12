@@ -4,7 +4,7 @@
 >
 > **返回主站对应模块**：[AI 技能工坊](https://soycodetrail.top/skills) · **全站**：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 03:33:09 UTC
+> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 10:34:21 UTC
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -12,7 +12,7 @@
 - [DeepSeek Harness 插件库](https://github.com/soycodetrail/deepseek-harness-plugins) · [主站模块](https://soycodetrail.top/dsh-plugins) · [在线浏览](https://soycodetrail.github.io/deepseek-harness-plugins/)
 - [开源书籍宝库](https://github.com/soycodetrail/ai-books-treasury) · [主站模块](https://soycodetrail.top/books) · [在线浏览](https://soycodetrail.github.io/ai-books-treasury/)
 
-## 内容导航（808 个条目 / 20 个分类）
+## 内容导航（816 个条目 / 20 个分类）
 
 - [PPT 制作](#cat-ppt-制作)
 - [动画 3D](#cat-动画-3d)
@@ -258,6 +258,12 @@
   标签：交互图解 / 3D可视化 / 语音讲解 / 原理动画
 - [OpenMontage SVG 角色动画](https://github.com/calesthio/openmontage) — 用 GSAP + CSS + Remotion 帧控制驱动 SVG 角色骨骼动画  
   标签：SVG / 角色动画 / GSAP / Remotion
+- [Graph 数字增长动画](https://github.com/artemnovitckii/claude-animation-skills) — 给一组真实数字就画出「线条自己生长 + 大数字随笔尖递增」的极简增长动画，社媒数据视频神器  
+  标签：数字动画 / 增长曲线 / GSAP / 短视频
+- [手绘故事书动画](https://github.com/lhlGitHub/hand-drawn-storybook-animation-skill) — 用代码在浏览器里「自己画出来」的故事动画：水彩绘本 / 水墨神话 / 工笔长卷，带配音字幕可录成片  
+  标签：手绘 / 水墨 / 故事动画 / TTS字幕
+- [GSAP 官方时间轴技能](https://github.com/greensock/gsap-skills) — GreenSock 官方出品：讲透 gsap.timeline() 的 position 参数、嵌套与播放控制，编排复杂动画序列不踩坑  
+  标签：GSAP / 时间轴 / 动画编排 / 官方
 
 <a id="cat-图像生成" name="cat-图像生成"></a>
 
@@ -784,6 +790,8 @@
   标签：Remotion / 动效工艺 / 缓动节奏 / 确定性渲染
 - [Remotion 成片组装](https://github.com/calesthio/generative-media-skills) — 把生成/自有素材用 Remotion 组装成片，含字幕、音频、无障碍与逐帧 QA  
   标签：Remotion / 视频组装 / 成片 / 逐帧QA
+- [人后大字竖屏包装](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) — 竖屏口播的「人后大字」Remotion 包装流：抠像人物叠在背景大字之上，真图卡 + 双语字幕 + 黑透一屏看懂  
+  标签：竖屏口播 / 人后大字 / 抠像 / 双语字幕
 
 <a id="cat-提示词-导演" name="cat-提示词-导演"></a>
 
@@ -992,6 +1000,8 @@
   标签：短视频 / 全链路 / 自动成片 / TTS配音
 - [小红书短视频全链路剪辑](https://github.com/maxazure/video-editing-skill) — 口播/访谈/录屏从素材到成片：去口误、烧字幕、调色、多平台导出  
   标签：短视频 / 剪辑 / 字幕 / 小红书
+- [整片视频产线](https://github.com/ZJU-REAL/Easel) — 把一条原片做成包装级成片：九步流程 + 八道质量门 + 两道人工确认，每步可核验、门不过不交付  
+  标签：视频产线 / 质量门 / 原片包装 / 浙大REAL
 
 <a id="cat-配音翻译" name="cat-配音翻译"></a>
 
@@ -1491,6 +1501,8 @@
   标签：代笔 / 声音档案 / 去机器腔 / PRD
 - [DBS AI 味检测](https://github.com/dontbesilent2025/dbskill) — 扫描公众号长文/短视频文稿的 AI 写作特征并出诊断报告，默认只诊断不改写  
   标签：去AI味 / AI味检测 / 公众号 / 中文文案
+- [nihongo 日语写作护栏](https://github.com/AnIT012/nihongo) — 让 AI 写的日语「上出来但直接能发」：从语体、助词、信息顺序到敬语一站校准，还带个人风格记忆与语义漂移检测  
+  标签：日语 / 非英语写作 / 敬语 / 风格记忆
 
 <a id="cat-方法论" name="cat-方法论"></a>
 
@@ -1670,6 +1682,10 @@
   标签：日文写作 / 逐句审阅 / 长文方法论 / 文体控制
 - [英文 LaTeX 论文助手](https://github.com/bahayonghang/academic-writing-skills) — 英文 .tex 论文的编译修复、期刊格式、引用核查与去 AI 润色  
   标签：LaTeX / 论文投稿 / 引用核查 / 去AI味
+- [英译汉翻译润色](https://github.com/HoraceLuBFA/en-zh-translation-polish) — 把英文译成忠实又地道的中文并产出英中对照：按文本软硬定档调节归化尺度，专治翻译腔  
+  标签：英译汉 / 翻译润色 / 中英对照 / 去翻译腔
+- [博客 SEO 多语翻译](https://github.com/AgriciDaniel/claude-blog) — 把已有博客翻译成多语言且保住 SEO：保留 Markdown/frontmatter/JSON-LD，本地化关键词、日期、货币与引用样式  
+  标签：博客翻译 / SEO本地化 / 多语言 / JSON-LD
 
 <a id="cat-resume-build" name="cat-resume-build"></a>
 

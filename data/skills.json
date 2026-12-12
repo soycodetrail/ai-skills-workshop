@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:33:09.814Z",
+  "updatedAt": "2026-12-12T10:34:21.602Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -12741,6 +12741,134 @@
       "bg": "",
       "tool": "video",
       "hot": 161
+    },
+    {
+      "name": "Graph 数字增长动画",
+      "desc": "给一组真实数字就画出「线条自己生长 + 大数字随笔尖递增」的极简增长动画，社媒数据视频神器",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "category": "animation",
+      "tags": [
+        "数字动画",
+        "增长曲线",
+        "GSAP",
+        "短视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2501
+    },
+    {
+      "name": "手绘故事书动画",
+      "desc": "用代码在浏览器里「自己画出来」的故事动画：水彩绘本 / 水墨神话 / 工笔长卷，带配音字幕可录成片",
+      "url": "https://github.com/lhlGitHub/hand-drawn-storybook-animation-skill",
+      "category": "animation",
+      "tags": [
+        "手绘",
+        "水墨",
+        "故事动画",
+        "TTS字幕"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 147
+    },
+    {
+      "name": "GSAP 官方时间轴技能",
+      "desc": "GreenSock 官方出品：讲透 gsap.timeline() 的 position 参数、嵌套与播放控制，编排复杂动画序列不踩坑",
+      "url": "https://github.com/greensock/gsap-skills",
+      "category": "animation",
+      "tags": [
+        "GSAP",
+        "时间轴",
+        "动画编排",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 19835
+    },
+    {
+      "name": "nihongo 日语写作护栏",
+      "desc": "让 AI 写的日语「上出来但直接能发」：从语体、助词、信息顺序到敬语一站校准，还带个人风格记忆与语义漂移检测",
+      "url": "https://github.com/AnIT012/nihongo",
+      "category": "humanizer",
+      "tags": [
+        "日语",
+        "非英语写作",
+        "敬语",
+        "风格记忆"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 355
+    },
+    {
+      "name": "英译汉翻译润色",
+      "desc": "把英文译成忠实又地道的中文并产出英中对照：按文本软硬定档调节归化尺度，专治翻译腔",
+      "url": "https://github.com/HoraceLuBFA/en-zh-translation-polish",
+      "category": "methodology",
+      "tags": [
+        "英译汉",
+        "翻译润色",
+        "中英对照",
+        "去翻译腔"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 116
+    },
+    {
+      "name": "博客 SEO 多语翻译",
+      "desc": "把已有博客翻译成多语言且保住 SEO：保留 Markdown/frontmatter/JSON-LD，本地化关键词、日期、货币与引用样式",
+      "url": "https://github.com/AgriciDaniel/claude-blog",
+      "category": "methodology",
+      "tags": [
+        "博客翻译",
+        "SEO本地化",
+        "多语言",
+        "JSON-LD"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 3072
+    },
+    {
+      "name": "整片视频产线",
+      "desc": "把一条原片做成包装级成片：九步流程 + 八道质量门 + 两道人工确认，每步可核验、门不过不交付",
+      "url": "https://github.com/ZJU-REAL/Easel",
+      "category": "fullstack",
+      "tags": [
+        "视频产线",
+        "质量门",
+        "原片包装",
+        "浙大REAL"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 5356
+    },
+    {
+      "name": "人后大字竖屏包装",
+      "desc": "竖屏口播的「人后大字」Remotion 包装流：抠像人物叠在背景大字之上，真图卡 + 双语字幕 + 黑透一屏看懂",
+      "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+      "category": "remotion",
+      "tags": [
+        "竖屏口播",
+        "人后大字",
+        "抠像",
+        "双语字幕"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 504
     }
   ],
   "categories": [
