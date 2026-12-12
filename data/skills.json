@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:45:53.158Z",
+  "updatedAt": "2026-12-12T03:33:09.814Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -620,7 +620,7 @@
     {
       "name": "文章转视频",
       "desc": "王建硕：文章转视频全流程 skill（搜索→文案→分镜→配音→字幕→BGM）",
-      "url": "https://github.com/jianshuo/claude-skills",
+      "url": "https://github.com/jianshuo/claude-skills/tree/main/wjs-converting-text-to-video",
       "category": "fullstack",
       "tags": [
         "全链路",
@@ -685,7 +685,7 @@
     {
       "name": "烧字幕",
       "desc": "王建硕：字幕烧录 skill（SRT 时间码+字体样式+FFmpeg 编码）",
-      "url": "https://github.com/jianshuo/claude-skills",
+      "url": "https://github.com/jianshuo/claude-skills/tree/main/wjs-burning-subtitles",
       "category": "subtitle",
       "tags": [
         "字幕",
@@ -701,7 +701,7 @@
     {
       "name": "视频配音",
       "desc": "王建硕：视频配音 skill（TTS 引擎+字幕叠加）",
-      "url": "https://github.com/jianshuo/claude-skills",
+      "url": "https://github.com/jianshuo/claude-skills/tree/main/wjs-dubbing-video",
       "category": "dubbing",
       "tags": [
         "配音",
@@ -2787,7 +2787,7 @@
     {
       "name": "Remotion Best Practices",
       "desc": "Router for all Remotion skills",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2802,7 +2802,7 @@
     {
       "name": "Remotion Captions",
       "desc": "Transcribing, displaying and animating captions",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2817,7 +2817,7 @@
     {
       "name": "Remotion Create",
       "desc": "Create a new Remotion video",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-create",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2832,7 +2832,7 @@
     {
       "name": "Remotion Docs",
       "desc": "Search Remotion documentation",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2847,7 +2847,7 @@
     {
       "name": "Remotion Interactivity",
       "desc": "Structure Remotion markup for interactivity",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2862,7 +2862,7 @@
     {
       "name": "Remotion Maps",
       "desc": "Remotion Map animation knowledge",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2877,7 +2877,7 @@
     {
       "name": "Remotion Markup",
       "desc": "Content, animation and effects best practices",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2892,7 +2892,7 @@
     {
       "name": "Remotion Multimedia",
       "desc": "Interacting with Mediabunny",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2907,7 +2907,7 @@
     {
       "name": "Remotion Render",
       "desc": "Export a Remotion video",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-render",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2922,7 +2922,7 @@
     {
       "name": "Remotion Saas",
       "desc": "Build an app with Remotion",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2937,7 +2937,7 @@
     {
       "name": "Remotion Studio",
       "desc": "Preview a Remotion video",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -2952,7 +2952,7 @@
     {
       "name": "Upgrade Remotion",
       "desc": "Upgrade Remotion, and related packages",
-      "url": "https://github.com/remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade",
       "category": "remotion",
       "tags": [
         "Remotion",
@@ -3429,7 +3429,7 @@
     {
       "name": "Anthropic Frontend Design",
       "desc": "官方前端设计技能：让 AI 产出有辨识度、可商用的生产级 UI",
-      "url": "https://github.com/anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
       "category": "design",
       "tags": [
         "前端",
@@ -3445,7 +3445,7 @@
     {
       "name": "Anthropic Canvas Design",
       "desc": "官方视觉艺术创作技能：用设计哲学生成海报 / 艺术图（PNG·PDF）",
-      "url": "https://github.com/anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
       "category": "image-gen",
       "tags": [
         "图像生成",
@@ -5581,7 +5581,7 @@
     {
       "name": "Slack GIF Creator",
       "desc": "Anthropic 官方：生成 Slack 优化的动画 GIF",
-      "url": "https://github.com/anthropics/skills",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
       "category": "animation",
       "tags": [
         "GIF",

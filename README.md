@@ -4,7 +4,7 @@
 >
 > **返回主站对应模块**：[AI 技能工坊](https://soycodetrail.top/skills) · **全站**：[https://soycodetrail.top](https://soycodetrail.top)
 >
-> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-11 15:45:53 UTC
+> 本仓库内容由脚本自动同步自 **豆码涌现学习站（BeanCode Emergence）**，与主站保持实时同步。最近同步：2026-12-12 03:33:09 UTC
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -192,7 +192,7 @@
   标签：Lottie / 动效 / SVG / 矢量动画 / Web
 - [ScrollCraft 滚动叙事站](https://github.com/nateherkai/scroll-craft) — 把品牌做成 Apple 式滚动驱动体验：滚轮即时间轴，视频逐帧擦除、区块钉住推进  
   标签：滚动叙事 / 落地页 / 动效 / 语义 HTML
-- [Slack GIF Creator](https://github.com/anthropics/skills) — Anthropic 官方：生成 Slack 优化的动画 GIF  
+- [Slack GIF Creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) — Anthropic 官方：生成 Slack 优化的动画 GIF  
   标签：GIF / Animation / Slack / Anthropic
 - [Motion Canvas 动画](https://github.com/davila7/claude-code-templates) — 用 TypeScript 以编程方式制作 2D 动画视频  
   标签：Animation / Motion Canvas / TypeScript / 2D
@@ -299,7 +299,7 @@
   标签：AI绘画
 - [Logo Creator 图标生成](https://github.com/ReScienceLab/opc-skills) — AI 生图做 LOGO：风格/比例讨论、批量变体、抠图去背、导出 SVG  
   标签：LOGO / 图标 / 品牌 / AI 生图
-- [Anthropic Canvas Design](https://github.com/anthropics/skills) — 官方视觉艺术创作技能：用设计哲学生成海报 / 艺术图（PNG·PDF）  
+- [Anthropic Canvas Design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) — 官方视觉艺术创作技能：用设计哲学生成海报 / 艺术图（PNG·PDF）  
   标签：图像生成 / 海报 / 艺术 / 官方
 - [Algorithmic Art (官方)](https://github.com/anthropics/skills/tree/main/algorithmic-art) — 用 p5.js 生成分形、几何与算法艺术：从一句话创意到可运行作品  
   标签：算法艺术 / p5.js / 生成艺术 / 创意视觉
@@ -549,7 +549,7 @@
   标签：设计 / Bento / 卡片 / Apple风
 - [Baseline UI](https://github.com/ibelick/ui-skills) — 一键给 AI 生成的 UI 代码去「AI 味」：修间距/层级/排版/可访问性  
   标签：UI / 去AI味 / Tailwind / 无障碍
-- [Anthropic Frontend Design](https://github.com/anthropics/skills) — 官方前端设计技能：让 AI 产出有辨识度、可商用的生产级 UI  
+- [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) — 官方前端设计技能：让 AI 产出有辨识度、可商用的生产级 UI  
   标签：前端 / UI / 设计系统 / 官方
 - [Brand Guidelines (官方)](https://github.com/anthropics/skills/tree/main/brand-guidelines) — 把品牌色与排版规范落到任何产物：文档/网页/演示统一视觉  
   标签：品牌 / 设计规范 / 配色 / 视觉一致性
@@ -724,29 +724,29 @@
   标签：Remotion
 - [Remotion Custom Transitions](https://github.com/Ashad001/remotion-transitions) — This skill teaches you how to build **production-grade, high  
   标签：Remotion
-- [Remotion Best Practices](https://github.com/remotion-dev/skills) — Router for all Remotion skills  
+- [Remotion Best Practices](https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices) — Router for all Remotion skills  
   标签：Remotion / React / 编程视频
-- [Remotion Captions](https://github.com/remotion-dev/skills) — Transcribing, displaying and animating captions  
+- [Remotion Captions](https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions) — Transcribing, displaying and animating captions  
   标签：Remotion / React / 编程视频
-- [Remotion Create](https://github.com/remotion-dev/skills) — Create a new Remotion video  
+- [Remotion Create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) — Create a new Remotion video  
   标签：Remotion / React / 编程视频
-- [Remotion Docs](https://github.com/remotion-dev/skills) — Search Remotion documentation  
+- [Remotion Docs](https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs) — Search Remotion documentation  
   标签：Remotion / React / 编程视频
-- [Remotion Interactivity](https://github.com/remotion-dev/skills) — Structure Remotion markup for interactivity  
+- [Remotion Interactivity](https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity) — Structure Remotion markup for interactivity  
   标签：Remotion / React / 编程视频
-- [Remotion Maps](https://github.com/remotion-dev/skills) — Remotion Map animation knowledge  
+- [Remotion Maps](https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps) — Remotion Map animation knowledge  
   标签：Remotion / React / 编程视频
-- [Remotion Markup](https://github.com/remotion-dev/skills) — Content, animation and effects best practices  
+- [Remotion Markup](https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup) — Content, animation and effects best practices  
   标签：Remotion / React / 编程视频
-- [Remotion Multimedia](https://github.com/remotion-dev/skills) — Interacting with Mediabunny  
+- [Remotion Multimedia](https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia) — Interacting with Mediabunny  
   标签：Remotion / React / 编程视频
-- [Remotion Render](https://github.com/remotion-dev/skills) — Export a Remotion video  
+- [Remotion Render](https://github.com/remotion-dev/skills/tree/main/skills/remotion-render) — Export a Remotion video  
   标签：Remotion / React / 编程视频
-- [Remotion Saas](https://github.com/remotion-dev/skills) — Build an app with Remotion  
+- [Remotion Saas](https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas) — Build an app with Remotion  
   标签：Remotion / React / 编程视频
-- [Remotion Studio](https://github.com/remotion-dev/skills) — Preview a Remotion video  
+- [Remotion Studio](https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio) — Preview a Remotion video  
   标签：Remotion / React / 编程视频
-- [Upgrade Remotion](https://github.com/remotion-dev/skills) — Upgrade Remotion, and related packages  
+- [Upgrade Remotion](https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade) — Upgrade Remotion, and related packages  
   标签：Remotion / React / 编程视频
 - [Video Explainer（Remotion 带闸门）](https://github.com/runesleo/claude-video-kit) — brief/脚本 → 审查回执 → 渲染 → 本地校验的 9:16 解说视频 Remotion 流水线  
   标签：Remotion / 解说视频 / 9:16 / 本地渲染
@@ -872,7 +872,7 @@
 
 - [AI Video Skill (AITuber)](https://github.com/aituberapp/ai-video-skill) — AITuber 全链路视频生成（脚本→配音→画面→字幕→MP4→发布）  
   标签：全链路 / AITuber / 脚本 / 配音 / 发布
-- [文章转视频](https://github.com/jianshuo/claude-skills) — 王建硕：文章转视频全流程 skill（搜索→文案→分镜→配音→字幕→BGM）  
+- [文章转视频](https://github.com/jianshuo/claude-skills/tree/main/wjs-converting-text-to-video) — 王建硕：文章转视频全流程 skill（搜索→文案→分镜→配音→字幕→BGM）  
   标签：全链路 / 文章转视频 / 分镜 / BGM
 - [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) — Claude Code 视频工具箱：脚本/配音/剪辑/渲染一站式  
   标签：全链路 / 视频
@@ -999,7 +999,7 @@
 
 - [文字转语音](https://github.com/jianshuo/claude-skills) — 王建硕：文字转语音 skill（Edge TTS + mpv 播放）  
   标签：TTS / Edge TTS / 语音 / mpv
-- [视频配音](https://github.com/jianshuo/claude-skills) — 王建硕：视频配音 skill（TTS 引擎+字幕叠加）  
+- [视频配音](https://github.com/jianshuo/claude-skills/tree/main/wjs-dubbing-video) — 王建硕：视频配音 skill（TTS 引擎+字幕叠加）  
   标签：配音 / TTS / 字幕
 - [多机位配音](https://github.com/jianshuo/claude-skills) — 王建硕：多机位视频配音 skill（MCP + 多视频源）  
   标签：多机位 / MCP / 配音
@@ -1040,7 +1040,7 @@
 
 ### 字幕/配音
 
-- [烧字幕](https://github.com/jianshuo/claude-skills) — 王建硕：字幕烧录 skill（SRT 时间码+字体样式+FFmpeg 编码）  
+- [烧字幕](https://github.com/jianshuo/claude-skills/tree/main/wjs-burning-subtitles) — 王建硕：字幕烧录 skill（SRT 时间码+字体样式+FFmpeg 编码）  
   标签：字幕 / SRT / FFmpeg / 烧录
 - [视频转文字](https://github.com/jianshuo/claude-skills) — 王建硕：视频语音转文字 skill（Whisper+格式化）  
   标签：语音转文字 / Whisper / 转录
