@@ -1,7 +1,7 @@
 # AI 技能工坊
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1322-2563eb)](https://soycodetrail.github.io/ai-skills-workshop/)
+[![Items](https://img.shields.io/badge/items-1321-2563eb)](https://soycodetrail.github.io/ai-skills-workshop/)
 [![Categories](https://img.shields.io/badge/categories-20-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-skills-workshop/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 14:54:05 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 16:30:14 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,7 +24,7 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1322 个精选条目 / 20 个分类）
+## 内容导航（1321 个精选条目 / 20 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-skills-workshop/)中按关键字与标签即时筛选。
 
@@ -41,7 +41,7 @@
 - [配音翻译](#cat-配音翻译)（19）
 - [字幕/配音](#cat-字幕-配音)（72）
 - [AI 视频](#cat-ai-视频)（113）
-- [长篇创作](#cat-长篇创作)（87）
+- [长篇创作](#cat-长篇创作)（86）
 - [去 AI 味](#cat-去-ai-味)（42）
 - [方法论](#cat-方法论)（252）
 - [resume-build](#cat-resume-build)（44）
@@ -1768,7 +1768,7 @@
 
 <a id="cat-长篇创作" name="cat-长篇创作"></a>
 
-### 长篇创作（87）
+### 长篇创作（86）
 
 - [素材碎片（Writing Fragments）](https://github.com/mattpocock/skills/tree/main/skills/in-progress/writing-fragments) — 在搭结构之前，先把脑子里的高质量写作素材快速「倒」出来：捕捉原始片段，留给后续塑形/节拍消费  
   标签：素材 / 写作 / 方法论 / mattpocock
@@ -1824,8 +1824,6 @@
   标签：公众号 / 选题 / 自动排版 / 微信草稿箱
 - [Research Writing Skill](https://github.com/Norman-bury/research-writing-skill) — 中文科研写作助手：头脑风暴 / 章节写作 / 文献综述 / LaTeX 输出  
   标签：科研 / 写作 / LaTeX / 文献
-- [china-dictatorship](https://github.com/cirosantilli/china-dictatorship) — 反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友  
-  标签：HTML / 996 / censorship / censorship-circumvention
 - [Claude Blog Writer](https://github.com/AgriciDaniel/claude-blog) — 博客文章全流程写作（选题到成稿与 SEO）  
   标签：博客 / 长文 / SEO / 内容创作
 - [躺平公文](https://github.com/larashero3-dotcom/lieflat-gongwen) — 102 万字真实公文样本蒸馏出 7 类公文风格可量化参数  

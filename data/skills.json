@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:54:05.266Z",
+  "updatedAt": "2026-12-12T16:30:14.535Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -13676,22 +13676,6 @@
       "bg": "",
       "tool": "writing",
       "hot": 36703
-    },
-    {
-      "name": "china-dictatorship",
-      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友",
-      "url": "https://github.com/cirosantilli/china-dictatorship",
-      "category": "longform",
-      "tags": [
-        "HTML",
-        "996",
-        "censorship",
-        "censorship-circumvention"
-      ],
-      "icon": "",
-      "bg": "",
-      "tool": "writing",
-      "hot": 3397
     },
     {
       "name": ".github",
