@@ -1,7 +1,7 @@
 # AI 技能工坊
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-959-2563eb)](https://soycodetrail.github.io/ai-skills-workshop/)
+[![Items](https://img.shields.io/badge/items-1322-2563eb)](https://soycodetrail.github.io/ai-skills-workshop/)
 [![Categories](https://img.shields.io/badge/categories-20-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-skills-workshop/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 14:47:15 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 14:54:05 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,36 +24,36 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（959 个精选条目 / 20 个分类）
+## 内容导航（1322 个精选条目 / 20 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-skills-workshop/)中按关键字与标签即时筛选。
 
-- [PPT 制作](#cat-ppt-制作)（47）
+- [PPT 制作](#cat-ppt-制作)（65）
 - [动画 3D](#cat-动画-3d)（63）
-- [图像生成](#cat-图像生成)（62）
-- [手绘图表](#cat-手绘图表)（4）
-- [架构图表](#cat-架构图表)（37）
+- [图像生成](#cat-图像生成)（94）
+- [手绘图表](#cat-手绘图表)（28）
+- [架构图表](#cat-架构图表)（74）
 - [数据可视化](#cat-数据可视化)（27）
 - [设计 UI](#cat-设计-ui)（104）
-- [Remotion](#cat-remotion)（44）
+- [Remotion](#cat-remotion)（66）
 - [提示词/导演](#cat-提示词-导演)（38）
 - [全链路](#cat-全链路)（62）
 - [配音翻译](#cat-配音翻译)（19）
-- [字幕/配音](#cat-字幕-配音)（29）
+- [字幕/配音](#cat-字幕-配音)（72）
 - [AI 视频](#cat-ai-视频)（113）
 - [长篇创作](#cat-长篇创作)（87）
 - [去 AI 味](#cat-去-ai-味)（42）
-- [方法论](#cat-方法论)（146）
-- [resume-build](#cat-resume-build)（10）
+- [方法论](#cat-方法论)（252）
+- [resume-build](#cat-resume-build)（44）
 - [resume-optimize](#cat-resume-optimize)（7）
 - [job-hunt](#cat-job-hunt)（14）
-- [interview](#cat-interview)（4）
+- [interview](#cat-interview)（51）
 
 ---
 
 <a id="cat-ppt-制作" name="cat-ppt-制作"></a>
 
-### PPT 制作（47）
+### PPT 制作（65）
 
 - [PPTX (官方)](https://github.com/anthropics/skills/tree/main/pptx) — 自然语言生成 PowerPoint：版式、图表、演讲备注一键产出  
   标签：PPT / PPTX / 演示 / 办公
@@ -67,16 +67,24 @@
   标签：PPT / Marp / Slides / Markdown
 - [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) — 把幻灯片当网页来构建，内置 12 套视觉预设，浏览器原生演示  
   标签：PPT / HTML / 前端 / Web 演示
+- [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) — OfficeCLI is the first and best Office suite purpose-bui  
+  标签：C# / agent / ai / claude-code
+- [univer](https://github.com/dream-num/univer) — Build your own AI office with Univer Office SDK. Bring e  
+  标签：TypeScript / board / collaboration / doc
 - [归藏 PPT](https://github.com/op7418/guizang-ppt-skill) — 横向翻页网页 PPT（杂志风/瑞士风），22 个锁定版式  
   标签：PPT / HTML / WebGL / Swiss Style
 - [MiniMax PPT 生成器](https://github.com/MiniMax-AI/skills) — 基于 PptxGenJS 从零生成/编辑/读取 PowerPoint，含封面、目录、内容、章节分隔、总结页  
   标签：PPT / PPTX / PowerPoint / MiniMax / PptxGenJS
 - [Kami 出版级文档排版](https://github.com/tw93/Kami) — 暖纸底+衬线+墨蓝的出版级排版，简历/一页纸/白皮书/PPT/社交卡片一键出 PDF、PNG 与可编辑 PPTX  
   标签：PPT / 文档排版 / PDF 导出 / 简历
+- [presenton](https://github.com/presenton/presenton) — Open-Source AI Presentation Generator and API (Gamma, Ca  
+  标签：TypeScript / ai-agent / ai-presentation / api
 - [Dashi PPT](https://github.com/chuspeeism/dashi-ppt-skill) — 预置视觉主题生成可离线打开、浏览器可编辑的 HTML 演示，支持导出 PPTX / PDF  
   标签：PPT / HTML / 演示 / 导出PPTX
 - [Open Slide 幻灯片创作](https://github.com/open-slide/open-slide) — 带 slide-authoring、create-theme、apply-comments 完整技能组的开源幻灯片框架，支持审阅批注闭环  
   标签：PPT / 幻灯片框架 / 主题 / 审阅批注 / 开源
+- [PPTist](https://github.com/pipipi-pikachu/PPTist) — PowerPoint-ist（/'pauəpɔintist/）, An online presentation  
+  标签：Vue / ai / aippt / office
 - [HTML PPT Studio](https://github.com/lewislulu/html-ppt-skill) — 体量最大的 HTML 演示 Skill：36 套主题 + 演讲者模式 + 47 种动画  
   标签：PPT / HTML / 主题 / 演讲者模式
 - [Codex PPT](https://github.com/ningzimu/codex-ppt-skill) — 文章转整页图片式 PPTX，12 种风格模板  
@@ -89,6 +97,8 @@
   标签：PPT / PPTX / 学术汇报 / 可编辑
 - [Gorden PPT 技能](https://github.com/GordenSun/GordenPPTSkill) — GordenSun 出品：21 套内置中文 PPT 模板，只替换文字不破坏排版，生成真正可编辑的 .pptx  
   标签：PPT / 中文模板 / python-pptx / 可编辑
+- [ResearchStudio](https://github.com/microsoft/ResearchStudio) — ResearchStudio: Our AI co-author, from research problem  
+  标签：Python / blog-generation / idea-generation / poster-generation
 - [图片转可编辑 PPT](https://github.com/ningzimu/image-to-editable-ppt-skill) — 把幻灯片图片/扫描件/PDF 重建成对象级可编辑 .pptx  
   标签：PPT / PPTX / 可编辑 / 重建
 - [NanoBanana PPT](https://github.com/op7418/NanoBanana-PPT-Skills) — AI 生图+转场视频一体化 PPT  
@@ -111,6 +121,8 @@
   标签：PPT / React / Slidev / 交互演示
 - [Codex Slides 幻灯工作台](https://github.com/nexu-io/codex-slides) — 在 Codex 里开一个 Browser-first 的幻灯工作台：研究、改稿、换皮、演示、导出一站式  
   标签：PPT / 幻灯片 / Codex / 品牌设计系统
+- [humanize-ppt](https://github.com/LearnPrompt/humanize-ppt) — AST-based outline director for human-centered AI present  
+  标签：Python / ai-workflow / ast / html-slides
 - [PPT Agent Skills](https://github.com/sunbigfly/ppt-agent-skills) — 像构建软件工程一样生成演示文稿（需求→架构→模块→验证）  
   标签：PPT / PPTX / 工程化 / 框架
 - [Claude Office Skills](https://github.com/tfriedel/claude-office-skills) — 一站式 Office 文档技能：PPTX / DOCX / XLSX / PDF 全覆盖  
@@ -119,6 +131,8 @@
   标签：PPT / 参考图转PPT / 可编辑PPTX / 套版式
 - [Slide Maker 幻灯片](https://github.com/addsumtech/slides_maker) — slides_maker 的 slide-maker 子技能：把论文/代码/文档转成可编辑 PPTX，含原生图表与独立评审  
   标签：PPT / 幻灯片 / 可编辑 / 演讲
+- [doca](https://github.com/workhold/doca) — Doca｜开源文档管理与知识库，支持多人协同编辑、在线文档、Markdown、表格、幻灯片、画布和 AI 助手。  
+  标签：TypeScript / ai-assistant / canvas / collaborative-editing
 - [PPT Agent 工作流](https://github.com/mucsbr/ppt-agent-workflow-san) — 生成 HTML/PNG 幻灯片预览并把 HTML 转成原生可编辑 PowerPoint 的 Agent 工作流  
   标签：PPT / PPTX / HTML 转 PPTX / Agent 工作流
 - [McKinsey PPTX](https://github.com/seulee26/mckinsey-pptx) — 麦肯锡风格 PPTX：40 个咨询模板 + 会「为选择辩护」的 subagent  
@@ -127,24 +141,46 @@
   标签：PPT / HTML 幻灯片 / 可编辑 / PPTX 转网页
 - [萝卜 PPT (Luobo PPT)](https://github.com/zhouwei713/luobo-ppt) — 一站式做/美化可编辑原生 .pptx：从题目/文章/大纲生成，或从参考图美化，带口播备注  
   标签：PPT / 可编辑 / 原生 pptx / 美化
+- [mulmocast-cli](https://github.com/receptron/mulmocast-cli) — AI-powered podcast & video generator.  
+  标签：TypeScript / ai-agents / ai-video / cli
 - [Reveal.js Skill](https://github.com/ryanbbrown/revealjs-skill) — 用 Reveal.js 框架生成精美专业的 HTML 演示文稿  
   标签：PPT / Reveal.js / HTML / 演示
 - [麦肯锡 PPT 设计系统](https://github.com/likaku/Mck-ppt-design-skill) — likaku 出品：python-pptx 驱动的咨询级 PPT 引擎，67 个高阶方法 + 机读门禁防崩  
   标签：PPT / 麦肯锡 / python-pptx / 咨询
+- [beamer-academic](https://github.com/Faust-Donf/beamer-academic) — 一键从论文生成高质量学术答辩PPT | AI-powered thesis defense slides gen  
+  标签：TeX / academic / ai-tools / beamer
+- [oil-slide](https://github.com/oil-oil/oil-slide) — AI presentation generator for agents: designs the whole  
+  标签：Python / agent-skills / ai-design / ai-presentation
 - [故事脊梁演讲稿](https://github.com/mblode/agent-skills) — 先立故事脊梁与结尾再做视觉系统，按场合调信息密度、附口语化演讲备注，一份大纲产出完整可编辑演示稿  
   标签：演示稿 / 故事脊梁 / 路演 / 演讲备注 / Marp
+- [awesome-ai-ppt](https://github.com/ningzimu/awesome-ai-ppt) — A curated list of AI PPT, PowerPoint automation, PPTX ed  
+  标签：Python / ai / aippt / awesome
 - [演示设计（断言-证据法）](https://github.com/jwynia/agent-skills) — 以「受众中心 + 断言-证据」框架设计评估演示：消灭要点罗列病，附认知负荷诊断与评估  
   标签：PPT / 演示设计 / 方法论 / 演讲稿
+- [Dawang-ppt](https://github.com/mujingquan835/Dawang-ppt) — 极速纯 Node 中文演示组版引擎 · Sparkline/占比/漏斗/架构等现代 Web UI 组件一键直出  
+  标签：JavaScript / agent-skill / ai / codex-skill
+- [html-deck-editor](https://github.com/wengzige/html-deck-editor) — Anchor Deck: local-first HTML presentation editor for co  
+  标签：JavaScript / ai-slides / anchor-deck / editor
 - [麦肯锡风格 Deck Pipeline](https://github.com/sruthir28/enterprise-ai-skills) — 四 Agent 流水线把单一主题做成可编辑 PPTX：战略家→构建者→批判者→修复者，产出经得起高管质询的 deck  
   标签：PPT / PPTX / 麦肯锡 / 咨询 / 演示
+- [PPHTML-BD](https://github.com/Krocean/PPHTML-BD) — HTML-in-PPT AI agent skill: live web pages inside PowerP  
+  标签：PowerShell / agent-skill / agent-skills / ai-agent
 - [Make Slide](https://github.com/Kuneosu/make-slide) — 10 套主题单文件 HTML 演示稿  
   标签：PPT / HTML / 主题
+- [AICustomViewControllerTransition](https://github.com/cocoatoucher/AICustomViewControllerTransition) — Easy and tidy way for creating custom UIViewController t  
+  标签：Swift / cocoapod / custom / gesture
 - [PowerPoint Skill](https://github.com/Noi1r/powerpoint-skill) — 学术论文转 PPTX（公式/图表管线）  
   标签：PPT / 学术 / 公式
+- [UFGTeX-Presentation](https://github.com/deuslirio/UFGTeX-Presentation) — A Modern LaTeX Template to presentations, with different  
+  标签：TeX / latex-template / presentation / skills
 - [Presentation Skill 可编辑 PPTX](https://github.com/siril9/presentation-skill) — 从源数据构建可编辑 PowerPoint，模型管论证与 QA、技能管确定性渲染，覆盖科研/咨询/董事会等多场景  
   标签：PPT / PPTX / 可编辑 / 科研汇报 / QA
 - [The Design Project 演示文稿](https://github.com/thedesignproject/agent-skills) — 单文件 HTML 幻灯片：动画、键盘/点击/滑动导航、要点逐条揭示  
   标签：PPT / HTML / 动画 / 单文件
+- [cinematic-deck](https://github.com/romanticamaj/cinematic-deck) — Claude Code & Codex skill + engine: turn any talk, lesso  
+  标签：JavaScript / agent-skills / claude-code / claude-code-plugin
+- [many-ppt-skills](https://github.com/brycewang-stanford/many-ppt-skills) — Every AI slide-deck skill worth knowing, on one page — b  
+  标签：Python / agent-skills / ai / awesome-list
 - [Deckset Skill](https://github.com/doudou1337/deckset-claude-skill) — Deckset Markdown 演示助手（macOS）  
   标签：PPT / Markdown / macOS
 - [赛博朋克 PPT](https://github.com/soycodetrail/cyberpunk-ppt-maker) — 赛博朋克霓虹风 PPT/封面/海报  
@@ -283,28 +319,60 @@
 
 <a id="cat-图像生成" name="cat-图像生成"></a>
 
-### 图像生成（62）
+### 图像生成（94）
 
 - [Algorithmic Art (官方)](https://github.com/anthropics/skills/tree/main/algorithmic-art) — 用 p5.js 生成分形、几何与算法艺术：从一句话创意到可运行作品  
   标签：算法艺术 / p5.js / 生成艺术 / 创意视觉
 - [Anthropic Canvas Design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) — 官方视觉艺术创作技能：用设计哲学生成海报 / 艺术图（PNG·PDF）  
   标签：图像生成 / 海报 / 艺术 / 官方
+- [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) — Stable Diffusion web UI  
+  标签：Python / ai / ai-art / deep-learning
 - [DeerFlow 图像生成](https://github.com/bytedance/deer-flow) — 字节 DeerFlow 出品：结构化 Prompt + 参考图引导，生成角色/场景/产品等高质感图像  
   标签：图像生成 / AI 绘画 / 概念图 / 视觉资产
+- [unsloth](https://github.com/unslothai/unsloth) — Local UI to run and train LLMs and diffusion models. Sup  
+  标签：Python / agent / ai / chatgpt
+- [LocalAI](https://github.com/mudler/LocalAI) — LocalAI is the open-source AI engine. Run any model - LL  
+  标签：Go / agents / ai / api
 - [GitHub Generate Image](https://github.com/github/awesome-copilot) — GitHub 官方图像生成技能：用自然语言生成、编辑图标/插画/纹理/视觉素材，支持 gpt-image-2 等后端  
   标签：图像生成 / AI 绘图 / 图标 / 素材
+- [khoj](https://github.com/khoj-ai/khoj) — Your AI second brain. Self-hostable. Get answers from th  
+  标签：Python / agent / ai / assistant
+- [diffusers](https://github.com/huggingface/diffusers) — Diffusers: State-of-the-art diffusion models for image,  
+  标签：Python / deep-learning / diffusion / flux
 - [ImageGen 图像生成（OpenAI）](https://github.com/davila7/claude-code-templates) — 调用 OpenAI 图像 API 生成与编辑图片  
   标签：Image / OpenAI / Inpainting / Product Shot
+- [InvokeAI](https://github.com/invoke-ai/InvokeAI) — Invoke is a leading creative engine that uses image and  
+  标签：TypeScript / ai-art / artificial-intelligence / generative-art
+- [pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix) — Image-to-Image Translation in PyTorch  
+  标签：Python / computer-graphics / computer-vision / cyclegan
 - [Anatomy 机理等距插画](https://github.com/wheresryan22/anatomy) — 21.9k 把技术概念画成「会动的等距机械图」：数百精密零件 + WebGL 特效，文档级技术插画  
   标签：技术插画 / Isometric / SVG / WebGL / 文档配图
 - [GPT Image 2 图像生成](https://github.com/ConardLi/garden-skills) — ConardLi 出品：面向 GPT Image 2 的图像生成/编辑技能，内置 80+ 结构化模板与三种运行模式  
   标签：图像生成 / GPT Image 2 / 提示词 / 编辑
+- [stable-diffusion-webui-colab](https://github.com/camenduru/stable-diffusion-webui-colab) — stable diffusion webui colab  
+  标签：Jupyter Notebook / ai / ai-art / colab
+- [satori](https://github.com/vercel/satori) — Enlightened library to convert HTML and CSS to SVG  
+  标签：TypeScript / css / image / image-generation
 - [Ian 小黑正文配图](https://github.com/helloianneo/ian-xiaohei-illustrations) — helloianneo 出品：为中文文章生成 16:9 怪诞手绘风配图（小黑 IP + 红橙蓝批注）  
   标签：配图 / 手绘 / 中文内容 / 小黑IP
+- [CycleGAN](https://github.com/junyanz/CycleGAN) — Software that can generate photos from paintings, turn h  
+  标签：Lua / computer-graphics / computer-vision / cyclegan
+- [pix2pix](https://github.com/phillipi/pix2pix) — Image-to-image translation with conditional adversarial  
+  标签：Lua / computer-graphics / computer-vision / dcgan
 - [GPT-Image-2 提示词工程](https://github.com/anbeime/skill) — Prompt as Code 原子化 Schema + 20 多个工业 JSON 模板，批量产出可控商业出图提示词  
   标签：GPT-Image-2 / 提示词工程 / 电商主图 / 海报 / JSON 模板
+- [VAR](https://github.com/FoundationVision/VAR) — [NeurIPS 2024 Best Paper Award][GPT beats diffusion] [sc  
+  标签：Jupyter Notebook / auto-regressive-model / autoregressive-models / diffusion-models
+- [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) — Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H  
+  标签：C++ / ai / cplusplus / diffusion
+- [dream-textures](https://github.com/carson-katri/dream-textures) — Stable Diffusion built-in to Blender  
+  标签：Python / ai / blender / blender-addon
+- [PaddleGAN](https://github.com/PaddlePaddle/PaddleGAN) — PaddlePaddle GAN library, including lots of interesting  
+  标签：Python / animeganv2 / basicvsrplusplus / cyclegan
 - [极简 Zine 海报](https://github.com/LiamGvchi/gc-minimal-zine-poster) — 诗性纸质极简海报生成：大留白 + 实验排版 + 单一强调色  
   标签：海报 / 图像生成 / 排版 / 设计
+- [mmagic](https://github.com/open-mmlab/mmagic) — OpenMMLab Multimodal Advanced, Generative, and Intellige  
+  标签：Jupyter Notebook / aigc / computer-vision / deep-learning
 - [IP as Logo](https://github.com/s1dashu/ip-as-logo-skill) — 极简可爱 IP 角色 logo 生成：圆润重形 + 双色 + 角落构图  
   标签：Logo / IP形象 / 图像生成 / 品牌
 - [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge/tree/main/skills/generate2dsprite) — 一句话生成 2D 游戏精灵图/动画帧：透明 PNG + GIF + 引擎就绪  
@@ -317,10 +385,42 @@
   标签：图像生成 / 摄影 / 编辑设计 / 抽象
 - [实景拼贴杂志海报](https://github.com/Zeejay0/gathered-scenes-zine-skill) — 把照片做成 tactile 极简拼贴杂志海报：真景为锚、插画成场、撕纸成界、纸面会呼吸  
   标签：拼贴 / 杂志 / 撕纸 / 海报
+- [qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) — Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136  
+  标签：JavaScript / agent-skill / character-reference / comfyui
+- [multidiffusion-upscaler-for-automatic1111](https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111) — Tiled Diffusion and VAE optimize, licensed under CC BY-N  
+  标签：Python / image-generation / large-image / multidiffusion
+- [StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) — StableSwarmUI, A Modular Stable Diffusion Web-User-Inter  
+  标签：C# / ai / image-generation / stable-diffusion
+- [DragGAN](https://github.com/OpenGVLab/DragGAN) — Unofficial Implementation of DragGAN - "Drag Your GAN: I  
+  标签：Python / draggan / gradio-interface / image-editing
+- [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) — SwarmUI (formerly StableSwarmUI), A Modular Stable Diffu  
+  标签：C# / ai / comfyui / csharp
 - [Sprite Gen 游戏素材生成](https://github.com/aldegad/sprite-gen) — 一句话生成游戏精灵图与透明动效：GPT/Grok 驱动，连字标、图生视频、调色板替换全流程  
   标签：游戏素材 / Sprite / 图生视频 / GPT / Grok
+- [snappy](https://github.com/KnpLabs/snappy) — PHP library allowing thumbnail, snapshot or PDF generati  
+  标签：PHP / hacktoberfest / html-to-image / html-to-pdf
+- [OmniGen](https://github.com/VectorSpaceLab/OmniGen) — OmniGen: Unified Image Generation. https://arxiv.org/pdf  
+  标签：Jupyter Notebook / diffusion / image / image-edit
+- [AnyDoor](https://github.com/ali-vilab/AnyDoor) — Official implementations for paper: Anydoor: zero-shot o  
+  标签：Python / image-composition / image-customization / image-editing
+- [gpt_image_playground](https://github.com/CookSleep/gpt_image_playground) — 支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 5.5 的图片  
+  标签：TypeScript / fal-ai / gemini / gpt-image
+- [Image-Super-Resolution-via-Iterative-Refinement](https://github.com/Janspiry/Image-Super-Resolution-via-Iterative-Refinement) — Unofficial implementation of Image Super-Resolution via  
+  标签：Python / ddpm / diffusion-probabilistic / image-generation
+- [Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) — Reverse-engineered Python API for Google Gemini web app  
+  标签：Python / ai / api / async
 - [Mono Color 单色编辑风生图](https://github.com/yanliudesign/mono-color-skill) — 单色/双色孔版印刷风编辑级图像生成，品牌一致、无 AI 味  
   标签：生图 / 单色 / Risograph / 编辑设计
+- [forge-neo-remi](https://github.com/beautifulrem/forge-neo-remi) — A faster, Gradio-free AI image workbench built on Forge  
+  标签：Python / anima / anime / controlnet
+- [HunyuanImage-3.0](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) — HunyuanImage-3.0: A Powerful Native Multimodal Model for  
+  标签：Python / image-generation / native-multimodal-model / 精选Skill
+- [takumi](https://github.com/kane50613/takumi) — Render JSX, HTML, and CSS to images, SVG, PDFs, or a pai  
+  标签：Rust / cloudflare-workers / gif / html-to-image
+- [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) — Official repository for MOSS-Image, a 5B-parameter base  
+  标签：Python / controllable-generation / foundation-models / image-generation
+- [Dreambooth-Stable-Diffusion](https://github.com/JoePenna/Dreambooth-Stable-Diffusion) — Implementation of Dreambooth (https://arxiv.org/abs/2208  
+  标签：Jupyter Notebook / ai / artificial-intelligence / image-generation
 - [Hand-Drawn Styles](https://github.com/threerocks/hand-drawn-styles) — 5 种手绘风格把内容转成可复制的图像提示词  
   标签：手绘 / 插画 / 提示词 / 风格库
 - [小红书笔记创作](https://github.com/comeonzhj/Auto-Redbook-Skills) — 从资料到成稿再到配图卡片：自动写小红书标题正文、渲染 8 种主题封面/正文卡片，可一键发布  
@@ -412,20 +512,68 @@
 
 <a id="cat-手绘图表" name="cat-手绘图表"></a>
 
-### 手绘图表（4）
+### 手绘图表（28）
 
+- [massCode](https://github.com/massCodeIO/massCode) — Local-first Markdown developer workspace: code snippets,  
+  标签：TypeScript / ai-assistant / api-client / bruno-alternative
 - [Excalidraw Diagram Skill](https://github.com/coleam00/excalidraw-diagram-skill) — 「会论证」的 Excalidraw 手绘图  
   标签：Excalidraw / 手绘 / 论证
 - [Axton Obsidian Visual](https://github.com/axtonliu/axton-obsidian-visual-skills) — Obsidian Canvas/Excalidraw/Mermaid 三件套  
   标签：Excalidraw / Obsidian / Mermaid / Canvas
+- [smart-excalidraw-next](https://github.com/liujuntao123/smart-excalidraw-next) — A smart, powerful, and beautiful excalidraw drawing tool  
+  标签：JavaScript / ai / chart / excalidraw
+- [revezone](https://github.com/revezone/revezone) — A lightweight local-first graphic-centric productivity t  
+  标签：TypeScript / brain-storms / canvas / capture-organize-distill-express
+- [excalidraw-cn](https://github.com/hijoebon/excalidraw-cn) — Excalidraw-CN 是支持中文手写和多画布的 Excalidraw 白板工具。Excalidraw-CN  
+  标签：TypeScript / canvas / chinese-fonts / draw
+- [ExcaliDash](https://github.com/ZimengXiong/ExcaliDash) — Self-hosted Excalidraw workspace and Excalidraw+ alterna  
+  标签：TypeScript / collaboration / diagrams / docker-compose
+- [ai-draw](https://github.com/bugkeep/ai-draw) — Create and edit drawings through conversation.  
+  标签：Python / ai-agent / ai-drawing / diagramming
 - [Excalidraw 手绘图表](https://github.com/majiayu000/claude-skill-registry) — 一句话生成可编辑的手绘风 Excalidraw 图表（流程图/架构图/时序图等 9 类）  
   标签：Excalidraw / 手绘 / 架构图 / 流程图
+- [excalidraw-collaboration](https://github.com/alswl/excalidraw-collaboration) — excalidraw with collaboration feature, self-hosting, and  
+  标签：collaboration / diagramming / excalidraw / 精选Skill
+- [drafft-ink](https://github.com/PatWie/drafft-ink) — Effortlessly self-host whiteboards. High-performance, cr  
+  标签：Rust / canvas / collaboration / excalidraw
+- [excalidraw-clone](https://github.com/mirayavandiepen/excalidraw-clone) — Excalidraw clone built with React and TypeScript.  
+  标签：TypeScript / canvas / cypress / drawing
+- [smart-draw](https://github.com/liujuntao123/smart-draw) — Draw any professional and beautiful diagram you can imag  
+  标签：JavaScript / ai / diagram / drawio
+- [Archscribe](https://github.com/lazypay/Archscribe) — Premium hand-drawn, dark-background animated architectur  
+  标签：Python / animation / architecture-diagram / codex-skill
+- [Loomic](https://github.com/fancyboi999/Loomic) — Open-source AI canvas design agent — alternative to Lova  
+  标签：TypeScript / ai / ai-agent / canva-alternative
+- [excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli) — Generate editable Excalidraw diagrams from DSL, JSON, or  
+  标签：TypeScript / agent-skills / ai-agents / automation
+- [inscribed](https://github.com/chunrapeepat/inscribed) — a slide-based tool for creating stop motion animations a  
+  标签：TypeScript / draw / excalidraw / react
+- [awesome-system-design](https://github.com/linnykoleh/awesome-system-design) — System design interview prep and reference: 36 problems  
+  标签：Python / caching / consistent-hashing / distributed-systems
+- [MarKing](https://github.com/l06066hb/MarKing) — Marking：现代化跨平台 Markdown 编辑器 - 专业级编辑体验 + 可视化表格编辑 + 强大导出功能  
+  标签：desktop-app / docx-export / excalidraw / 精选Skill
+- [excalidraw-converter](https://github.com/sindrel/excalidraw-converter) — A command line tool for porting Excalidraw diagrams to G  
+  标签：Go / confluence / conversion / diagram
+- [collabmd](https://github.com/andes90/collabmd) — Realtime collaboration for markdown folders, diagrams, a  
+  标签：JavaScript / collaboration / docs / excalidraw
+- [web-chaos-graph](https://github.com/yoavbls/web-chaos-graph) — Excalidraw graph showing major web tools and frameworks  
+  标签：excalidraw / frameworks / tools / 精选Skill
+- [excaliself](https://github.com/maciekzygmunt/excaliself) — Your team's whiteboard, on your server. Self-hosted Exca  
+  标签：TypeScript / collaboration / diagrams / docker
+- [excalidraw-full](https://github.com/BetterAndBetterII/excalidraw-full) — Excalidraw Full: Your Self-Hosted, Cloud-Ready Collabora  
+  标签：Go / byoc / excalidraw / 精选Skill
+- [erd-builder-pro](https://github.com/hadziqmtqn/erd-builder-pro) — ERD Builder Pro is a database design and documentation t  
+  标签：TypeScript / coding / data-engineering / data-visualization
+- [research-helper](https://github.com/ResearchHelper/research-helper) — THE reference manager with features including PDF readin  
+  标签：Vue / citation / excalidraw / markdown
+- [livecanvas](https://github.com/kaifcoder/livecanvas) — LiveCanvas is a modern, feature-rich collaborative white  
+  标签：TypeScript / convex / editorjs / excalidraw
 - [Excalidraw Skill (Robonuggets)](https://github.com/robonuggets/excalidraw-skill) — MCP 实时画布+截图自检迭代  
   标签：Excalidraw / MCP / 实时 / 自检
 
 <a id="cat-架构图表" name="cat-架构图表"></a>
 
-### 架构图表（37）
+### 架构图表（74）
 
 - [graphify](https://github.com/Graphify-Labs/graphify) — Turn any codebase, with its docs, SQL schemas, configs,  
   标签：Python / ai-agents / antigravity / ast
@@ -447,6 +595,8 @@
   标签：Diagram / SVG / Architecture / Blueprint
 - [Anatomy（技术概念等距插画）](https://github.com/wheresryan22/anatomy) — 把技术概念画成可交互的等距 SVG/WebGL 实体图：测试台、仪表、绘图仪等精密构件 + 四色光影 + 几何审计 + A4 海报导出  
   标签：等距插画 / 技术图解 / SVG / WebGL
+- [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) — Visualize any GitHub codebase: free interactive architec  
+  标签：TypeScript / ai / architecture-diagram / code
 - [Architecture Designer 架构设计](https://github.com/Jeffallan/claude-skills) — Jeffallan/claude-skills 子技能：从需求到 Mermaid 架构图 + ADR，做有取舍、有风险评审的系统设计  
   标签：架构设计 / Mermaid / ADR / 系统设计
 - [Fireworks Tech Graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) — 几何安全技术图+语义 GIF 动画  
@@ -455,36 +605,108 @@
   标签：Diagram / HTML / Mermaid / 架构图 / 可视化
 - [Draw.io Skill](https://github.com/Agents365-ai/drawio-skill) — 自然语言生成可编辑 .drawio 图表（UML/架构/ER/流程图），视觉自检 + 多轮打磨  
   标签：DrawIO / 图表 / 架构图 / UML
+- [MiaoYan](https://github.com/tw93/MiaoYan) — A light, native Markdown notebook for Mac, iPhone and iP  
+  标签：Swift / editor / ios / ipad
 - [Architecture Diagram Generator](https://github.com/Cocoon-AI/architecture-diagram-generator) — 暗色主题架构图（语义配色）  
   标签：架构图 / 暗色主题 / SVG / HTML
+- [mermaid-live-editor](https://github.com/mermaid-js/mermaid-live-editor) — Edit, preview and share mermaid charts/diagrams. New imp  
+  标签：TypeScript / diagrams / mermaid / 精选Skill
+- [yn](https://github.com/purocean/yn) — A highly extensible Markdown editor featuring version co  
+  标签：TypeScript / agent / chatgpt / deepseek
+- [mermaid-cli](https://github.com/mermaid-js/mermaid-cli) — Command line tool for the Mermaid library  
+  标签：JavaScript / cli / diagrams / mermaid
+- [pele](https://github.com/obsidianmd/pele) — Renders Mermaid diagrams faster than you'd run from a vo  
+  标签：TypeScript / charts / diagramming / diagrams
+- [markdown-preview-enhanced](https://github.com/shd101wyy/markdown-preview-enhanced) — One of the 'BEST' markdown preview extensions for Atom e  
+  标签：HTML / atom / atom-package / katex
+- [kroki](https://github.com/yuzutech/kroki) — Creates diagrams from textual descriptions!  
+  标签：JavaScript / api / blockdiag / bpmn
+- [tbls](https://github.com/k1LoW/tbls) — tbls is a CI-Friendly tool to document a database, writt  
+  标签：Go / bigquery / continuous-integration / database-document
 - [Oh My Mermaid 架构扫描](https://github.com/oh-my-mermaid/oh-my-mermaid) — 扫描代码库并按视角递归生成可浏览的 .omm 架构文档，把复杂 monorepo 拆成带导航的层次化视图  
   标签：架构图 / Mermaid / 代码扫描 / 文档
 - [Best Skills 合集](https://github.com/xstongxue/best-skills) — 14 个高质量 skill（drawio/excalidraw/codegen/PPT）  
   标签：合集 / DrawIO / Excalidraw / PPT
 - [stack-diagram](https://github.com/caru-ini/stack-diagram) — 云架构风格技术栈与系统架构图：真实品牌 Logo、分层与连线规范  
   标签：架构图 / 技术栈 / 云架构 / 系统设计 / 品牌Logo
+- [markstream-vue](https://github.com/Simon-He95/markstream-vue) — Multi-framework streaming Markdown renderers for AI apps  
+  标签：Vue / ai / ai-chat / angular
 - [PR Lens](https://github.com/coldteadotai/pr-lens) — 把代码改动/系统画成动画架构图与数据流图，可独立成图或附在 Pull Request 评论里  
   标签：架构图 / 数据流 / Pull Request / 动画 SVG
+- [AsciidocFX](https://github.com/asciidocfx/AsciidocFX) — Asciidoc Editor and Toolchain written with JavaFX 21 (Bu  
+  标签：Java / asciidoc / asciidoctor / ditaa
+- [Ferrite](https://github.com/OlaProeis/Ferrite) — A fast, lightweight text editor for Markdown, JSON, YAML  
+  标签：Rust / cross-platform / editor / egui
+- [mermaid-rs-renderer](https://github.com/1jehuang/mermaid-rs-renderer) — A fast native Rust Mermaid diagram renderer. No browser  
+  标签：Rust / cli / diagram / flowchart
 - [TerraVision 云架构图](https://github.com/patrickchugh/terravision) — 用 AWS/Azure/GCP 官方图标集画云架构图，支持从 Terraform 代码生成或从 JSON 渲染  
   标签：云架构 / AWS / Azure / GCP / Terraform
 - [Pretty Mermaid 美化](https://github.com/imxv/Pretty-mermaid-skills) — 把 Mermaid 语法渲染成 15+ 主题的美观 SVG/PNG/ASCII 图，本地运行无需浏览器  
   标签：Mermaid / 图表 / SVG
+- [flux-markdown](https://github.com/xykong/flux-markdown) — Markdown Preview Enhanced for macOS QuickLook  
+  标签：Swift / developer-tools / gfm / katex
+- [vscode-markdown-pdf](https://github.com/yzane/vscode-markdown-pdf) — Markdown converter for Visual Studio Code  
+  标签：HTML / markdown / mermaid / pdf
 - [RelaDraw](https://github.com/reladraw/reladraw) — 相对坐标的图文法生成可手写排布感的 SVG，CLI/网页/智能体三端通用  
   标签：图表 DSL / SVG / 文本绘图 / 零依赖
+- [ngx-markdown](https://github.com/jfcere/ngx-markdown) — Angular markdown component/directive/pipe/service to par  
+  标签：TypeScript / angular / clipboard / clipboardjs
 - [SeeCode](https://github.com/Aryanutkarsh/SeeCode) — 用紧凑 JSON 规范生成 45 类可动画、可探索的编辑级图表（架构/流程/时序/状态机…）  
   标签：图表 / 动画图 / 架构图 / 可交互
 - [Lanshu Animated Architecture Diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) — Create a polished black-background hand-drawn technical diag  
   标签：图表
 - [OpenFlowKit](https://github.com/openflowkit/openflowkit) — 本地优先的实时协作图表画布，智能体通过 MCP 在你的仓库旁画、改、存图表  
   标签：图表画布 / MCP / 本地优先 / 实时协作
+- [prisma-erd-generator](https://github.com/keonik/prisma-erd-generator) — Generate an ER Diagram based on your Prisma schema every  
+  标签：TypeScript / entity-relationship-diagram / hacktoberfest / mermaid
+- [mermaid-live-editor](https://github.com/mermaidjs/mermaid-live-editor) — Location has moved to https://github.com/mermaid-js/merm  
+  标签：JavaScript / mermaid / 精选Skill
 - [Anthropic Style Diagram 克劳德风架构图](https://github.com/rookie-ricardo/erduo-skills) — 用 SVG 画出 Anthropic/Claude 视觉语言的技术图，渲染脚本接管配色、主题、几何审计与 PNG 导出，作者逆向 Claude 网页绘图规范重建  
   标签：架构图 / SVG / Anthropic 风格 / PNG 导出 / 技术配图
 - [活体架构监控面板](https://github.com/ythx-101/live-panel-skill) — 从一份 JSON 配置生成终端风格「一直运行的」架构图/监控面板动画，并渲染为 mp4  
   标签：架构图 / 监控面板 / 动画 / mp4 / 数据可视化
+- [hexo-theme-arknights](https://github.com/Yue-plus/hexo-theme-arknights) — 明日方舟罗德岛阵营的 Hexo 主题，支持数学公式、Mermaid图表、多种评论系统（Valine、Gitalk  
+  标签：JavaScript / arknights / artalk / giscus
+- [argo](https://github.com/xark-argo/argo) — ARGO is an open-source AI Agent platform that brings Loc  
+  标签：Python / agent / agentic-ai / ai
+- [treemd](https://github.com/Epistates/treemd) — A terminal markdown viewer. Browse a document by its out  
+  标签：Rust / agent-skills / claude-code / cli
+- [merman](https://github.com/Latias94/merman) — Mermaid.js, but headless, in Rust.  
+  标签：Rust / mermaid / mermaid-js / rust
 - [SVG Diagram](https://github.com/bybit-exchange/svg-diagram) — 手绘风、零依赖的 SVG 架构/流程/时序图 Agent Skill，自带 lint 门禁与 CJK 安全  
   标签：SVG / 架构图 / 流程图 / 零依赖
+- [jekyll-spaceship](https://github.com/jeffreytse/jekyll-spaceship) — A Jekyll plugin to provide powerful supports for table,  
+  标签：Ruby / awesome / diagram / emoji
+- [mcp-mermaid](https://github.com/hustcc/mcp-mermaid) — Generate mermaid diagram and chart with AI MCP dynamical  
+  标签：TypeScript / mcp / mcp-server / mermaid
+- [wiki-go](https://github.com/leomoon-studios/wiki-go) — A modern, feature-rich, databaseless flat-file wiki plat  
+  标签：Go / access-control / collaboration / docker
+- [mermerd](https://github.com/KarnerTh/mermerd) — Create Mermaid-Js ERD diagrams from existing tables  
+  标签：Go / erd / erdiagram / mermaid
+- [vscode-markdown-editor](https://github.com/zaaack/vscode-markdown-editor) — A vscode extension to make your vscode become a full-fea  
+  标签：TypeScript / echarts / graphviz / katex
+- [Paperling](https://github.com/Razee4315/Paperling) — A minimal, distraction-free markdown editor built with T  
+  标签：TypeScript / ai / cross-platform / desktop-app
+- [termaid](https://github.com/fasouto/termaid) — Render Mermaid diagrams in your coding agent  
+  标签：Python / cli / coding-agent / diagrams
+- [Markdown-Viewer](https://github.com/ThisIs-Developer/Markdown-Viewer) — A Markdown Editor That Lives in Your Browser, Desktop, a  
+  标签：JavaScript / client-side / desktop-app / diagram
+- [smart-illustrator](https://github.com/axtonliu/smart-illustrator) — AI-powered article illustrations with intelligent positi  
+  标签：TypeScript / ai-illustration / best-effort / claude-code
+- [zero-md](https://github.com/zerodevx/zero-md) — Ridiculously simple zero-config markdown displayer  
+  标签：JavaScript / customelements / highlightjs / katex
+- [TizuMark-Markdown-Editor](https://github.com/tizuio/TizuMark-Markdown-Editor) — 轻量级跨平台 Markdown 编辑器（Windows 平台，macOS/Linux 规划中）：WYSIWYG  
+  标签：JavaScript / editor / free / katex
+- [prismantis](https://github.com/NahumLitvin/prismantis) — Colorful, themeable Claude Code replies: tables, code, d  
+  标签：TypeScript / claude-code / claude-code-mod / claude-code-plugin
+- [mermaid-gitbook](https://github.com/mermaidjs/mermaid-gitbook) — Documentation has been moved to docs in https://github.c  
+  标签：JavaScript / mermaid / 精选Skill
+- [mermaid-filter](https://github.com/raghur/mermaid-filter) — Pandoc filter for creating diagrams in mermaid syntax bl  
+  标签：JavaScript / mermaid / pandoc / pandoc-filter
 - [FigGenie 顶会论文插图](https://github.com/Sleepy-Avacado/FigGenie-paper-diagram-skill) — 按 OSDI/ICLR 等顶会规范画出版级论文配图 SVG：架构图、机制图与 Figure 1，可转可编辑 PPT  
   标签：论文配图 / SVG / 架构图 / Figure 1 / 学术
+- [Moji](https://github.com/alexishida/Moji) — Open Markdown files like PDFs. A lightweight, clean desk  
+  标签：TypeScript / codemirror / cross-platform / desktop-app
 - [Open Diagram 架构图](https://github.com/lukendeasy/open-diagram) — 文本或 Mermaid 转 SVG/PNG 架构图，先量标签再报告布局问题，迭代修到零问题  
   标签：架构图 / SVG / Mermaid / 布局校验
 - [Mermaid Skill](https://github.com/Agents365-ai/mermaid-skill) — 自然语言转 .mmd + 校验 + 导出  
@@ -776,7 +998,7 @@
 
 <a id="cat-remotion" name="cat-remotion"></a>
 
-### Remotion（44）
+### Remotion（66）
 
 - [remotion](https://github.com/remotion-dev/remotion) — Make videos programmatically with React  
   标签：TypeScript / javascript / react / video
@@ -816,34 +1038,78 @@
   标签：Remotion / 口播视频 / 解说视频 / 动效
 - [remocn](https://github.com/Remocn/remocn) — Production-ready animations, transitions, backgrounds, a  
   标签：TypeScript / ai-agents / claude-code / demo-video
+- [react-video-editor](https://github.com/openvideodev/react-video-editor) — Online react video editor using remotion. Capcut and can  
+  标签：TypeScript / canva / capcut / react
 - [Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill) — Claude Code 用 Remotion 生成视频（MIT 协议）  
   标签：Remotion / Claude / 模板 / 动画
 - [Haidrrrry Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill) — Claude Code 用 Remotion 生成视频（模板+动画+渲染，MIT）  
   标签：Remotion
+- [opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) — Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 | Copy-ready prom  
+  标签：claude / claude-code / motion-graphics / 精选Skill
+- [github-unwrapped](https://github.com/remotion-dev/github-unwrapped) — Your coding year in review  
+  标签：TypeScript / github / remotion / unwrapped
+- [github-unwrapped-2022](https://github.com/remotion-dev/github-unwrapped-2022) — Your coding year in review #GitHubUnwrapped  
+  标签：TypeScript / github / react / remotion
+- [trailer](https://github.com/remotion-dev/trailer) — The promo video for Remotion  
+  标签：TypeScript / remotion / 精选Skill
 - [产品视频 Remotion 工厂](https://github.com/TechNomadCode/AI-Product-Development-Toolkit) — 一句话 brief 经用户审批后，从想法到带声音 MP4 的 Remotion 视频工厂  
   标签：Remotion / 产品视频 / 故事板门禁 / 代码生成 / MP4
+- [AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory) — AI video factory: from one topic to a finished, multilin  
+  标签：TypeScript / ai-video / animation / claude
 - [Remotion 发布视频](https://github.com/shadcn-labs/snapcn) — 从简报、分镜到手工调校 Remotion 场景并渲染审核，专门面向 Product Hunt / X 的产品发布片  
   标签：Remotion / 发布视频 / Product Hunt / 分镜 / 产品演示
+- [clip-js](https://github.com/mohyware/clip-js) — online video editor built with nextjs, remotion and ffmp  
+  标签：TypeScript / canvas / editor / ffmpeg
+- [mortiflix-oss](https://github.com/GTKottman/mortiflix-oss) — A motion design studio on your own machine: Claude makes  
+  标签：JavaScript / ai-agents / claude / claude-code
+- [podcast-maker](https://github.com/FelippeChemello/podcast-maker) — Fully automated video maker using motion graphics and te  
+  标签：TypeScript / nodejs / podcast / podcast-maker
 - [Remotion Video Toolkit](https://github.com/sundial-org/awesome-openclaw-skills) — 用 Remotion + React 程序化生成视频：动画/字幕/3D/图表/渲染全流程  
   标签：Remotion / React / 视频生成 / 程序化视频 / 字幕
 - [3D 卡通竖屏短片](https://github.com/fahniazz/claude-shorts-skills) — 用 three.js 加 Remotion 把故事做成 55-70 秒 2D 角色在 3D 世界的竖屏卡通短片，全本机出片  
   标签：卡通短片 / three.js / Remotion / 竖屏
+- [Mockoops](https://github.com/Just-Moh-it/Mockoops) — Create beautiful animations from boring screen recording  
+  标签：JavaScript / animation / browser / canvas
 - [VVV 可复用视频模板](https://github.com/actionow-ai/vvv) — 做一次可编辑视频模板，反复套用生成个性化成片：支持抖音/小红书分享链接逆向复刻  
   标签：视频模板 / 可编辑工程 / 复刻 / 婚礼影片 / 批量生成
+- [kinetograph](https://github.com/0xS4N4TG/kinetograph) — A blazingly fast programmatic video engine, made for age  
+  标签：TypeScript / agents / ai-agents / ffmpeg
+- [livecanvas](https://github.com/pengchujin/livecanvas) — 一句话，做成有封面、有动画的 Live 图。Turn a sentence into a Live Photo  
+  标签：Python / agent-skills / codex / live-photo
+- [fy-code-animation](https://github.com/Akillll-DuoHe/fy-code-animation) — 把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 Dee  
+  标签：TypeScript / animation / chinese / code-animation
 - [Remotion Bits](https://github.com/av/remotion-bits) — https://github.com/user-attachments/assets/2a5760fe-1886-449  
   标签：Remotion
 - [人后大字竖屏包装](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) — 竖屏口播的「人后大字」Remotion 包装流：抠像人物叠在背景大字之上，真图卡 + 双语字幕 + 黑透一屏看懂  
   标签：竖屏口播 / 人后大字 / 抠像 / 双语字幕
 - [Remotion Video Skill](https://github.com/wshuyi/remotion-video-skill) — Remotion 编程视频 + TTS 语音合成  
   标签：视频 / Remotion / TTS / 编程
+- [ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) — AI filmmaking camera control with Seedance 2.5 and three  
+  标签：TypeScript / ai-filmmaking / ai-video / camera-control
+- [creator-generalist](https://github.com/codepawl/creator-generalist) — AI agent skills to be professional at 2D and 3D  
+  标签：Python / 2d-animation / 3d / agent-skills
 - [Agentic Product Demo](https://github.com/alexwtlf/agentic-product-demo) — 用 Remotion 拍摄/动画/加字幕并可选配乐，产出落地页、文档、应用商店与社媒的产品演示片  
   标签：Remotion / 产品演示 / 动效 / 标题卡 / 配乐
+- [claude-youtube-editor](https://github.com/hassancs91/claude-youtube-editor) — Record the talking head, Claude Code does the rest: the  
+  标签：TypeScript / agent-skills / assemblyai / claude
+- [animation-styles](https://github.com/deenukhan/animation-styles) — 39 animation styles drawn in code with Remotion, as a Cl  
+  标签：TypeScript / animation / claude-code / claude-skill
+- [OpenVideo](https://github.com/Bomx/OpenVideo) — AI video production skill for agents: HeyGen avatars, Se  
+  标签：Python / agent-skill / ai-video / ffmpeg
 - [Remotion 生产级视频专家](https://github.com/Mathews-Tom/armory) — 把 Remotion 做成生产级技能：音画同步/网络字体/Tailwind 全配齐，附 16 个规则文件与解说/产品演示/数据可视化三套模板  
   标签：Remotion / React / 程序化视频 / 音画同步 / 数据动画
 - [Remotion 视频代理工作流](https://github.com/frankxai/awesome-motion-design-agent-skills) — 从画幅帧率到场景分镜再到 MP4 渲染，一套确定性的 Remotion 视频工作流  
   标签：Remotion / 视频工作流 / React / 程序化视频 / MP4
+- [jiang-clips](https://github.com/ayush-that/jiang-clips) — Automated pipeline that converts long-form YouTube video  
+  标签：TypeScript / content-automation / ffmpeg / reels
+- [editor-pro-max](https://github.com/soyenriquerocha/editor-pro-max) — AI-powered video editor by @soyenriquerocha — built with  
+  标签：TypeScript / ai / claude-code / motion-graphics
+- [template-tiktok](https://github.com/remotion-dev/template-tiktok) — Generate TikTok-style captions with Whisper.cpp  
+  标签：TypeScript / captions / remotion / tiktok
 - [Motion Design Skills](https://github.com/iart-ai/motion-design-skills) — 动效设计基础/引擎/品牌元素技能集  
   标签：Remotion
+- [weilanx-claude-videos](https://github.com/Azure12355/weilanx-claude-videos) — Hand-drawn and pixel-art explainer videos written entire  
+  标签：TypeScript / animation / explainer-video / pixel-art
 - [剪贴纸解说](https://github.com/0xS4N4TG/papercut-explainer) — 从一条链接一句话做出剪贴纸风格的竖屏解说片，九个技能 + Remotion 库串联  
   标签：剪贴纸风 / Remotion / 竖屏解说
 - [Remotion 成片组装](https://github.com/calesthio/generative-media-skills) — 把生成/自有素材用 Remotion 组装成片，含字幕、音频、无障碍与逐帧 QA  
@@ -1122,48 +1388,104 @@
 
 <a id="cat-字幕-配音" name="cat-字幕-配音"></a>
 
-### 字幕/配音（29）
+### 字幕/配音（72）
 
 - [CLI Anything 字幕生成](https://github.com/HKUDS/CLI-Anything) — HKUDS 出品：一条命令完成视频转写→字幕优化→翻译→烧录，支持 99 种语言与 38 种目标语言，本地 Whisper 免费  
   标签：字幕 / 转写 / 翻译 / 本地化 / 烧录
+- [autoclip](https://github.com/zhouxiaoka/autoclip) — AutoClip｜The open-source OpusClip alternative — local-fi  
+  标签：Python / ai-agent / ai-video-editor / claude-code
 - [Claude Watch 视频理解](https://github.com/bradautomates/claude-video) — 让 Claude 观看并理解视频：下载、抽帧、转录、回答视频内容问题  
   标签：视频理解 / 转录 / 抽帧 / 分析
 - [卡卡字幕助手](https://github.com/WEIFENG2333/VideoCaptioner) — 转写、断句校正、翻译到烧录样式的字幕全流程，字幕方向的老牌高星开源项目  
   标签：字幕 / 语音转写 / 翻译 / 烧录 / 长视频
 - [KrillinAI 字幕](https://github.com/krillinai/KrillinAI) — AI Agent 视频字幕技能：平台字幕下载 / Whisper 识别 / 翻译 / 双语 SRT  
   标签：字幕 / 视频 / 翻译 / Whisper
+- [voice-pro](https://github.com/abus-aikorea/voice-pro) — Gradio WebUI for creators and developers, featuring key  
+  标签：Python / audiobook / faster-whisper / gradio
+- [VidBee](https://github.com/nexmoe/VidBee) — Download video and audio from 1000+ sites, transcribe lo  
+  标签：TypeScript / ai-summary / audio-downloader / audio-transcription
 - [Auto-Editor 转录剪辑](https://github.com/WyattBlue/auto-editor) — 把音视频转录成文字或字幕，再按说话内容切掉或保留对应片段  
   标签：转录 / 字幕 / Whisper / 按内容剪辑 / 本地处理
 - [SmartSub](https://github.com/buxuku/SmartSub) — 视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / Fu  
   标签：TypeScript / deepseek / faster-whisper / fireredasr
 - [Video Caption Generator 视频字幕](https://github.com/ericosiu/ai-marketing-skills) — ericosiu/ai-marketing-skills 子技能：把视频自动生成可读、带品牌风格的字幕与标题卡  
   标签：字幕 / 视频 / 短视频 / 社媒
+- [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) — Whisper & Faster-Whisper standalone executables for thos  
+  标签：asr / ctranslate2 / diarization / 精选Skill
+- [anysub](https://github.com/pluja/anysub) — Turn audio and video into subtitles with an easy-to-use  
+  标签：TypeScript / ai / audio-to-text / docker
 - [原生字幕拼图](https://github.com/chengyi-ai/native-subtitle-quote-image) — 保留视频内嵌字幕精确取帧，生成 3:4 社交长图，两种字幕模式从不混用  
   标签：字幕拼图 / 取帧 / 社交长图 / JPG
 - [WhisperJAV](https://github.com/meizhong986/WhisperJAV) — ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, W  
   标签：Python / aitranslate / hallucination / japanese
+- [auto-subtitle](https://github.com/m1guelpf/auto-subtitle) — Automatically generate and overlay subtitles for any vid  
+  标签：Python / ffmpeg / openai-whisper / subtitle-generator
 - [BaoCut 本地字幕剪辑](https://github.com/JimLiu/baocut) — 全本地转录/字幕/翻译/配音/切条，隐私零延迟、无需云 API  
   标签：字幕 / 转录 / 配音 / 本地
 - [N46Whisper](https://github.com/Ayanaminn/N46Whisper) — Whisper based Japanese subtitle generator  
   标签：Jupyter Notebook / Skill
+- [subsai](https://github.com/absadiki/subsai) — Subtitles generation tool (Web-UI + CLI + Python package  
+  标签：Python / cli / subtitles / subtitles-generator
+- [transcribe-anything](https://github.com/zackees/transcribe-anything) — Multi-backend whisper app. Blazing fast. Mac-arm optimiz  
+  标签：Python / cli / diarization / python
+- [yt-whisper](https://github.com/m1guelpf/yt-whisper) — Using OpenAI's Whisper to automatically generate YouTube  
+  标签：Python / ffmpeg / openai / openai-whisper
 - [GooseWorks 字幕烧录](https://github.com/gooseworks-ai/goose-skills) — 为竖屏成片烧录字幕：按真实音频逐词定时，Pillow+ffmpeg 烧录，支持分屏/CTA 卡  
   标签：字幕 / 烧录 / Whisper / 竖屏 / 视频广告
 - [video-subtitle-generator](https://github.com/YaoFANGUK/video-subtitle-generator) — 视频音频生成字幕，生成srt文件。无需申请第三方API，本地实现音频转文本。基于Transformer的视频字幕  
   标签：Python / audio2text / generation / srt
 - [VideoSubtitleGenerator](https://github.com/buxuku/VideoSubtitleGenerator) — 批量为本地视频生成字幕文件，并可将字幕文件翻译成其它语言， 跨平台支持 window, mac 系统  
   标签：JavaScript / subtitle / translate / whisper
+- [Cueaxis](https://github.com/Blue-B/Cueaxis) — A free, local desktop app to extract subtitles (SRT) fro  
+  标签：JavaScript / desktop-app / electron / hy-mt3
+- [MioSub](https://github.com/corvo007/MioSub) — 一站式全自动字幕生成软件，下载、转录、翻译、压制全流程覆盖，无需人工介入 / One-stop automate  
+  标签：TypeScript / alignment / ass-subtitles / captions
 - [Clipify](https://github.com/louisedesadeleer/clipify) — 长视频一键转社媒竖屏短片：自动找梗 + 人脸跟随 + 烧录字幕  
   标签：视频 / 剪辑 / 字幕 / 短视频
 - [Video Subtitles](https://github.com/sundial-org/awesome-openclaw-skills) — 音视频转 SRT 字幕 + 翻译 + 硬字幕烧录  
   标签：字幕 / 转写 / 翻译 / Whisper / 硬字幕
+- [video-fetcher-to-markdown](https://github.com/JimmySadek/video-fetcher-to-markdown) — Portable AI-agent skill: turn YouTube, Instagram, TikTok  
+  标签：Python / agent-skills / claude-code / claude-code-skill
 - [即创视频字幕添加](https://github.com/bytedance/agentkit-samples) — 字节官方 agentkit 技能：为本地视频自动添加/嵌入字幕，覆盖加字幕、打字幕、字幕嵌入等场景  
   标签：字幕 / 视频 / 字节官方 / 短视频 / 自动嵌入
+- [TeroSubtitler](https://github.com/URUWorks/TeroSubtitler) — Tero Subtitler is an open source, cross-platform, and fr  
+  标签：Pascal / ai / audio-to-text / blu-ray
+- [subcast](https://github.com/joeseesun/subcast) — 海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitle  
+  标签：TypeScript / ai-assistant / bilingual / desktop-app
+- [AudioToText](https://github.com/Carleslc/AudioToText) — Transcribe and translate audio to text using Whisper and  
+  标签：Jupyter Notebook / audio / audio-processing / captions
+- [Aria](https://github.com/sayksii/Aria) — ARIA - AI Realtime Intelligent Audio | Universal real-ti  
+  标签：Python / accessibility / ai / python
+- [subtitler](https://github.com/dmtrKovalenko/subtitler) — Free on-device web app for audio transcribing and render  
+  标签：ReScript / ai / rescript / subtitles
+- [asmr-dubber](https://github.com/EveningStudy/asmr-dubber) — 日语／英语／中文音视频 → 中文/英文配音与字幕。支持音色克隆、双语混音、RTF 空间处理、人声分离、批量处理和  
+  标签：Python / ai-dubbing / asmr / asr
+- [whisper-website](https://github.com/Kabanosk/whisper-website) — Self-hosted web application, which can be used to conver  
+  标签：Python / audio-to-text / fastapi / open-source
 - [VideoCut 字幕](https://github.com/zrt-ai-lab/opencode-skills/tree/main/videocut-subtitle) — Whisper 转录→纠错→烧录：中文视频字幕一条龙（FFmpeg）  
   标签：字幕 / Whisper / 转录 / FFmpeg / 视频
+- [universal-content-intake](https://github.com/YIAN6557/universal-content-intake) — One-link downloader for the Mac (videos, documents, imag  
+  标签：Python / downloader / google-apps-script / macos
+- [HaizFlow](https://github.com/MachHongHai/HaizFlow) — Free Windows desktop app for AI video translation, subti  
+  标签：Python / batch-processing / ffmpeg / gemini
 - [原稿校字幕 SRT Enhancer](https://github.com/dean9703111/ai-agent-skill-for-video-workflow) — 拿原始逐字稿当标准答案，语义比对修正 SRT 的错别字、专名与中英数字空格，时间戳一丝不动  
   标签：SRT校对 / 逐字稿对齐 / 中文排版 / 专名修正 / ASR纠错
+- [VideoHub](https://github.com/cacity/VideoHub) — VideoHub 是一款本地化多平台视频处理与智能剪辑工具，支持 YouTube、抖音/TikTok、Insta  
+  标签：Python / ai-video / coding-agents / ffmpeg
+- [whisper_real_time_translation](https://github.com/mldljyh/whisper_real_time_translation) — The subtitles and translations are generated in real-tim  
+  标签：Python / faster-whisper / real-time / speech-to-text
+- [opensubs](https://github.com/open-subs/opensubs) — Subtitle any video without uploading it. Whisper, transl  
+  标签：TypeScript / ass-subtitles / local-first / privacy
+- [WhisperTimeSync](https://github.com/EtienneAb3d/WhisperTimeSync) — Synchronize Whisper's timestamps over an existing accura  
+  标签：Java / aligner / asr / nlp
+- [whisply](https://github.com/tsmdt/whisply) — Fast, cross-platform CLI and GUI for batch transcription  
+  标签：Python / asr / automatic-speech-recognition / mlx
+- [tscaps](https://github.com/francozanardi/tscaps) — Open-source video editor, in your browser. Focused on an  
+  标签：TypeScript / ai-captions / animated-captions / animated-subtitles
 - [BibiGPT 视频总结](https://github.com/JimmyLv/bibigpt-skill) — 跨 30+ 平台视频/音频总结转写，并一键重制成 TikTok 竖屏 MV  
   标签：视频总结 / 字幕提取 / 播客笔记 / B 站 / TikTok
+- [subarr](https://github.com/coaxk/subarr) — The coordination, measurement, and quality layer that su  
+  标签：Python / arr-stack / bazarr / docker
 - [翻译字幕](https://github.com/jianshuo/claude-skills) — 王建硕：字幕翻译 skill（多语言+时间码保持）  
   标签：字幕翻译 / 多语言 / SRT
 - [烧字幕](https://github.com/jianshuo/claude-skills/tree/main/wjs-burning-subtitles) — 王建硕：字幕烧录 skill（SRT 时间码+字体样式+FFmpeg 编码）  
@@ -1178,10 +1500,40 @@
   标签：字幕 / 转写 / SRT
 - [Wjs Translating Subtitles](https://github.com/jianshuo/claude-skills) — Use when the user has an SRT (or transcript text) in one language and wants it translated to another, with punctuation-bounded re-segmentation so c...  
   标签：字幕 / 转写 / SRT
+- [chopify](https://github.com/mehbul/chopify) — Free local AI video clipper for Shorts, Reels and TikTok  
+  标签：Python / ai-video / captions / content-creation
+- [Faster-Whisper-XXL-GUI](https://github.com/cbro33/Faster-Whisper-XXL-GUI) — GUI for Faster‑Whisper‑XXL transcription tool: download  
+  标签：Python / ai / audio-transcription / desktop-app
+- [whisper-subs](https://github.com/GeiserX/whisper-subs) — Jellyfin plugin for local AI-powered subtitle generation  
+  标签：C# / accessibility / ai / ai-subtitles
 - [YouTube Captions 字幕导出](https://github.com/artemchuikin/youtube-skills) — 读取任意公开 YouTube 视频的带时间戳字幕：引用/翻译/无障碍/导出 SRT、VTT  
   标签：YouTube / 字幕 / SRT / VTT / 无障碍
 - [Oil 中文字幕全流程](https://github.com/oil-oil/oil-subtitle) — 转录-语义校对-预览审校-烧录全流程，带人脸避让与中英 SRT 翻译  
   标签：中文字幕 / ASR / 烧录 / 人脸避让 / 双语字幕
+- [finesub](https://github.com/caca2331/finesub) — Long-form audio/video to accurate subtitles on your own  
+  标签：Python / asr / chinese / danmaku
+- [kando](https://github.com/yldm-tech/kando) — Learn a language from videos in that language: downloads  
+  标签：Go / bilingual-subtitles / desktop-app / go
+- [GPT_subtitles](https://github.com/Ifan24/GPT_subtitles) — Download YouTube video (or supply your own) and generate  
+  标签：Jupyter Notebook / gpt / subtitles / translation
+- [recordscript](https://github.com/Recordscript/recordscript) — Cross-platform screen recorder, transcript, subtitle. Bu  
+  标签：Rust / rust / screen-recorder / subtitle
+- [subtitles_translator](https://github.com/viking-man/subtitles_translator) — A program for automatically generating subtitles for vid  
+  标签：Python / ffmpeg / subtitles / video
+- [cutawan](https://github.com/JeremySNR/cutawan) — Free, open-source desktop video clipper for podcasts and  
+  标签：TypeScript / active-speaker-detection / ai-video / auto-reframe
+- [ai-highlight-clip](https://github.com/toki-plus/ai-highlight-clip) — AI Highlight Clip turns courses, interviews, and livestr  
+  标签：Python / ai-content-creation / automation / content-creation
+- [dubworld](https://github.com/alexturkey/dubworld) — Local-first AI video dubbing pipeline: transcription, tr  
+  标签：Python / cuda / dubbing / machine-translation
+- [auto-edit-workspace](https://github.com/dean9703111/auto-edit-workspace) — AI 自動剪輯工作區：放好素材，用白話文跟 Claude Code、Codex、MiniMax Code、Cur  
+  标签：JavaScript / agent-skills / agents-md / ai-agent
+- [editor](https://github.com/MakeMyClip/editor) — Open-source AI video editor for Claude Code and any MCP  
+  标签：TypeScript / agent-skills / ai-video-editor / captions
+- [subforge](https://github.com/deusjin/subforge) — Rust CLI for AI subtitle workflows: transcribe, segment,  
+  标签：Rust / cli / faster-whisper / ffmpeg
+- [dub-anything](https://github.com/swax/dub-anything) — A tool that allows AI to direct the dubbing process, use  
+  标签：Python / ai-dubbing / cuda / dubbing
 
 <a id="cat-ai-视频" name="cat-ai-视频"></a>
 
@@ -1684,7 +2036,7 @@
 
 <a id="cat-方法论" name="cat-方法论"></a>
 
-### 方法论（146）
+### 方法论（252）
 
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anyt  
   标签：TypeScript / agent-skills / ai / android
@@ -1708,6 +2060,8 @@
   标签：Word / DOCX / 文档 / 办公
 - [PDF 处理（Anthropic 官方）](https://github.com/anthropics/skills/tree/main/skills/pdf) — 读/合并/拆分/加水印/填表/OCR：PDF 全流程处理  
   标签：PDF / 文档 / OCR / 表格抽取 / Anthropic
+- [prompts.chat](https://github.com/f/prompts.chat) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and col  
+  标签：MDX / ai / artificial-intelligence / awesome-list
 - [orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscrip  
   标签：TypeScript / agent-ide / ai-agents / automation
 - [cc-switch](https://github.com/farion1231/cc-switch) — A cross-platform desktop All-in-One assistant for Claude  
@@ -1716,6 +2070,8 @@
   标签：Python / agents / llms / python
 - [caveman](https://github.com/JuliusBrussee/caveman) — why use many token when few token do trick. Skill + loca  
   标签：Go / ai / anthropic / caveman
+- [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) — 21 Lessons, Get Started Building with Generative AI  
+  标签：Jupyter Notebook / ai / azure / chatgpt
 - [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent Context Across Sessions for Every Agent – Cap  
   标签：TypeScript / ai / ai-agents / ai-memory
 - [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at wo  
@@ -1744,12 +2100,18 @@
   标签：Python / agent / ai / anthropic
 - [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — Bash is all you need - A nano claude code–like 「agent ha  
   标签：Python / agent / agent-development / ai-agent
+- [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Guides, papers, lessons, notebooks and resources for pro  
+  标签：MDX / agent / agents / ai-agents
 - [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job applica  
   标签：Python / ai / ai-agents / career
 - [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — Leaked system prompts of ChatGPT, Claude, Gemini and mor  
   标签：Python / ai / ai-agents / ai-prompts
+- [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — OmO: Just type "mass ulw" keyword with your prompt. Now  
+  标签：TypeScript / ai / ai-agents / anthropic
 - [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — from vibe coding to agentic engineering - practice makes  
   标签：HTML / agentic-ai / agentic-coding / agentic-engineering
+- [i-have-adhd](https://github.com/ayghri/i-have-adhd) — A skill to stop your coding agent from burying the answe  
+  标签：Python / adhd / claude- / claude-code-plugin
 - [i-have-adhd 输出整形](https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd) — 让 AI 先给答案/步骤化/不废话：ADHD 风格输出规范（22k 爆款）  
   标签：输出风格 / ADHD / 效率 / 方法论
 - [Conversion Copywriting](https://github.com/coreyhaines31/marketingskills) — Corey Haines 出品：转化型营销文案技能，写首页/落地页/定价页等任何需要说服与转化的页面文案  
@@ -1768,14 +2130,20 @@
   标签：Python / agent-skills / agentic-code / agentic-coding
 - [open-code-review](https://github.com/alibaba/open-code-review) — Secure, fast, efficient, battle-tested at Alibaba's scal  
   标签：Go / agent / agent-skills / code-review
+- [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Teach your agent to use Obsidian and open formats includ  
+  标签：Shell / agents / agentskills / bases
 - [cherry-studio](https://github.com/CherryHQ/cherry-studio) — Your AI workspace for models, agents, and productivity.  
   标签：TypeScript / agent-skills / agent-workspace / agentic-workspace
 - [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) — The awesome collection of OpenClaw skills. 5,400+ skills  
   标签：agent-skills / awesome / awesome-list / Skill
+- [CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) — LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK,  
+  标签：agents / ai / chatgpt / 精选Skill
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) — The open-source, self-hosted AI platform. Unified access  
   标签：TypeScript / agentic-ai / ai / ai-agents
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) — Reverse Engineering / Authorized Penetration Testing / S  
   标签：PowerShell / Skill
+- [prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — An AI prompt optimizer for writing better prompts and ge  
+  标签：TypeScript / ai-prompts / ai-tools / llm
 - [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — Turn Claude Code into a full game dev studio — 49 AI age  
   标签：Shell / ai-agents / ai-assisted-development / anthropic
 - [GitHub 文档写作（Diátaxis）](https://github.com/github/awesome-copilot) — GitHub 官方文档写作技能：按 Diátaxis 框架产出教程/操作指南/参考/解释四类技术文档  
@@ -1790,58 +2158,186 @@
   标签：TypeScript / ai-gateway / analytics / evaluation
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — A curated collection of 1000+ agent skills from official  
   标签：agent-skills / ai-agents / awesome-list / Skill
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external  
+  标签：Python / ai-security / anthropic / application-security
+- [awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) — Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+  
+  标签：JavaScript / agents / ai-image-generation / chatgpt
 - [cognee](https://github.com/topoteretes/cognee) — Cognee is the open-source agent memory SDK. Give your AI  
   标签：Python / agent-memory / agent-skills / ai
 - [cli](https://github.com/googleworkspace/cli) — Community CLI for Google Workspace APIs.  
   标签：Rust / agent-skills / ai-agent / automation
+- [nanoclaw](https://github.com/nanocoai/nanoclaw) — Your own always-on AI assistant: self-hosted, open sourc  
+  标签：TypeScript / ai-agents / ai-assistant / claude-code
 - [Copy Editing](https://github.com/alirezarezvani/claude-skills) — 系统化多轮营销文案编辑流程：清晰、语气、简洁、CTA、品牌一致性五重审查  
   标签：文案 / 编辑 / 校对 / 方法论
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabili  
+  标签：Python / agent-security / agent-skills / agentic-ai
+- [AiToEarn](https://github.com/yikart/AiToEarn) — Let's use AI to Earn!  
+  标签：TypeScript / agent-skills / auto-publish / codex-skills
+- [mlflow](https://github.com/mlflow/mlflow) — The open source AI engineering platform for agents, LLMs  
+  标签：Python / agentops / agents / ai
 - [PRD 写作（create-prd）](https://github.com/phuryn/pm-skills) — 用 8 段式精益模板生成决策就绪的产品需求文档，约 1-2 页即可对齐团队  
   标签：PRD / 产品需求 / PM / 方法论
+- [planning-with-files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill f  
+  标签：Shell / agent-skills / autonomous-agents / claude
+- [promptfoo](https://github.com/promptfoo/promptfoo) — Test your prompts, agents, and RAGs. Red teaming/pentest  
+  标签：TypeScript / ci / ci-cd / cicd
+- [agentskills](https://github.com/agentskills/agentskills) — Specification and documentation for Agent Skills  
+  标签：Python / agent-skills / 精选Skill
+- [12-factor-agents](https://github.com/humanlayer/12-factor-agents) — What are the principles we can use to build LLM-powered  
+  标签：TypeScript / 12-factor / 12-factor-agents / agents
+- [ego-lite](https://github.com/citrolabs/ego-lite) — The fastest browser for AI agents to run browser automat  
+  标签：JavaScript / agent-skills / ai-agent / automation
+- [distilly](https://github.com/titanwings/distilly) — Distilly — Distill how they think into reusable Skills f  
+  标签：Python / agent-skills / agentic-ai / ai-agent
+- [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Open-source plugin for designing and reviewing software  
+  标签：Python / agent-skills / ai-agents / antigravity
+- [editor](https://github.com/pascalorg/editor) — Open-source 3D architecture software for AECO, scan-to-B  
+  标签：TypeScript / 3d / 3d-scanning / aec
+- [khazix-skills](https://github.com/KKKKhazix/khazix-skills) — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、stora  
+  标签：Python / agent-skills / ai-agents / claude
+- [opik](https://github.com/comet-ml/opik) — Debug, evaluate, and monitor your LLM applications, RAG  
+  标签：Java / evaluation / langchain / llama-index
 - [ai-guide](https://github.com/liyupi/ai-guide) — 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型  
   标签：JavaScript / ai / ai-agent / artificial-intelligence
+- [awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) — A curated collection of AI engineering resources, roadma  
+  标签：agentic-ai / ai-agents / ai-engineering / 精选Skill
+- [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) — 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20  
+  标签：Shell / agency-orchestrator / agent-definitions / ai-agents
 - [Ralph PRD 生成器](https://github.com/snarktank/ralph) — 字母选项式澄清需求 + 可验证 user stories，产出能直接喂给自主执行循环的 PRD  
   标签：PRD / 需求分析 / 用户故事 / 产品规划
+- [theia](https://github.com/eclipse-theia/theia) — Eclipse Theia is an open-source platform for building cu  
+  标签：TypeScript / agent-skills / agentic-ai / ai
+- [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) — FinGPT: Open-Source Financial Large Language Models! Rev  
+  标签：Jupyter Notebook / chatgpt / finance / fingpt
 - [ARIS · 论文写作](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) — ARIS 自主科研技能集（86 子技能）· 论文写作  
   标签：科研自动化 / 论文写作 / ML / ARIS
+- [notebooklm-py](https://github.com/teng-lin/notebooklm-py) — Unofficial Python API and agentic skill for Google Gemin  
+  标签：Python / agentic-skill / claude-skills / gemini-notebook
+- [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) — A curated list of practical Codex skills for automating  
+  标签：Python / awesome / awesome-lists / awesome-resources
+- [awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) — GPT-Image-2 API and Prompts  
+  标签：Python / ai-art / api / awesome-list
+- [prompt-master](https://github.com/nidhinjs/prompt-master) — A Claude skill that writes the accurate prompts for any  
+  标签：claude-ai / claude-skills / llm / 精选Skill
+- [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) — A curated list of awesome Claude Skills, resources, and  
+  标签：agentic-coding / anthropic / awesome / 精选Skill
+- [outlines](https://github.com/dottxt-ai/outlines) — Structured Outputs  
+  标签：Python / cfg / generative-ai / json
+- [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) — Codex-native Academic Research Skills suite for human-in  
+  标签：Python / academic-pipeline / academic-research / academic-writing
+- [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — Convert documentation websites, GitHub repositories, and  
+  标签：Python / ai-tools / ast-parser / automation
 - [ARA 科研严谨性六维评审](https://github.com/Orchestra-Research/AI-Research-SKILLs) — 给研究成果做 Level-2 语义评审：从证据相关性、可证伪性、范围校准、论证连贯、探索完整性、方法严谨六维打分，输出 Strong Accept→Reject 建议  
   标签：科研评审 / 可证伪性 / 六维评分 / 同行评审 / 质量把关
+- [memU](https://github.com/NevaMind-AI/memU) — Personal memory across agents  
+  标签：Python / agent-memory / claude-skills / harness
 - [中国专利交底书](https://github.com/handsomestWei/patent-disclosure-skill) — 从代码/文档挖专利点、轻量查新并写成发明/实用/外观交底书，还能做保护型 1+N 专利布局  
   标签：专利 / 交底书 / 查新 / 专利布局
+- [awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) — World's largest Nano Banana Pro prompt library — 10,000+  
+  标签：TypeScript / ai-image-generation / ai-prompts / awesome
 - [仓颉 · 拆书蒸馏](https://github.com/kangarooking/cangjie-skill) — 把一本书/长视频/播客蒸馏成一组原子化、可执行的 Agent Skill  
   标签：拆书 / 方法论 / 知识蒸馏 / 元技能
+- [LangGPT](https://github.com/langgptai/LangGPT) — LangGPT: Empowering everyone to become a prompt expert!  
+  标签：Jupyter Notebook / chatgpt / claude / deeplearning
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — 13 个 Skill 端到端运营 Instagram（脚本/字幕/人设/复盘）  
   标签：Instagram / 社媒运营 / 内容自动化 / 钩子公式
+- [phoenix](https://github.com/Arize-ai/phoenix) — AI Observability & Evaluation  
+  标签：Python / agents / ai-monitoring / ai-observability
+- [Claude-Red](https://github.com/SnailSploit/Claude-Red) — claude-red is a curated library of offensive security sk  
+  标签：Python / claude-ai / claude-pt / claude-skills
+- [replica-skill](https://github.com/Jakeschincariol/replica-skill) — Eleven free Claude skills that clone any app: reverse-en  
+  标签：Python / agent / agent-skills / app-clone
+- [awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) — ChatGPT 中文指南，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 cha  
+  标签：Python / agi / ai / awesome
+- [loop-engineering](https://github.com/cobusgreyling/loop-engineering) — Practical patterns, starters & CLI tools for loop engine  
+  标签：TypeScript / agentic-ai / ai-agents / ai-coding
+- [day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) — 11 Claude skills for day trading: scan thousands of char  
+  标签：Python / backtesting / claude / claude-skills
+- [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) — Claude skills for SEO audits, keyword research, rank tra  
+  标签：Shell / ai-seo / ai-visibility / backlinks
 - [DBS 内容创作诊断](https://github.com/dontbesilent2025/dbskill) — dontbesilent 出品：中文内容创作诊断方法论，帮用户把一个确定选题做成好内容（方向/形式/表达）  
   标签：内容诊断 / 中文创作 / 选题 / 方法论
+- [promptflow](https://github.com/microsoft/promptflow) — Build high-quality LLM apps - from prototyping, testing  
+  标签：Python / ai / ai-application-development / ai-applications
+- [zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill) — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。  
+  标签：agent-skills / career-planning / claude-code / 精选Skill
+- [chatgpt_system_prompt](https://github.com/LouisShark/chatgpt_system_prompt) — A collection of GPT system prompts and various prompt in  
+  标签：HTML / gpt / prompt / prompt-engineering
 - [awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) — An awesome list of curated Nano Banana pro prompts and e  
   标签：gemini / nanobanana / nanobanana-pro / 精选Skill
+- [awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) — World's largest GPT Image 2 prompt library, updated dail  
+  标签：TypeScript / ai-image-generation / ai-prompts / awesome
 - [Anthropic 法律写作教练](https://github.com/anthropics/claude-for-legal) — 只诊断不代写：结构化反馈法律文书的分析深度与引用格式，用 VERIFY 标记不确定判断  
   标签：法律写作 / 官方 / 结构化反馈 / 引用规范 / 教练
 - [awesome-prompts](https://github.com/ai-boost/awesome-prompts) — Curated prompts, frameworks and papers for LLMs and agen  
   标签：Python / agents / awesome / awesome-list
+- [oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude  
+  标签：JavaScript / agent-skills / ai-agent / ai-novel-writing
+- [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts  
+  标签：Python / agent-skills / ai-agents / claude-code
 - [YouTube Script Writer](https://github.com/Jakeschincariol/youtube-agent-skill) — YouTube 脚本写作方法论（钩子 / 结构 / CTA）  
   标签：YouTube / 脚本 / 方法论 / 内容创作
+- [marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) — Claude skills for marketing: 49 free marketing skills fo  
+  标签：ai-visibility / claude-code / claude-desktop / 精选Skill
+- [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) — A trilingual (繁中 / English / 简中) learning roadmap for ag  
+  标签：Python / agentic-ai / agentic-workflows / ai-agent
+- [ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) — Stop writing prompts from scratch — a searchable prompt  
+  标签：TypeScript / ai-prompt / ai-prompts / ai-tools
+- [evolver](https://github.com/EvoMap/evolver) — The GEP-powered self-evolving engine for AI agents. Audi  
+  标签：JavaScript / a2a / agent-evolution / agent-framework
+- [google-maps-scraper](https://github.com/gosom/google-maps-scraper) — Open-source Google Maps scraper for business listings. E  
+  标签：Go / agent-skills / claude-skills / codex-skills
+- [superpowers-zh](https://github.com/jnMetaCode/superpowers-zh) — AI 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 ski  
+  标签：JavaScript / agent-skills / agentic-coding / ai-coding
 - [Vercel 技术文档写作](https://github.com/vercel-labs/deepsec) — 为 SDK 与框架写开发者文档：入门指南、API 参考、迁移指南与故障排查  
   标签：技术写作 / SDK 文档 / API 参考 / Vercel / 开发者文档
+- [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) — FinRobot: An Open-Source AI Agent Platform for Financial  
+  标签：Python / aiagent / chatgpt / finance
+- [Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) — Product Management skills framework built on battle-test  
+  标签：HTML / ai-agents / ai-product-management / claude-skills
+- [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images) — Awesome curated collection of images and prompts generat  
+  标签：JavaScript / ai-art / ai-image-examples / anime-ai-art
+- [Prompt_Engineering](https://github.com/NirDiamant/Prompt_Engineering) — 22 prompt engineering techniques with hands-on Jupyter N  
+  标签：Jupyter Notebook / ai / chain-of-thought / chatgpt
 - [反防御性写作](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) — 把被动语态、缓冲词、免责声明与推诿措辞堆出来的「防御性写作」改写成清晰、直接、敢担责的专业表达  
   标签：防御性写作 / 清晰表达 / 商务写作 / 技术写作
+- [gepa](https://github.com/gepa-ai/gepa) — Optimize prompts, code, and more with AI-powered Reflect  
+  标签：Jupyter Notebook / agent-skills / coding-agent / discovery
+- [code2prompt](https://github.com/mufeedvh/code2prompt) — A CLI tool to convert your codebase into a single LLM pr  
+  标签：Rust / ai / chatgpt / claude
 - [SEO Machine 竞品对比页](https://github.com/TheCraigHewitt/seomachine) — SEO 长文工作区的独立子技能：四种竞品与替代页写法，含深度调研与模块化内容架构  
   标签：SEO / 竞品对比页 / 长文内容
+- [darwin-skill](https://github.com/alchaincyf/darwin-skill) — 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autorese  
+  标签：HTML / agent-skills / ai-agents / autoresearch
+- [blender-skills](https://github.com/arjun988/blender-skills) — 94 specialist Blender skills for Cursor, Claude Code, Ki  
+  标签：TypeScript / 3d-models / agent / agent-skills
+- [pstack](https://github.com/backnotprop/pstack) — Use pstack with claude, codex, pi, antigravity - Skills  
+  标签：TypeScript / agent-skills / agentskills / ai-agents
 - [一稿多用 NotebookLM 工作流](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) — 把公众号文章、PDF、网页、视频一键转成播客、PPT、思维导图与测验，多平台分发直接起飞  
   标签：一稿多用 / NotebookLM / 播客 / 思维导图
+- [awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) — A collection of 130+ specialized Codex subagents coverin  
+  标签：ai-agents / awesome-list / chatgpt / 精选Skill
+- [founder-skill](https://github.com/Jakeschincariol/founder-skill) — Eleven free Claude skills that test a business before yo  
+  标签：Python / business-plan / claude-code / claude-skills
 - [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) — This repository contains a hand-curated resources for Pr  
   标签：TypeScript / chatgpt / chatgpt-api / deep-learning
 - [Claude Scholar · Nature Writing](https://github.com/Galaxy-Dawn/claude-scholar) — 按作者证据撰写 Nature 风格论文：摘要 / 引言 / 结果 / 讨论，严守「不编造数据」的科研写作方法论  
   标签：科研写作 / Nature / 论文 / 方法论
 - [Codebase to Course](https://github.com/zarazhangrui/codebase-to-course) — 把任意代码库变成美观、可交互的单页 HTML 课程（动画图解+测验+代码白话翻译）  
   标签：课程生成 / 教学 / 交互文档 / 代码讲解
+- [pstack-claude](https://github.com/michael-denyer/pstack-claude) — Antigravity, Claude Code, Codex, Copilot, DeepSeek Harne  
+  标签：JavaScript / agent-plugin / agent-skills / agentic-ai
+- [Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) — Working Home Assistant configuration from Carlo Costanzo  
+  标签：Python / ai / alexa / automation
 - [可核验文献综述](https://github.com/aipoch/open-science) — 直连 Crossref / OpenAlex 先检索后写作，处理撤稿与置信度，禁止编造引文  
   标签：文献综述 / Crossref / OpenAlex / 反幻觉 / 可核验
 - [SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) — 用 ASD-STE100 受控语言写清晰的 Plain English 文档  
   标签：Plain English / 技术写作 / 受控语言 / 文档
 - [Google 广告文案生成](https://github.com/nowork-studio/notfair-plugin) — 生成并 A/B 测试 Google Ads RSA 文案（标题/描述/变体），提升 CTR  
   标签：广告文案 / Google Ads / RSA / A/B 测试 / 营销
+- [agent-rules-books](https://github.com/ciembor/agent-rules-books) — AGENTS.md rules / skills for AI coding agents: Codex, Cu  
+  标签：agent-rules / agent-skills / agent-skills-manager / 精选Skill
 - [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) — Comprehensive survey on Context Engineering: from prompt  
   标签：agent / agentic-ai / agi / 精选Skill
 - [博客 SEO 多语翻译](https://github.com/AgriciDaniel/claude-blog) — 把已有博客翻译成多语言且保住 SEO：保留 Markdown/frontmatter/JSON-LD，本地化关键词、日期、货币与引用样式  
@@ -1850,26 +2346,40 @@
   标签：博客 / SEO / 内容营销 / 长文
 - [LinguaGacha 工程翻译](https://github.com/neavo/LinguaGacha) — 术语表驱动的工程文本翻译工作流，按文件类型路由写作与格式技能，覆盖补译重译与审校  
   标签：翻译 / 本地化 / 术语表 / 审校
+- [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Free, open-source Google Maps scraper for lead generatio  
+  标签：Python / agent-skills / b2b-leads / claude-code
 - [清晰简洁写作法则](https://github.com/softaworks/agent-toolkit) — 把 Strunk《风格的要素》变成可执行规则：文档、提交信息、报错、UI 文案一律写得更清楚有力  
   标签：技术写作 / Strunk / 简洁 / 文案
+- [Tourmind-Booking-Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) — AI agent skills for end-to-end hotel and flight booking—  
+  标签：Python / agent-skills / ai-agent / booking-api
 - [SEO Autopilot 自动 SEO](https://github.com/Illyism/seo-skills) — 642 端到端自动 SEO 技能：每日巡检站点健康、关键词地图、文章与对比页，状态落库可复跑  
   标签：SEO / 内容营销 / 关键词 / 增长 / 自动化
 - [编剧专业技能集](https://github.com/jtydhr88/screenwriting-skills) — 26 个专业编剧 / 电视剧 / 戏剧构作 Agent Skill：人物冲突、系列创作、京剧板腔、契诃夫戏剧法等多流派方法论  
   标签：编剧 / 剧本 / 方法论 / 短剧 / 故事结构
 - [prompt-in-context-learning](https://github.com/EgoAlpha/prompt-in-context-learning) — Awesome resources for in-context learning and prompt eng  
   标签：Jupyter Notebook / ai-agent / chain-of-thought / chatbot
+- [babysitter](https://github.com/a5c-ai/babysitter) — Babysitter enforces obedience on agentic workforces and  
+  标签：JavaScript / agent-orchestration / agent-skills / agentic-ai
 - [学术写作工作流](https://github.com/pedrohcgs/claude-code-my-workflow) — 1.7k Emory 实战打磨的学术工作流：28 个技能覆盖 LaTeX 写作、R 分析、文献与审稿  
   标签：学术写作 / LaTeX / 科研 / 方法论
 - [技术文章翻译（中英/中日）](https://github.com/feiskyer/claude-code-settings) — 把英文/日文技术文章翻译成自然流畅的中文：保留术语与品牌名、消除机翻味，Markdown 格式零失真  
   标签：翻译 / 技术 / 中文 / 方法论 / 去机翻味
 - [hve-core](https://github.com/microsoft/hve-core) — A refined collection of Hypervelocity Engineering compon  
   标签：PowerShell / Skill
+- [awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) — A curated list of awesome OpenAI Codex / ChatGPT plugins  
+  标签：Python / ai-coding / awesome / awesome-list
 - [Tech-Doc-Style-Chinese](https://github.com/Fenng/Tech-Doc-Style-Chinese) — Fenng 出品：中文技术文档/产品文案写作规范 Skill，让 AI 改写得更精准、更少营销腔  
   标签：技术写作 / 中文 / 文档规范 / 文案
 - [PRD 需求文档撰写](https://github.com/refoundai/lenny-skills) — 把抽象想法变成可执行的项目规格，让工程与设计团队对「问题是什么、怎么算成功」达成一致  
   标签：PRD / 产品需求 / 方法论 / 规格文档
 - [OMA 上下文感知翻译](https://github.com/first-fluke/oh-my-agent) — 保留占位符与术语、UI 短串与长文分路处理的六步全流程翻译技能  
   标签：翻译 / 本地化 / 术语一致 / 上下文感知 / 流程化
+- [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) — The MATLAB Agentic Toolkit brings proven MATLAB capabili  
+  标签：MATLAB / agent-skills / claude-code / codex
+- [getspecstory](https://github.com/specstoryai/getspecstory) — Install our local first extensions for your favorite AI  
+  标签：Go / agent-skills / ai / chat-history
+- [swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) — Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern  
+  标签：Python / accessibility / agent-skills / ai-coding
 - [ai-setup](https://github.com/caliber-ai-org/ai-setup) — Continuously sync your AI setups with one command. Codeb  
   标签：TypeScript / agent-config / ai-agents / anthropic
 - [转化型落地页文案](https://github.com/borghei/Claude-Skills) — 按页面类型给结构模板+标题公式库+CTA 框架+异议处理，强制先写 CTA 再倒推全文，专门提升落地页转化率  
@@ -1884,18 +2394,36 @@
   标签：科研写作 / 稿件评审 / 论文 / 论证结构 / 同行评议
 - [翻译与本地化工作流](https://github.com/kostja94/marketing-skills) — 不止翻译：管理术语表、禁译词、源文锁定、法律护栏、语言 QA 与源变更同步，把译文当可维护资产  
   标签：翻译 / 本地化 / 术语表 / 语言 QA / 多语种
+- [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) — An LLM-first SEO analysis skill for Antigravity, Codex,  
+  标签：Python / ai-skill / ai-skills / antigravity-ai
 - [Chinese WebNovel Skill](https://github.com/Tomsawyerhu/Chinese-WebNovel-Skill) — 中文网文创作方法论 skill  
   标签：网文 / 中文 / 方法论
+- [Skills-Manager](https://github.com/jiweiyeah/Skills-Manager) — Free, open-source desktop manager for AI Agent Skills. W  
+  标签：TypeScript / ai-skills-manager / claude-code / claude-code-skills
 - [Simplified Technical English](https://github.com/0xpili/simplified-technical-english) — 0xpili 出品：用 ASD-STE100 受控语言规范写作/审查技术文档，附 Python 校验工具  
   标签：技术写作 / STE / 受控语言 / 文档审查
+- [sno-station](https://github.com/sno-ai/sno-station) — When Claude Code hits its usage limit, Codex picks the t  
+  标签：TypeScript / agent-memory / agent-orchestration / agentic-coding
+- [cli](https://github.com/Gitruck/cli) — 一条命令，把口播毛片变成可二次精修的剪辑工程。  
+  标签：TypeScript / agent-skills / agentic-ai / ai
 - [Lit Search（高召回文献检索）](https://github.com/luwill/research-skills) — 把"把某方向近 N 年文献查全"做成可复现的检索工程：时间窗限定 + 质量分级 DOI 清单 + 可量化召回率，适合系统综述/开题。  
   标签：文献检索 / 系统综述 / 研究方法 / DOI / 学术
 - [X Article Publisher](https://github.com/wshuyi/x-article-publisher-skill) — Markdown 一键发布到 X 长文：富文本转换 + 封面/配图精准定位  
   标签：X 长文 / Markdown 发布 / 富文本 / 内容分发 / 自媒体
+- [sno-station-skills](https://github.com/sno-ai/sno-station-skills) — Sno: Smart agents. Senior habits. Better every day. Open  
+  标签：Shell / agent-skills / agentic-coding / ai-code-review
 - [Deliver PRD 规格文档](https://github.com/product-on-purpose/pm-skills) — 把 PRD 写成可执行契约，含 AI 行为评估与 Agent 交接条款的 PM 单项技能  
   标签：PRD / AI 行为评估 / Agent 交接
+- [best-skills](https://github.com/LinklyAI/best-skills) — Daily-updated Top 100 Agent Skills rankings — installs,  
+  标签：agent / agent-skills / ai-skills / 精选Skill
+- [codex-on-crack](https://github.com/ethanplusai/codex-on-crack) — Coordinate your models from Codex. Plan, delegate, use h  
+  标签：JavaScript / agent-orchestration / ai-agents / codex
+- [taishang-laojun](https://github.com/liuhaisi2026212-maker/taishang-laojun) — 太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选  
+  标签：Markdown / agent-skills / ai-writing / chinese
 - [Open Steps 分步引导](https://github.com/kharmanskyi/open-steps) — 把「怎么做」变成可执行的引导流程：先自己尝试，再一次一个动作、用大白话带用户走完  
   标签：分步引导 / 方法论 / 用户协作 / 教程写作 / Agent 工作流
+- [compass-skills](https://github.com/dongshuyan/compass-skills) — 司南：个性化 AI 任务总控 Skills 系统 /COMPASS: Personal Alignment Sk  
+  标签：Python / agent-memory / agent-skill / agent-skills
 - [自媒体内容生产流](https://github.com/yanhua1010/self-media-content-workflow) — 通用模块化的自媒体内容生产闭环：从选题策略到多平台文案、短视频与发布  
   标签：自媒体 / 内容运营 / 多平台 / 工作流
 - [Newsletter 增长策略](https://github.com/OpenClaudia/openclaudia-skills) — 723 邮件通讯增长技能：选题规划、订阅增长、打开率优化与变现一体化  
@@ -1904,34 +2432,70 @@
   标签：Show HN / 数据驱动 / 标题优化 / 产品发布 / 文案
 - [小互公众号排版](https://github.com/xiaohuailabs/xiaohu-wechat-format) — 任意文本一键转微信公众号兼容排版 HTML，30+ 主题 + 标点质检  
   标签：公众号 / 排版 / 微信 / 发布
+- [flutter-ai-rules](https://github.com/evanca/flutter-ai-rules) — Flutter AI Skills and Rules for Claude, Codex, Cursor, a  
+  标签：Shell / ai / ai-rules / ai-skills
 - [SEO 实战（Search Console MCP）](https://github.com/iannuttall/seo) — 免费 Google Search Console / Analytics / Bing / Ahrefs MCP+CLI：诊断流量下滑、关键词研究、技术爬取、内链与竞品分析  
   标签：SEO / Search Console / 关键词研究 / 技术爬取
+- [oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill) — 向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法  
+  标签：Python / academic-writing / claude-code / codex-skills
 - [英文 LaTeX 论文助手](https://github.com/bahayonghang/academic-writing-skills) — 英文 .tex 论文的编译修复、期刊格式、引用核查与去 AI 润色  
   标签：LaTeX / 论文投稿 / 引用核查 / 去AI味
+- [smart-ralph](https://github.com/tzachbon/smart-ralph) — Spec-driven development with smart compaction. Claude Co  
+  标签：Shell / agentic-coding / ai / ai-agents
+- [PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) — Precision PPT design skill for OpenCode/Claude Code/Code  
+  标签：Python / ai-coding-tools / claude-code-skills / codex
+- [terrashark](https://github.com/LukasNiessen/terrashark) — Terraform Skill for Claude Code and Codex. LLMs hallucin  
+  标签：aws / azure / claude / 精选Skill
+- [ok-skills](https://github.com/mxyhi/ok-skills) — Curated AI coding agent skills and AGENTS.md playbooks f  
+  标签：Shell / agent-skills / agents-md / ai
+- [marketplace](https://github.com/aiskillstore/marketplace) — Security-audited skills for Claude, Codex & Claude Code.  
+  标签：Python / ai-skills / claude / claude-code
 - [医学论文统稿](https://github.com/duyunzhoudyz/dyz-med-paper-skills) — 把已确认的医学研究材料一次性整合为完整初稿，或对各章节做全文连贯性与一致性统稿（面向中国医生/研究生）  
   标签：医学论文 / 学术写作 / 统稿 / 科研
+- [copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) — A VSCode extension that lets you find and install Agent  
+  标签：TypeScript / agent-skills / claude-code-skills / claude-skills
 - [AI Vibe 学术写作](https://github.com/donghuixin/AI-Vibe-Writing-Skills) — 用作者口吻写改学术英文：修复论证、溯源主张、准备审稿回复  
   标签：学术写作 / 论文润色 / 审稿回复 / 英文写作
+- [OmniCAD-Skill](https://github.com/Haruhi764/OmniCAD-Skill) — Evidence-driven 2D CAD drafting and QA for editable DXF,  
+  标签：Python / 2d-cad / agent-skills / ai-agents
 - [学术写作与方法论](https://github.com/jamditis/claude-skills-journalism) — 系统化的学术写作与研究方法论，覆盖研究问题、文献检索、IMRaD、同行评审、基金提案与开放获取合规  
   标签：学术写作 / 研究方法 / 论文 / 科研合规
+- [plinth](https://github.com/jabrena/plinth) — Plinth is an AI-native engineering toolkit for modern Ja  
+  标签：Java / agent-skills / ai-skills / claude
 - [中文技术文档写作](https://github.com/leter/zh-tech-writing) — 按阮一峰规范写/改中文技术文档：短句、平实、无 AI 腔，自带 AI 腔清单自检  
   标签：技术写作 / 中文文档 / 去 AI 腔 / 规范
 - [SEO 内容写作](https://github.com/inhouseseo/superseo-skills) — 写完整 SEO 文章：自带反 AI 味规则集（禁用词/禁用结构）+ 声音规则，Agent 自研 SERP  
   标签：SEO / 内容写作 / 去AI味 / 长文 / 内容营销
+- [playwright-skill](https://github.com/testdino-hq/playwright-skill) — TestDino Playwright Skill: AI-powered guides for Playwri  
+  标签：JavaScript / ai / ai-skills / antigravity-skills
+- [turbo](https://github.com/tobihagemann/turbo) — Ship changes of any size with confidence. An agentic sof  
+  标签：Shell / agent-skills / agentic-coding / claude-code
 - [Wayne 写作与审校](https://github.com/waynesutton/builder-skills) — 按作者本人的声音起草、校对与审阅文案，明令禁止编造事实与引语  
   标签：写作 / 声音匹配 / 审校 / 证据规则 / 格式触发器
+- [bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage) — Agent Skill for Baidu Netdisk (百度网盘) — upload, download,  
+  标签：Shell / agent-skills / agentic-ai / ai-agents
 - [awesome-cursor-download](https://github.com/worryzyy/awesome-cursor-download) — Cursor历史版本下载、Cursor下载链接追踪器，Cursor beta版本、 Cursor下载中心  
   标签：TypeScript / cursor / cursor-ai / cursor-downloads
 - [Clarity 清晰写作](https://github.com/addyosmani/clarity) — Addy Osmani 出品的四模式写作工作流，反表演人味、以真实素材与出处为先  
   标签：写作方法论 / 事实保真 / 长文写作
+- [claude-reflect-system](https://github.com/haddock-development/claude-reflect-system) — Continual Learning & Self-improving skills system for Cl  
+  标签：Python / ai / claude-code / claude-code-skills
+- [minimax-h3-prompt-skill-T8](https://github.com/T8mars/minimax-h3-prompt-skill-T8) — Creative DNA video prompt cases and installable Skills f  
+  标签：JavaScript / ai-video / codex-skills / creative-dna
 - [cursor-security-rules](https://github.com/matank001/cursor-security-rules) — This repository contains Cursor Security Rules designed  
   标签：agent-security / agents / ai / Skill
+- [spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills) — Production-grade Claude Code and Codex skills for Spring  
+  标签：Java / ai-coding-agent / claude / claude-ai
 - [技术长文写作流水线](https://github.com/samber/cc-skills) — 从选题、结构、标题到编辑的技术文章全流程，强制先问清楚再动笔  
   标签：技术写作 / 长文 / 博客 / 内容结构
+- [verilog-generator](https://github.com/Eriemon/verilog-generator) — Agent skill for Verilog-2001 RTL generation and FPGA des  
+  标签：Python / agent-skill / altera / amd
 - [Viral Short-Form 短视频爆款](https://github.com/vyralcontent/content-skills) — 为 TikTok/Reels/Shorts 批量构思爆款钩子与脚本，按留存结构（钩子、升级、回报、CTA）写作  
   标签：短视频 / 脚本 / 爆款 / 内容创作 / 钩子
 - [skills](https://github.com/langfuse/skills) — Agent Skills for Langfuse, the open source LLM engineeri  
   标签：Python / evaluation / langfuse / skill
+- [html-explainer](https://github.com/OneMoh/html-explainer) — 把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI  
+  标签：Python / agent-skill / agent-skills / claude-code
 - [Redaktura 俄语专业编辑](https://github.com/N1arko/redaktura-skills) — 按俄罗斯编辑专家方法做俄语文本审校：从意义到用词，去官腔并统一品牌语气  
   标签：俄语编辑 / 文本审校 / 去官腔 / 风格迁移
 - [Mindrally 技术写作](https://github.com/Mindrally/skills) — 写给开发者的深度教程与文档：直接切入技术内容，强调可运行代码与「为什么」的架构解释  
@@ -1981,20 +2545,88 @@
 
 <a id="cat-resume-build" name="cat-resume-build"></a>
 
-### resume-build（10）
+### resume-build（44）
 
 - [reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy i  
   标签：TypeScript / agent-skills / ai / dsh-plugin
+- [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) — The #1 AI Harness for Building Resumes, PDFs, Cover Lett  
+  标签：Python / applicant-tracking-system / ats / hacktoberfest
+- [rendercv](https://github.com/rendercv/rendercv) — Resume builder for academics and engineers  
+  标签：Python / ats-friendly / cv / cv-builder
 - [Magic Resume](https://github.com/JOYCEQL/magic-resume) — 开源在线 AI 简历编辑器（magicv.art）：所见即所得排版、AI 润色与多模板，可自部署  
   标签：简历 / 在线编辑器 / Web 应用 / 开源自部署
+- [get_jobs](https://github.com/loks666/get_jobs) — 【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘)  
+  标签：Java / ai / ai-agent / ai-agents
+- [open-resume](https://github.com/xitanggg/open-resume) — OpenResume is a powerful open-source resume builder and  
+  标签：TypeScript / nextjs / react / resume
+- [LapisCV](https://github.com/BingyanStudio/LapisCV) — Easily create your resume with Markdown on VSCode / Typo  
+  标签：CSS / obsidian / resume-builder / resume-template
+- [hugo-theme-academic-cv](https://github.com/HugoBlox/hugo-theme-academic-cv) — Academic portfolio that boosts citations. AI generates p  
+  标签：Jupyter Notebook / academic / academic-website / blog-engine
 - [ResumeSkills 求职技能库](https://github.com/Paramchoudhary/ResumeSkills) — 求职全链路技能合集：高管简历、学术 CV、求职信、LinkedIn 优化、面试题生成等 20 余项  
   标签：简历 / 求职信 / LinkedIn / 合集
+- [modern-resume-theme](https://github.com/sproogen/modern-resume-theme) — A modern static resume template and theme. Powered by Je  
+  标签：HTML / cv / cv-template / demo-template
 - [JadeAI](https://github.com/LingyiChen-AI/JadeAI) — JadeAI — Free open-source local-first AI Resume Builder  
   标签：TypeScript / ai / ai-writing / ats
+- [yamlresume](https://github.com/yamlresume/yamlresume) — Resumes as code in YAML, brought to you with by PPResume  
+  标签：TypeScript / curriculum-vitae / cv-builder / cv-template
+- [dnd-resume](https://github.com/Arman19941113/dnd-resume) — Resume Builder 在线简历生成工具  
+  标签：TypeScript / cv-builder / resume-builder / resume-generator
+- [resume-builder](https://github.com/sadanandpai/resume-builder) — Build a standard and professional single page resume  
+  标签：TypeScript / css / html5 / javascript
+- [oh-my-cv](https://github.com/Renovamen/oh-my-cv) — An in-browser, local-first Markdown resume builder.  
+  标签：TypeScript / curriculum-vitae / cv / resume
+- [atsresume](https://github.com/sauravhathi/atsresume) — ATSResume | Get hired with an ATS-optimized resume  
+  标签：JavaScript / ats-cv / ats-resume / cv-builder
+- [resume-builder](https://github.com/sramezani/resume-builder) — Modern real-time design and 100% free resume builder.  
+  标签：TypeScript / cv / cv-template / resume
+- [live-resume](https://github.com/guilhermeborgesbastos/live-resume) — 简历模版 Create a professional website & resume that highlig  
+  标签：TypeScript / ai / ai-assistants / angular
+- [resuminator](https://github.com/resuminator/resuminator) — Build beautiful single-page resumes; without the hassle!  
+  标签：TypeScript / hacktoberfest / mern-stack / nextjs
 - [ASu 高密度履历](https://github.com/Claycui828/ASu-resume-skills) — 阿酥式高密度技术履历生成 + 证据优先简历审计，双技能一装即用  
   标签：简历 / 履历 / 审计 / 技术岗
+- [ResuLLMe](https://github.com/IvanIsCoding/ResuLLMe) — Enhance your résumé with Large Language Models  
+  标签：Jinja / collaborate / generative-ai / json-resume
+- [ResumeForge](https://github.com/magicapple123/ResumeForge) — 简历通ResumeForge: a professional resume editor with a loca  
+  标签：Python / ai / anthropic / ats-resume
+- [ResumeToJob](https://github.com/ltlylfun/ResumeToJob) — 简历制作网站Resume Maker Website  
+  标签：TypeScript / cv / good-first-issue / markdown
+- [resume](https://github.com/wzdnzd/resume) — A Feature-Rich Resume Builder that Supports Flexible Cus  
+  标签：TypeScript / resume / resume-builder / resume-generator
+- [cvfy](https://github.com/claudiabdm/cvfy) — CV generator built with Nuxt.js, TailwindCSS, deployed o  
+  标签：Vue / curriculum-vitae / cv-template / nuxt
+- [resume-ai](https://github.com/resume-llm/resume-ai) — A local, privacy-first résumé builder using LLMs and Mar  
+  标签：JavaScript / ai-resume-builder / local-llm / resume-builder
+- [resume-nextjs](https://github.com/uyu423/resume-nextjs) — Next.js 로 누구나 쉽게 만드는 Static HTML 이력서  
+  标签：TypeScript / nextjs / resume / resume-builder
+- [suddi.github.io](https://github.com/suddi/suddi.github.io) — A static single-page application resume-builder develope  
+  标签：CSS / example / functional-programming / react
+- [opresume](https://github.com/oopooa/opresume) — 优派简历 OpResume - A free, open-source, local-first, privac  
+  标签：TypeScript / ai / cv / jsonresume
+- [AI-Interview](https://github.com/xgwangdl/AI-Interview) — 开源的 AI 模拟面试系统：真人数字人面试官开口提问、按你的回答追问，报告逐题打分；另含 Docker 判题笔试  
+  标签：Java / ai-agents / ai-interview / coding-interview
+- [Smart-AI-Resume-Analyzer](https://github.com/Hunterdii/Smart-AI-Resume-Analyzer) — Smart Resume AI is a powerful tool designed to revolutio  
+  标签：C / admin-panel / ai-resume-analyzer-github / courses-certificates
 - [Resume Master 简历导师](https://github.com/wangyafu/resume-skills) — 导师式陪你挖掘经历、组织素材，排出恰好一页的 HTML 简历并交付可投递 PDF  
   标签：简历 / PDF / JD 定制 / 中文排版
+- [resume-evidence-workflow](https://github.com/Elowwwen/resume-evidence-workflow) — 一套以经历为基础的 AI 简历工作流，用于经历深挖、JD 匹配、简历改写，并覆盖可辅助面试的经历过程。  
+  标签：HTML / jobs / resume / resume-builder
+- [Resume-Builder](https://github.com/girishgr8/Resume-Builder) — Creating a resume is a bit tedious task for any working  
+  标签：JavaScript / html-pdf / material-ui / multistep-react-form
+- [autoresume](https://github.com/aadya940/autoresume) — The open-source career agent that helps write your resum  
+  标签：JavaScript / ai / fastapi / latex
+- [quickcv](https://github.com/siduck/quickcv) — Fast cv / resume builder to create beautiful resumes ( P  
+  标签：Svelte / beautiful / cv / cv-creator
+- [academia-hugo](https://github.com/gethugothemes/academia-hugo) — Academia is a Hugo resume theme. You can showcase your a  
+  标签：HTML / academia-hugo / academic / academic-template
+- [JobNavigator](https://github.com/vesaias/JobNavigator) — Self-hosted, multi-account job-hunt automation: scrape c  
+  标签：Python / ai / ats / chrome-extension
+- [AIResume](https://github.com/weidong-repo/AIResume) — AI简历平台-在线简历编辑-模板丰富-结合大模型帮您快速构建您的简历-支持导出pdf等  
+  标签：Vue / frontend / resume / resume-builder
+- [OfferHunter](https://github.com/LofiSu/OfferHunter) — Open-source STAR resume skill for AI jobs. Use with Clau  
+  标签：TeX / agent-skills / ai / ai-jobs
 - [Resume Builder 中文简历](https://github.com/Jichengyuuuuu/resume-builder-skill) — 模糊背景信息一键生成专业中文简历（HTML + DOCX），ATS 友好并附顾问级建议  
   标签：简历 / DOCX / ATS / 中文
 - [Vibe Resume](https://github.com/KevinYoung-Kw/vibe-resume-skill) — 12 套可投递模板的简历生成与排版，创建、更新、按 JD 定制一步到位  
@@ -2058,8 +2690,102 @@
 
 <a id="cat-interview" name="cat-interview"></a>
 
-### interview（4）
+### interview（51）
 
+- [coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a softw  
+  标签：algorithm / algorithms / coding-interview / 精选Skill
+- [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) — Algorithms and data structures implemented in JavaScript  
+  标签：JavaScript / algorithm / algorithms / computer-science
+- [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) — Curated coding interview preparation materials for busy  
+  标签：TypeScript / algorithm / algorithm-interview / algorithm-interview-questions
+- [interviews](https://github.com/kdn251/interviews) — Everything you need to know to get the job.  
+  标签：Java / algorithm / algorithm-challenges / algorithm-competitions
+- [Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) — Summer 2027 software engineering, data science, AI, quan  
+  标签：Python / data-science / fall-2026 / github
+- [system-design](https://github.com/karanpratapsingh/system-design) — Learn how to design systems at scale and prepare for sys  
+  标签：architecture / distributed-systems / engineering / 精选Skill
+- [reactjs-interview-questions](https://github.com/sudheerj/reactjs-interview-questions) — List of top 500 ReactJS Interview Questions & Answers...  
+  标签：JavaScript / interview-preparation / interview-questions / javascript
+- [front-end-interview-handbook](https://github.com/yangshun/front-end-interview-handbook) — Front End interview preparation materials for busy engin  
+  标签：JavaScript / css / css-questions / front-end
+- [interview](https://github.com/huihut/interview) — C/C++ 技术面试基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘  
+  标签：C++ / algorithm / c / cpp
+- [C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) — Collection of various algorithms in mathematics, machine  
+  标签：C++ / algorithm / algorithm-competitions / algorithms-implemented
+- [DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) — This repository consists of the code samples, assignment  
+  标签：Java / algorithms / competitive-programming / data-structures
+- [system-design-interview](https://github.com/checkcheckzz/system-design-interview) — System design interview for IT companies  
+  标签：design-systems / interview / interview-preparation / 精选Skill
+- [Go](https://github.com/TheAlgorithms/Go) — Algorithms and Data Structures implemented in Go for beg  
+  标签：Go / algorithms / algorithms-implemented / community-driven
+- [machine-learning-interview](https://github.com/khangich/machine-learning-interview) — Machine Learning Interviews from FAANG, Snapchat, Linked  
+  标签：deep-learning / interivew / interview-preparation / 精选Skill
+- [AIMLInterviews](https://github.com/alirezadir/AIMLInterviews) — A Comprehensive Guide for Generative AI, Agentic AI, Mul  
+  标签：Jupyter Notebook / agentic / ai / ai-agents
+- [system_design](https://github.com/shashank88/system_design) — Preparation links and resources for system design questi  
+  标签：architecture / concurrency / engineering / 精选Skill
+- [sre-interview-prep-guide](https://github.com/mxssl/sre-interview-prep-guide) — Site Reliability Engineer Interview Preparation Guide  
+  标签：interview-preparation / preparation / site-reliability-engineer / 精选Skill
+- [awesome-behavioral-interviews](https://github.com/ashishps1/awesome-behavioral-interviews) — Tips and resources to prepare for Behavioral interviews.  
+  标签：behavioral-interviews / interview-preparation / interviews / 精选Skill
+- [low-level-design-primer](https://github.com/prasadgujar/low-level-design-primer) — Dedicated Resources for the Low-Level System Design. Lea  
+  标签：design / design-patterns / development / 精选Skill
+- [Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) — Daily updated list of Tech Company OAs and Interview Pro  
+  标签：Python / amazon / amazon-interview / amazon-interview-practice
+- [Front-end-Web-Development-Interview-Question](https://github.com/paddingme/Front-end-Web-Development-Interview-Question) — 前端开发面试题大收集，前端面试集锦 :heart: :gift_heart: :cupid:  
+  标签：HTML / front-end-interview / interview / interview-preparation
+- [mianshiya](https://github.com/liyupi/mianshiya) — 面试鸭 - 持续维护的程序员面试题库，1 万多道企业高频面试真题与大厂面试官打磨的题解，帮你拿到满意 offer  
+  标签：TypeScript / ai / ai-agents / backend
+- [New-Grad-2024](https://github.com/ReaVNaiL/New-Grad-2024) — Hey there new grad! We've put together a collection of f  
+  标签：Python / fulltime / interview-preparation / jobs
+- [LeetCode-Solutions](https://github.com/kamyu104/LeetCode-Solutions) — Python / Modern C++ Solutions of All 4129 LeetCode Probl  
+  标签：C++ / algorithm / algorithms / cpp
+- [InterviewGuide](https://github.com/forthespada/InterviewGuide) — 「InterviewGuide」是阿秀从校园->职场多年计算机自学过程的记录以及学弟学妹们计算机校招&秋招经验总  
+  标签：code / cpp / data-structures-and-algorithms / 精选Skill
+- [company-wise-dsa](https://github.com/nishant-Tiwari24/company-wise-dsa) — Company-wise DSA questions with direct LeetCode links, p  
+  标签：coding-interview / company-wise / dsa / 精选Skill
+- [Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews](https://github.com/Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews) — Several Coding Patterns for Solving Data Structures and  
+  标签：algorithms / coding-interviews / data-structures / 精选Skill
+- [AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) — 【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI  
+  标签：Python / ai-agent / aigc / computer-vision
+- [interviews.ai](https://github.com/BoltzmannEntropy/interviews.ai) — It is my belief that you, the postgraduate students and  
+  标签：artificial-intelligence / autograd / bayesian-statistics / 精选Skill
+- [frontend-learning-kit](https://github.com/sadanandpai/frontend-learning-kit) — Frontend tech guide and curated collection of frontend m  
+  标签：angular / css / frontend / 精选Skill
+- [SDE-Interview-and-Prep-Roadmap](https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap) — Welcome to the SDE Interview Preparation Roadmap! This r  
+  标签：Python / interview-preparation / roadmap / 精选Skill
+- [Awesome-Android-Interview](https://github.com/JsonChao/Awesome-Android-Interview) — :fire: A awesome android expert interview questions and  
+  标签：android / android-interview / android-interview-practice / 精选Skill
+- [interview-questions](https://github.com/YauhenKavalchuk/interview-questions) — Популярные HTML / CSS / JavaScript / ECMAScript / TypeSc  
+  标签：JavaScript / accessibility / angular / css
+- [javascript-code-challenges](https://github.com/sadanandpai/javascript-code-challenges) — A collection of JavaScript modern interview code challen  
+  标签：MDX / challenges / coding-interview / frontend
+- [interview-guide](https://github.com/nas5w/interview-guide) — An opinionated, actionable guide for software engineerin  
+  标签：Astro / interview / interview-preparation / leetcode
+- [interviewGuide](https://github.com/NotFound9/interviewGuide) — 《大厂面试指北》——包括Java基础、JVM、数据库、mysql、redis、计算机网络、算法、数据结构、操作系  
+  标签：Java / algorithms / backend / code-interview
+- [Competitive-Programming-Resources](https://github.com/kunal-kushwaha/Competitive-Programming-Resources) — Competitive Programming & System Design Resources.  
+  标签：competitive-programming / interview-preparation / programming-competition / 精选Skill
+- [ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) — Your Cheat Sheet for AI Engineering Interview – Question  
+  标签：Markdown / agents / ai / ai-agents
+- [Awesome-JavaScript-Interviews](https://github.com/rohan-paul/Awesome-JavaScript-Interviews) — Popular JavaScript / React / Node / Mongo stack Intervie  
+  标签：JavaScript / challenges / css / expressjs
+- [frontend-hard-mode-interview](https://github.com/coffe1891/frontend-hard-mode-interview) — 《前端内参》，有关于JavaScript、编程范式、设计模式、软件开发的艺术等大前端范畴内的知识分享，旨在帮助前  
+  标签：JavaScript / design-patterns-js / fp / frontend-interview
+- [google-interview-preparation-problems](https://github.com/mgechev/google-interview-preparation-problems) — leetcode problems I solved to prepare for my Google inte  
+  标签：JavaScript / google / google-interview / interview
+- [interview-questions](https://github.com/resumejob/interview-questions) — Interview Questions for Google, Amazon, Apple, etc. 根据超过  
+  标签：interview / interview-preparation / interview-questions / 精选Skill
+- [sadservers](https://github.com/SadServers/sadservers) — SadServers: Linux & DevOps Troubleshooting Scenarios Saa  
+  标签：HCL / devops / interview-practice / interview-preparation
+- [DataStructures-Algorithms](https://github.com/rachitiitr/DataStructures-Algorithms) — The best library for implementation of all Data Structur  
+  标签：C++ / algorithms / competitive-programming / cpp
+- [TorchLeet](https://github.com/Exorust/TorchLeet) — LeetCode for PyTorch — 65 ML/AI interview problems from  
+  标签：Jupyter Notebook / coding-interviews / deep-learning / from-scratch
+- [DSAlgo](https://github.com/SamirPaulb/DSAlgo) — A repository that contains all the Data Structures and A  
+  标签：Python / algorithm / algorithms / coding-interviews
+- [awesome-architecture](https://github.com/study8677/awesome-architecture) — The System Design Primer for the AI Era: 40 bilingual tu  
+  标签：TypeScript / ai-agents / ai-coding / ai-native
 - [实习.skill](https://github.com/agentenatalie/get-job.skill) — 双非也能拿大厂 offer：改简历、抠面经、准备面试，把真实背景翻译成面试官想要的样子  
   标签：实习 / 校招 / 面经 / 中文
 - [Offer Toolkit](https://github.com/yanliudesign/offer-toolkit-skill) — 求职六件套：岗位搜索、JD 解码、简历构建、行为面试故事库、offer 对比、薪资谈判  

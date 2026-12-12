@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:47:15.228Z",
+  "updatedAt": "2026-12-12T14:54:05.266Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -15129,6 +15129,5810 @@
       "bg": "",
       "tool": "video",
       "hot": 4608
+    },
+    {
+      "name": "SkillSpector",
+      "desc": "Security scanner for AI agent skills. Detect vulnerabili",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 29524
+    },
+    {
+      "name": "AiToEarn",
+      "desc": "Let's use AI to Earn!",
+      "url": "https://github.com/yikart/AiToEarn",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "auto-publish",
+        "codex-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 29259
+    },
+    {
+      "name": "planning-with-files",
+      "desc": "Planning with Files (PWF) is a Markdown planning skill f",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agent-skills",
+        "autonomous-agents",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 28525
+    },
+    {
+      "name": "agentskills",
+      "desc": "Specification and documentation for Agent Skills",
+      "url": "https://github.com/agentskills/agentskills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 28080
+    },
+    {
+      "name": "ego-lite",
+      "desc": "The fastest browser for AI agents to run browser automat",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agent",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 27566
+    },
+    {
+      "name": "distilly",
+      "desc": "Distilly — Distill how they think into reusable Skills f",
+      "url": "https://github.com/titanwings/distilly",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 27127
+    },
+    {
+      "name": "elephant-goldfish-model",
+      "desc": "Open-source plugin for designing and reviewing software",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "antigravity"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 26894
+    },
+    {
+      "name": "editor",
+      "desc": "Open-source 3D architecture software for AECO, scan-to-B",
+      "url": "https://github.com/pascalorg/editor",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "3d",
+        "3d-scanning",
+        "aec"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 26174
+    },
+    {
+      "name": "khazix-skills",
+      "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、stora",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 23641
+    },
+    {
+      "name": "theia",
+      "desc": "Eclipse Theia is an open-source platform for building cu",
+      "url": "https://github.com/eclipse-theia/theia",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "agentic-ai",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 21823
+    },
+    {
+      "name": "oh-my-openagent",
+      "desc": "OmO: Just type \"mass ulw\" keyword with your prompt. Now",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "anthropic"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 71495
+    },
+    {
+      "name": "i-have-adhd",
+      "desc": "A skill to stop your coding agent from burying the answe",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "adhd",
+        "claude-",
+        "claude-code-plugin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 66170
+    },
+    {
+      "name": "obsidian-skills",
+      "desc": "Teach your agent to use Obsidian and open formats includ",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agents",
+        "agentskills",
+        "bases"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 58294
+    },
+    {
+      "name": "Claude-BugHunter",
+      "desc": "A Claude Code skill bundle for bug hunting and external",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-security",
+        "anthropic",
+        "application-security"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 37749
+    },
+    {
+      "name": "nanoclaw",
+      "desc": "Your own always-on AI assistant: self-hosted, open sourc",
+      "url": "https://github.com/nanocoai/nanoclaw",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "ai-assistant",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 31262
+    },
+    {
+      "name": "notebooklm-py",
+      "desc": "Unofficial Python API and agentic skill for Google Gemin",
+      "url": "https://github.com/teng-lin/notebooklm-py",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agentic-skill",
+        "claude-skills",
+        "gemini-notebook"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 20568
+    },
+    {
+      "name": "prompt-master",
+      "desc": "A Claude skill that writes the accurate prompts for any",
+      "url": "https://github.com/nidhinjs/prompt-master",
+      "category": "methodology",
+      "tags": [
+        "claude-ai",
+        "claude-skills",
+        "llm",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 16840
+    },
+    {
+      "name": "awesome-claude-skills",
+      "desc": "A curated list of awesome Claude Skills, resources, and",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "category": "methodology",
+      "tags": [
+        "agentic-coding",
+        "anthropic",
+        "awesome",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 16079
+    },
+    {
+      "name": "Skill_Seekers",
+      "desc": "Convert documentation websites, GitHub repositories, and",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-tools",
+        "ast-parser",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 15491
+    },
+    {
+      "name": "memU",
+      "desc": "Personal memory across agents",
+      "url": "https://github.com/NevaMind-AI/memU",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-memory",
+        "claude-skills",
+        "harness"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 14668
+    },
+    {
+      "name": "Claude-Red",
+      "desc": "claude-red is a curated library of offensive security sk",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "claude-ai",
+        "claude-pt",
+        "claude-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 12091
+    },
+    {
+      "name": "replica-skill",
+      "desc": "Eleven free Claude skills that clone any app: reverse-en",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent",
+        "agent-skills",
+        "app-clone"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 12083
+    },
+    {
+      "name": "day-trader-skill",
+      "desc": "11 Claude skills for day trading: scan thousands of char",
+      "url": "https://github.com/Jakeschincariol/day-trader-skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "backtesting",
+        "claude",
+        "claude-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 11857
+    },
+    {
+      "name": "open-seo-mcp-claude-skills",
+      "desc": "Claude skills for SEO audits, keyword research, rank tra",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "ai-seo",
+        "ai-visibility",
+        "backlinks"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 11779
+    },
+    {
+      "name": "zhangxuefeng-skill",
+      "desc": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
+      "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
+      "category": "methodology",
+      "tags": [
+        "agent-skills",
+        "career-planning",
+        "claude-code",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 10900
+    },
+    {
+      "name": "oh-story-claudecode",
+      "desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude",
+      "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "ai-agent",
+        "ai-novel-writing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 9360
+    },
+    {
+      "name": "social-media-research-skills",
+      "desc": "AI agent skills for social media research. Outlier posts",
+      "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agents",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 9355
+    },
+    {
+      "name": "marketing-engineering-skills",
+      "desc": "Claude skills for marketing: 49 free marketing skills fo",
+      "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+      "category": "methodology",
+      "tags": [
+        "ai-visibility",
+        "claude-code",
+        "claude-desktop",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 9288
+    },
+    {
+      "name": "awesome-agentic-ai-zh",
+      "desc": "A trilingual (繁中 / English / 简中) learning roadmap for ag",
+      "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agentic-ai",
+        "agentic-workflows",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 9246
+    },
+    {
+      "name": "google-maps-scraper",
+      "desc": "Open-source Google Maps scraper for business listings. E",
+      "url": "https://github.com/gosom/google-maps-scraper",
+      "category": "methodology",
+      "tags": [
+        "Go",
+        "agent-skills",
+        "claude-skills",
+        "codex-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 8755
+    },
+    {
+      "name": "Product-Manager-Skills",
+      "desc": "Product Management skills framework built on battle-test",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills",
+      "category": "methodology",
+      "tags": [
+        "HTML",
+        "ai-agents",
+        "ai-product-management",
+        "claude-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 8346
+    },
+    {
+      "name": "darwin-skill",
+      "desc": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autorese",
+      "url": "https://github.com/alchaincyf/darwin-skill",
+      "category": "methodology",
+      "tags": [
+        "HTML",
+        "agent-skills",
+        "ai-agents",
+        "autoresearch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 7275
+    },
+    {
+      "name": "blender-skills",
+      "desc": "94 specialist Blender skills for Cursor, Claude Code, Ki",
+      "url": "https://github.com/arjun988/blender-skills",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "3d-models",
+        "agent",
+        "agent-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 7042
+    },
+    {
+      "name": "pstack",
+      "desc": "Use pstack with claude, codex, pi, antigravity - Skills",
+      "url": "https://github.com/backnotprop/pstack",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "agentskills",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 6958
+    },
+    {
+      "name": "founder-skill",
+      "desc": "Eleven free Claude skills that test a business before yo",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "business-plan",
+        "claude-code",
+        "claude-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 6500
+    },
+    {
+      "name": "awesome-codex-skills",
+      "desc": "A curated list of practical Codex skills for automating",
+      "url": "https://github.com/composio-community/awesome-codex-skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "awesome",
+        "awesome-lists",
+        "awesome-resources"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 17575
+    },
+    {
+      "name": "awesome-codex-subagents",
+      "desc": "A collection of 130+ specialized Codex subagents coverin",
+      "url": "https://github.com/VoltAgent/awesome-codex-subagents",
+      "category": "methodology",
+      "tags": [
+        "ai-agents",
+        "awesome-list",
+        "chatgpt",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 6633
+    },
+    {
+      "name": "pstack-claude",
+      "desc": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harne",
+      "url": "https://github.com/michael-denyer/pstack-claude",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agent-plugin",
+        "agent-skills",
+        "agentic-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 5516
+    },
+    {
+      "name": "Home-AssistantConfig",
+      "desc": "Working Home Assistant configuration from Carlo Costanzo",
+      "url": "https://github.com/CCOSTAN/Home-AssistantConfig",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai",
+        "alexa",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 5347
+    },
+    {
+      "name": "agent-rules-books",
+      "desc": "AGENTS.md rules / skills for AI coding agents: Codex, Cu",
+      "url": "https://github.com/ciembor/agent-rules-books",
+      "category": "methodology",
+      "tags": [
+        "agent-rules",
+        "agent-skills",
+        "agent-skills-manager",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 3489
+    },
+    {
+      "name": "google-maps-scraper-kit",
+      "desc": "Free, open-source Google Maps scraper for lead generatio",
+      "url": "https://github.com/Mahanaicoach/google-maps-scraper-kit",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "b2b-leads",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2803
+    },
+    {
+      "name": "Tourmind-Booking-Skills",
+      "desc": "AI agent skills for end-to-end hotel and flight booking—",
+      "url": "https://github.com/tourmind-com/Tourmind-Booking-Skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-agent",
+        "booking-api"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2441
+    },
+    {
+      "name": "babysitter",
+      "desc": "Babysitter enforces obedience on agentic workforces and",
+      "url": "https://github.com/a5c-ai/babysitter",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1961
+    },
+    {
+      "name": "awesome-codex-plugins",
+      "desc": "A curated list of awesome OpenAI Codex / ChatGPT plugins",
+      "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-coding",
+        "awesome",
+        "awesome-list"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1668
+    },
+    {
+      "name": "matlab-agentic-toolkit",
+      "desc": "The MATLAB Agentic Toolkit brings proven MATLAB capabili",
+      "url": "https://github.com/matlab/matlab-agentic-toolkit",
+      "category": "methodology",
+      "tags": [
+        "MATLAB",
+        "agent-skills",
+        "claude-code",
+        "codex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1457
+    },
+    {
+      "name": "getspecstory",
+      "desc": "Install our local first extensions for your favorite AI",
+      "url": "https://github.com/specstoryai/getspecstory",
+      "category": "methodology",
+      "tags": [
+        "Go",
+        "agent-skills",
+        "ai",
+        "chat-history"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1395
+    },
+    {
+      "name": "swift-ios-skills",
+      "desc": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern",
+      "url": "https://github.com/dpearson2699/swift-ios-skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "accessibility",
+        "agent-skills",
+        "ai-coding"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1351
+    },
+    {
+      "name": "Agentic-SEO-Skill",
+      "desc": "An LLM-first SEO analysis skill for Antigravity, Codex,",
+      "url": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-skill",
+        "ai-skills",
+        "antigravity-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1138
+    },
+    {
+      "name": "Skills-Manager",
+      "desc": "Free, open-source desktop manager for AI Agent Skills. W",
+      "url": "https://github.com/jiweiyeah/Skills-Manager",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-skills-manager",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1077
+    },
+    {
+      "name": "sno-station",
+      "desc": "When Claude Code hits its usage limit, Codex picks the t",
+      "url": "https://github.com/sno-ai/sno-station",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-coding"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1032
+    },
+    {
+      "name": "cli",
+      "desc": "一条命令，把口播毛片变成可二次精修的剪辑工程。",
+      "url": "https://github.com/Gitruck/cli",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "agentic-ai",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 980
+    },
+    {
+      "name": "sno-station-skills",
+      "desc": "Sno: Smart agents. Senior habits. Better every day. Open",
+      "url": "https://github.com/sno-ai/sno-station-skills",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agent-skills",
+        "agentic-coding",
+        "ai-code-review"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 879
+    },
+    {
+      "name": "best-skills",
+      "desc": "Daily-updated Top 100 Agent Skills rankings — installs,",
+      "url": "https://github.com/LinklyAI/best-skills",
+      "category": "methodology",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "ai-skills",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 843
+    },
+    {
+      "name": "codex-on-crack",
+      "desc": "Coordinate your models from Codex. Plan, delegate, use h",
+      "url": "https://github.com/ethanplusai/codex-on-crack",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agent-orchestration",
+        "ai-agents",
+        "codex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 829
+    },
+    {
+      "name": "taishang-laojun",
+      "desc": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选",
+      "url": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
+      "category": "methodology",
+      "tags": [
+        "Markdown",
+        "agent-skills",
+        "ai-writing",
+        "chinese"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 796
+    },
+    {
+      "name": "compass-skills",
+      "desc": "司南：个性化 AI 任务总控 Skills 系统 /COMPASS: Personal Alignment Sk",
+      "url": "https://github.com/dongshuyan/compass-skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-memory",
+        "agent-skill",
+        "agent-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 772
+    },
+    {
+      "name": "flutter-ai-rules",
+      "desc": "Flutter AI Skills and Rules for Claude, Codex, Cursor, a",
+      "url": "https://github.com/evanca/flutter-ai-rules",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "ai",
+        "ai-rules",
+        "ai-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 680
+    },
+    {
+      "name": "oral-paper-skill",
+      "desc": "向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法",
+      "url": "https://github.com/Adkid-Zephyr/oral-paper-skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "academic-writing",
+        "claude-code",
+        "codex-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 637
+    },
+    {
+      "name": "smart-ralph",
+      "desc": "Spec-driven development with smart compaction. Claude Co",
+      "url": "https://github.com/tzachbon/smart-ralph",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agentic-coding",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 567
+    },
+    {
+      "name": "PPT-Design-Skill",
+      "desc": "Precision PPT design skill for OpenCode/Claude Code/Code",
+      "url": "https://github.com/sunchaokun/PPT-Design-Skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-coding-tools",
+        "claude-code-skills",
+        "codex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 547
+    },
+    {
+      "name": "terrashark",
+      "desc": "Terraform Skill for Claude Code and Codex. LLMs hallucin",
+      "url": "https://github.com/LukasNiessen/terrashark",
+      "category": "methodology",
+      "tags": [
+        "aws",
+        "azure",
+        "claude",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 532
+    },
+    {
+      "name": "ok-skills",
+      "desc": "Curated AI coding agent skills and AGENTS.md playbooks f",
+      "url": "https://github.com/mxyhi/ok-skills",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agent-skills",
+        "agents-md",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 518
+    },
+    {
+      "name": "marketplace",
+      "desc": "Security-audited skills for Claude, Codex & Claude Code.",
+      "url": "https://github.com/aiskillstore/marketplace",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-skills",
+        "claude",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 512
+    },
+    {
+      "name": "copilot-mcp",
+      "desc": "A VSCode extension that lets you find and install Agent",
+      "url": "https://github.com/VikashLoomba/copilot-mcp",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "claude-code-skills",
+        "claude-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 507
+    },
+    {
+      "name": "OmniCAD-Skill",
+      "desc": "Evidence-driven 2D CAD drafting and QA for editable DXF,",
+      "url": "https://github.com/Haruhi764/OmniCAD-Skill",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "2d-cad",
+        "agent-skills",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 483
+    },
+    {
+      "name": "plinth",
+      "desc": "Plinth is an AI-native engineering toolkit for modern Ja",
+      "url": "https://github.com/jabrena/plinth",
+      "category": "methodology",
+      "tags": [
+        "Java",
+        "agent-skills",
+        "ai-skills",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 469
+    },
+    {
+      "name": "playwright-skill",
+      "desc": "TestDino Playwright Skill: AI-powered guides for Playwri",
+      "url": "https://github.com/testdino-hq/playwright-skill",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "ai-skills",
+        "antigravity-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 434
+    },
+    {
+      "name": "turbo",
+      "desc": "Ship changes of any size with confidence. An agentic sof",
+      "url": "https://github.com/tobihagemann/turbo",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agent-skills",
+        "agentic-coding",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 432
+    },
+    {
+      "name": "bdpan-storage",
+      "desc": "Agent Skill for Baidu Netdisk (百度网盘) — upload, download,",
+      "url": "https://github.com/baidu-netdisk/bdpan-storage",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 397
+    },
+    {
+      "name": "claude-reflect-system",
+      "desc": "Continual Learning & Self-improving skills system for Cl",
+      "url": "https://github.com/haddock-development/claude-reflect-system",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 388
+    },
+    {
+      "name": "minimax-h3-prompt-skill-T8",
+      "desc": "Creative DNA video prompt cases and installable Skills f",
+      "url": "https://github.com/T8mars/minimax-h3-prompt-skill-T8",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "ai-video",
+        "codex-skills",
+        "creative-dna"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 383
+    },
+    {
+      "name": "spring-boot-skills",
+      "desc": "Production-grade Claude Code and Codex skills for Spring",
+      "url": "https://github.com/rrezartprebreza/spring-boot-skills",
+      "category": "methodology",
+      "tags": [
+        "Java",
+        "ai-coding-agent",
+        "claude",
+        "claude-ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 382
+    },
+    {
+      "name": "verilog-generator",
+      "desc": "Agent skill for Verilog-2001 RTL generation and FPGA des",
+      "url": "https://github.com/Eriemon/verilog-generator",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skill",
+        "altera",
+        "amd"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 370
+    },
+    {
+      "name": "html-explainer",
+      "desc": "把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI",
+      "url": "https://github.com/OneMoh/html-explainer",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skill",
+        "agent-skills",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 351
+    },
+    {
+      "name": "prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and col",
+      "url": "https://github.com/f/prompts.chat",
+      "category": "methodology",
+      "tags": [
+        "MDX",
+        "ai",
+        "artificial-intelligence",
+        "awesome-list"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 179896
+    },
+    {
+      "name": "generative-ai-for-beginners",
+      "desc": "21 Lessons, Get Started Building with Generative AI",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "category": "methodology",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "azure",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 125262
+    },
+    {
+      "name": "Prompt-Engineering-Guide",
+      "desc": "Guides, papers, lessons, notebooks and resources for pro",
+      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "category": "methodology",
+      "tags": [
+        "MDX",
+        "agent",
+        "agents",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 80713
+    },
+    {
+      "name": "CL4R1T4S",
+      "desc": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK,",
+      "url": "https://github.com/elder-plinius/CL4R1T4S",
+      "category": "methodology",
+      "tags": [
+        "agents",
+        "ai",
+        "chatgpt",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 54065
+    },
+    {
+      "name": "prompt-optimizer",
+      "desc": "An AI prompt optimizer for writing better prompts and ge",
+      "url": "https://github.com/linshenkx/prompt-optimizer",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-prompts",
+        "ai-tools",
+        "llm"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 43577
+    },
+    {
+      "name": "awesome-gpt-image-2",
+      "desc": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+",
+      "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agents",
+        "ai-image-generation",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 36616
+    },
+    {
+      "name": "mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs",
+      "url": "https://github.com/mlflow/mlflow",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agentops",
+        "agents",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 29200
+    },
+    {
+      "name": "promptfoo",
+      "desc": "Test your prompts, agents, and RAGs. Red teaming/pentest",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ci",
+        "ci-cd",
+        "cicd"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 28292
+    },
+    {
+      "name": "12-factor-agents",
+      "desc": "What are the principles we can use to build LLM-powered",
+      "url": "https://github.com/humanlayer/12-factor-agents",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "12-factor",
+        "12-factor-agents",
+        "agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 27679
+    },
+    {
+      "name": "opik",
+      "desc": "Debug, evaluate, and monitor your LLM applications, RAG",
+      "url": "https://github.com/comet-ml/opik",
+      "category": "methodology",
+      "tags": [
+        "Java",
+        "evaluation",
+        "langchain",
+        "llama-index"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 23607
+    },
+    {
+      "name": "awesome-ai-engineering",
+      "desc": "A curated collection of AI engineering resources, roadma",
+      "url": "https://github.com/dipakkr/awesome-ai-engineering",
+      "category": "methodology",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 22717
+    },
+    {
+      "name": "agency-agents-zh",
+      "desc": "277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20",
+      "url": "https://github.com/jnMetaCode/agency-agents-zh",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "agency-orchestrator",
+        "agent-definitions",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 22661
+    },
+    {
+      "name": "FinGPT",
+      "desc": "FinGPT: Open-Source Financial Large Language Models! Rev",
+      "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+      "category": "methodology",
+      "tags": [
+        "Jupyter Notebook",
+        "chatgpt",
+        "finance",
+        "fingpt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 21800
+    },
+    {
+      "name": "awesome-gpt-image-2-API-Prompts",
+      "desc": "GPT-Image-2 API and Prompts",
+      "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai-art",
+        "api",
+        "awesome-list"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 17474
+    },
+    {
+      "name": "outlines",
+      "desc": "Structured Outputs",
+      "url": "https://github.com/dottxt-ai/outlines",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "cfg",
+        "generative-ai",
+        "json"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 16045
+    },
+    {
+      "name": "academic-research-skills-codex",
+      "desc": "Codex-native Academic Research Skills suite for human-in",
+      "url": "https://github.com/Imbad0202/academic-research-skills-codex",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "academic-pipeline",
+        "academic-research",
+        "academic-writing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 15744
+    },
+    {
+      "name": "awesome-nano-banana-pro-prompts",
+      "desc": "World's largest Nano Banana Pro prompt library — 10,000+",
+      "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-image-generation",
+        "ai-prompts",
+        "awesome"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 14028
+    },
+    {
+      "name": "LangGPT",
+      "desc": "LangGPT: Empowering everyone to become a prompt expert!",
+      "url": "https://github.com/langgptai/LangGPT",
+      "category": "methodology",
+      "tags": [
+        "Jupyter Notebook",
+        "chatgpt",
+        "claude",
+        "deeplearning"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 12790
+    },
+    {
+      "name": "phoenix",
+      "desc": "AI Observability & Evaluation",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agents",
+        "ai-monitoring",
+        "ai-observability"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 12633
+    },
+    {
+      "name": "awesome-chatgpt-zh",
+      "desc": "ChatGPT 中文指南，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 cha",
+      "url": "https://github.com/EmbraceAGI/awesome-chatgpt-zh",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agi",
+        "ai",
+        "awesome"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 11932
+    },
+    {
+      "name": "loop-engineering",
+      "desc": "Practical patterns, starters & CLI tools for loop engine",
+      "url": "https://github.com/cobusgreyling/loop-engineering",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agentic-ai",
+        "ai-agents",
+        "ai-coding"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 11909
+    },
+    {
+      "name": "promptflow",
+      "desc": "Build high-quality LLM apps - from prototyping, testing",
+      "url": "https://github.com/microsoft/promptflow",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-application-development",
+        "ai-applications"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 11290
+    },
+    {
+      "name": "chatgpt_system_prompt",
+      "desc": "A collection of GPT system prompts and various prompt in",
+      "url": "https://github.com/LouisShark/chatgpt_system_prompt",
+      "category": "methodology",
+      "tags": [
+        "HTML",
+        "gpt",
+        "prompt",
+        "prompt-engineering"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 10882
+    },
+    {
+      "name": "awesome-gpt-image-2",
+      "desc": "World's largest GPT Image 2 prompt library, updated dail",
+      "url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-image-generation",
+        "ai-prompts",
+        "awesome"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 10390
+    },
+    {
+      "name": "ChatGPT-Shortcut",
+      "desc": "Stop writing prompts from scratch — a searchable prompt",
+      "url": "https://github.com/rockbenben/ChatGPT-Shortcut",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-prompt",
+        "ai-prompts",
+        "ai-tools"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 9026
+    },
+    {
+      "name": "evolver",
+      "desc": "The GEP-powered self-evolving engine for AI agents. Audi",
+      "url": "https://github.com/EvoMap/evolver",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "a2a",
+        "agent-evolution",
+        "agent-framework"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 8764
+    },
+    {
+      "name": "superpowers-zh",
+      "desc": "AI 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 ski",
+      "url": "https://github.com/jnMetaCode/superpowers-zh",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "agentic-coding",
+        "ai-coding"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 8708
+    },
+    {
+      "name": "FinRobot",
+      "desc": "FinRobot: An Open-Source AI Agent Platform for Financial",
+      "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "aiagent",
+        "chatgpt",
+        "finance"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 8567
+    },
+    {
+      "name": "awesome-gpt4o-images",
+      "desc": "Awesome curated collection of images and prompts generat",
+      "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "ai-art",
+        "ai-image-examples",
+        "anime-ai-art"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 8189
+    },
+    {
+      "name": "Prompt_Engineering",
+      "desc": "22 prompt engineering techniques with hands-on Jupyter N",
+      "url": "https://github.com/NirDiamant/Prompt_Engineering",
+      "category": "methodology",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "chain-of-thought",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 7950
+    },
+    {
+      "name": "gepa",
+      "desc": "Optimize prompts, code, and more with AI-powered Reflect",
+      "url": "https://github.com/gepa-ai/gepa",
+      "category": "methodology",
+      "tags": [
+        "Jupyter Notebook",
+        "agent-skills",
+        "coding-agent",
+        "discovery"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 7804
+    },
+    {
+      "name": "code2prompt",
+      "desc": "A CLI tool to convert your codebase into a single LLM pr",
+      "url": "https://github.com/mufeedvh/code2prompt",
+      "category": "methodology",
+      "tags": [
+        "Rust",
+        "ai",
+        "chatgpt",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 7784
+    },
+    {
+      "name": "OfficeCLI",
+      "desc": "OfficeCLI is the first and best Office suite purpose-bui",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "category": "ppt",
+      "tags": [
+        "C#",
+        "agent",
+        "ai",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 33979
+    },
+    {
+      "name": "univer",
+      "desc": "Build your own AI office with Univer Office SDK. Bring e",
+      "url": "https://github.com/dream-num/univer",
+      "category": "ppt",
+      "tags": [
+        "TypeScript",
+        "board",
+        "collaboration",
+        "doc"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 32633
+    },
+    {
+      "name": "presenton",
+      "desc": "Open-Source AI Presentation Generator and API (Gamma, Ca",
+      "url": "https://github.com/presenton/presenton",
+      "category": "ppt",
+      "tags": [
+        "TypeScript",
+        "ai-agent",
+        "ai-presentation",
+        "api"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 12263
+    },
+    {
+      "name": "PPTist",
+      "desc": "PowerPoint-ist（/'pauəpɔintist/）, An online presentation",
+      "url": "https://github.com/pipipi-pikachu/PPTist",
+      "category": "ppt",
+      "tags": [
+        "Vue",
+        "ai",
+        "aippt",
+        "office"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 9540
+    },
+    {
+      "name": "ResearchStudio",
+      "desc": "ResearchStudio: Our AI co-author, from research problem",
+      "url": "https://github.com/microsoft/ResearchStudio",
+      "category": "ppt",
+      "tags": [
+        "Python",
+        "blog-generation",
+        "idea-generation",
+        "poster-generation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3994
+    },
+    {
+      "name": "humanize-ppt",
+      "desc": "AST-based outline director for human-centered AI present",
+      "url": "https://github.com/LearnPrompt/humanize-ppt",
+      "category": "ppt",
+      "tags": [
+        "Python",
+        "ai-workflow",
+        "ast",
+        "html-slides"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1011
+    },
+    {
+      "name": "doca",
+      "desc": "Doca｜开源文档管理与知识库，支持多人协同编辑、在线文档、Markdown、表格、幻灯片、画布和 AI 助手。",
+      "url": "https://github.com/workhold/doca",
+      "category": "ppt",
+      "tags": [
+        "TypeScript",
+        "ai-assistant",
+        "canvas",
+        "collaborative-editing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 725
+    },
+    {
+      "name": "mulmocast-cli",
+      "desc": "AI-powered podcast & video generator.",
+      "url": "https://github.com/receptron/mulmocast-cli",
+      "category": "ppt",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "ai-video",
+        "cli"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 483
+    },
+    {
+      "name": "beamer-academic",
+      "desc": "一键从论文生成高质量学术答辩PPT | AI-powered thesis defense slides gen",
+      "url": "https://github.com/Faust-Donf/beamer-academic",
+      "category": "ppt",
+      "tags": [
+        "TeX",
+        "academic",
+        "ai-tools",
+        "beamer"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 356
+    },
+    {
+      "name": "oil-slide",
+      "desc": "AI presentation generator for agents: designs the whole",
+      "url": "https://github.com/oil-oil/oil-slide",
+      "category": "ppt",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-design",
+        "ai-presentation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 316
+    },
+    {
+      "name": "awesome-ai-ppt",
+      "desc": "A curated list of AI PPT, PowerPoint automation, PPTX ed",
+      "url": "https://github.com/ningzimu/awesome-ai-ppt",
+      "category": "ppt",
+      "tags": [
+        "Python",
+        "ai",
+        "aippt",
+        "awesome"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 207
+    },
+    {
+      "name": "Dawang-ppt",
+      "desc": "极速纯 Node 中文演示组版引擎 · Sparkline/占比/漏斗/架构等现代 Web UI 组件一键直出",
+      "url": "https://github.com/mujingquan835/Dawang-ppt",
+      "category": "ppt",
+      "tags": [
+        "JavaScript",
+        "agent-skill",
+        "ai",
+        "codex-skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 190
+    },
+    {
+      "name": "html-deck-editor",
+      "desc": "Anchor Deck: local-first HTML presentation editor for co",
+      "url": "https://github.com/wengzige/html-deck-editor",
+      "category": "ppt",
+      "tags": [
+        "JavaScript",
+        "ai-slides",
+        "anchor-deck",
+        "editor"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 177
+    },
+    {
+      "name": "PPHTML-BD",
+      "desc": "HTML-in-PPT AI agent skill: live web pages inside PowerP",
+      "url": "https://github.com/Krocean/PPHTML-BD",
+      "category": "ppt",
+      "tags": [
+        "PowerShell",
+        "agent-skill",
+        "agent-skills",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 168
+    },
+    {
+      "name": "AICustomViewControllerTransition",
+      "desc": "Easy and tidy way for creating custom UIViewController t",
+      "url": "https://github.com/cocoatoucher/AICustomViewControllerTransition",
+      "category": "ppt",
+      "tags": [
+        "Swift",
+        "cocoapod",
+        "custom",
+        "gesture"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 140
+    },
+    {
+      "name": "UFGTeX-Presentation",
+      "desc": "A Modern LaTeX Template to presentations, with different",
+      "url": "https://github.com/deuslirio/UFGTeX-Presentation",
+      "category": "ppt",
+      "tags": [
+        "TeX",
+        "latex-template",
+        "presentation",
+        "skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 122
+    },
+    {
+      "name": "many-ppt-skills",
+      "desc": "Every AI slide-deck skill worth knowing, on one page — b",
+      "url": "https://github.com/brycewang-stanford/many-ppt-skills",
+      "category": "ppt",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai",
+        "awesome-list"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 108
+    },
+    {
+      "name": "cinematic-deck",
+      "desc": "Claude Code & Codex skill + engine: turn any talk, lesso",
+      "url": "https://github.com/romanticamaj/cinematic-deck",
+      "category": "ppt",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 108
+    },
+    {
+      "name": "gitdiagram",
+      "desc": "Visualize any GitHub codebase: free interactive architec",
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "architecture-diagram",
+        "code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 19880
+    },
+    {
+      "name": "MiaoYan",
+      "desc": "A light, native Markdown notebook for Mac, iPhone and iP",
+      "url": "https://github.com/tw93/MiaoYan",
+      "category": "diagram",
+      "tags": [
+        "Swift",
+        "editor",
+        "ios",
+        "ipad"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 8886
+    },
+    {
+      "name": "mermaid-live-editor",
+      "desc": "Edit, preview and share mermaid charts/diagrams. New imp",
+      "url": "https://github.com/mermaid-js/mermaid-live-editor",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "diagrams",
+        "mermaid",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 6947
+    },
+    {
+      "name": "yn",
+      "desc": "A highly extensible Markdown editor featuring version co",
+      "url": "https://github.com/purocean/yn",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "agent",
+        "chatgpt",
+        "deepseek"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 6787
+    },
+    {
+      "name": "mermaid-cli",
+      "desc": "Command line tool for the Mermaid library",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "cli",
+        "diagrams",
+        "mermaid"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5226
+    },
+    {
+      "name": "pele",
+      "desc": "Renders Mermaid diagrams faster than you'd run from a vo",
+      "url": "https://github.com/obsidianmd/pele",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "charts",
+        "diagramming",
+        "diagrams"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5042
+    },
+    {
+      "name": "markdown-preview-enhanced",
+      "desc": "One of the 'BEST' markdown preview extensions for Atom e",
+      "url": "https://github.com/shd101wyy/markdown-preview-enhanced",
+      "category": "diagram",
+      "tags": [
+        "HTML",
+        "atom",
+        "atom-package",
+        "katex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4462
+    },
+    {
+      "name": "kroki",
+      "desc": "Creates diagrams from textual descriptions!",
+      "url": "https://github.com/yuzutech/kroki",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "api",
+        "blockdiag",
+        "bpmn"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4431
+    },
+    {
+      "name": "tbls",
+      "desc": "tbls is a CI-Friendly tool to document a database, writt",
+      "url": "https://github.com/k1LoW/tbls",
+      "category": "diagram",
+      "tags": [
+        "Go",
+        "bigquery",
+        "continuous-integration",
+        "database-document"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4420
+    },
+    {
+      "name": "markstream-vue",
+      "desc": "Multi-framework streaming Markdown renderers for AI apps",
+      "url": "https://github.com/Simon-He95/markstream-vue",
+      "category": "diagram",
+      "tags": [
+        "Vue",
+        "ai",
+        "ai-chat",
+        "angular"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3064
+    },
+    {
+      "name": "AsciidocFX",
+      "desc": "Asciidoc Editor and Toolchain written with JavaFX 21 (Bu",
+      "url": "https://github.com/asciidocfx/AsciidocFX",
+      "category": "diagram",
+      "tags": [
+        "Java",
+        "asciidoc",
+        "asciidoctor",
+        "ditaa"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2059
+    },
+    {
+      "name": "Ferrite",
+      "desc": "A fast, lightweight text editor for Markdown, JSON, YAML",
+      "url": "https://github.com/OlaProeis/Ferrite",
+      "category": "diagram",
+      "tags": [
+        "Rust",
+        "cross-platform",
+        "editor",
+        "egui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1951
+    },
+    {
+      "name": "mermaid-rs-renderer",
+      "desc": "A fast native Rust Mermaid diagram renderer. No browser",
+      "url": "https://github.com/1jehuang/mermaid-rs-renderer",
+      "category": "diagram",
+      "tags": [
+        "Rust",
+        "cli",
+        "diagram",
+        "flowchart"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1846
+    },
+    {
+      "name": "flux-markdown",
+      "desc": "Markdown Preview Enhanced for macOS QuickLook",
+      "url": "https://github.com/xykong/flux-markdown",
+      "category": "diagram",
+      "tags": [
+        "Swift",
+        "developer-tools",
+        "gfm",
+        "katex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1386
+    },
+    {
+      "name": "vscode-markdown-pdf",
+      "desc": "Markdown converter for Visual Studio Code",
+      "url": "https://github.com/yzane/vscode-markdown-pdf",
+      "category": "diagram",
+      "tags": [
+        "HTML",
+        "markdown",
+        "mermaid",
+        "pdf"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1348
+    },
+    {
+      "name": "ngx-markdown",
+      "desc": "Angular markdown component/directive/pipe/service to par",
+      "url": "https://github.com/jfcere/ngx-markdown",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "angular",
+        "clipboard",
+        "clipboardjs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1198
+    },
+    {
+      "name": "prisma-erd-generator",
+      "desc": "Generate an ER Diagram based on your Prisma schema every",
+      "url": "https://github.com/keonik/prisma-erd-generator",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "entity-relationship-diagram",
+        "hacktoberfest",
+        "mermaid"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1031
+    },
+    {
+      "name": "mermaid-live-editor",
+      "desc": "Location has moved to https://github.com/mermaid-js/merm",
+      "url": "https://github.com/mermaidjs/mermaid-live-editor",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "mermaid",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1020
+    },
+    {
+      "name": "hexo-theme-arknights",
+      "desc": "明日方舟罗德岛阵营的 Hexo 主题，支持数学公式、Mermaid图表、多种评论系统（Valine、Gitalk",
+      "url": "https://github.com/Yue-plus/hexo-theme-arknights",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "arknights",
+        "artalk",
+        "giscus"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 883
+    },
+    {
+      "name": "argo",
+      "desc": "ARGO is an open-source AI Agent platform that brings Loc",
+      "url": "https://github.com/xark-argo/argo",
+      "category": "diagram",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 845
+    },
+    {
+      "name": "treemd",
+      "desc": "A terminal markdown viewer. Browse a document by its out",
+      "url": "https://github.com/Epistates/treemd",
+      "category": "diagram",
+      "tags": [
+        "Rust",
+        "agent-skills",
+        "claude-code",
+        "cli"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 747
+    },
+    {
+      "name": "merman",
+      "desc": "Mermaid.js, but headless, in Rust.",
+      "url": "https://github.com/Latias94/merman",
+      "category": "diagram",
+      "tags": [
+        "Rust",
+        "mermaid",
+        "mermaid-js",
+        "rust"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 716
+    },
+    {
+      "name": "jekyll-spaceship",
+      "desc": "A Jekyll plugin to provide powerful supports for table,",
+      "url": "https://github.com/jeffreytse/jekyll-spaceship",
+      "category": "diagram",
+      "tags": [
+        "Ruby",
+        "awesome",
+        "diagram",
+        "emoji"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 666
+    },
+    {
+      "name": "mcp-mermaid",
+      "desc": "Generate mermaid diagram and chart with AI MCP dynamical",
+      "url": "https://github.com/hustcc/mcp-mermaid",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "mcp",
+        "mcp-server",
+        "mermaid"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 656
+    },
+    {
+      "name": "wiki-go",
+      "desc": "A modern, feature-rich, databaseless flat-file wiki plat",
+      "url": "https://github.com/leomoon-studios/wiki-go",
+      "category": "diagram",
+      "tags": [
+        "Go",
+        "access-control",
+        "collaboration",
+        "docker"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 635
+    },
+    {
+      "name": "mermerd",
+      "desc": "Create Mermaid-Js ERD diagrams from existing tables",
+      "url": "https://github.com/KarnerTh/mermerd",
+      "category": "diagram",
+      "tags": [
+        "Go",
+        "erd",
+        "erdiagram",
+        "mermaid"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 620
+    },
+    {
+      "name": "vscode-markdown-editor",
+      "desc": "A vscode extension to make your vscode become a full-fea",
+      "url": "https://github.com/zaaack/vscode-markdown-editor",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "echarts",
+        "graphviz",
+        "katex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 614
+    },
+    {
+      "name": "Paperling",
+      "desc": "A minimal, distraction-free markdown editor built with T",
+      "url": "https://github.com/Razee4315/Paperling",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "cross-platform",
+        "desktop-app"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 610
+    },
+    {
+      "name": "termaid",
+      "desc": "Render Mermaid diagrams in your coding agent",
+      "url": "https://github.com/fasouto/termaid",
+      "category": "diagram",
+      "tags": [
+        "Python",
+        "cli",
+        "coding-agent",
+        "diagrams"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 594
+    },
+    {
+      "name": "Markdown-Viewer",
+      "desc": "A Markdown Editor That Lives in Your Browser, Desktop, a",
+      "url": "https://github.com/ThisIs-Developer/Markdown-Viewer",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "client-side",
+        "desktop-app",
+        "diagram"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 593
+    },
+    {
+      "name": "smart-illustrator",
+      "desc": "AI-powered article illustrations with intelligent positi",
+      "url": "https://github.com/axtonliu/smart-illustrator",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "ai-illustration",
+        "best-effort",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 580
+    },
+    {
+      "name": "zero-md",
+      "desc": "Ridiculously simple zero-config markdown displayer",
+      "url": "https://github.com/zerodevx/zero-md",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "customelements",
+        "highlightjs",
+        "katex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 563
+    },
+    {
+      "name": "TizuMark-Markdown-Editor",
+      "desc": "轻量级跨平台 Markdown 编辑器（Windows 平台，macOS/Linux 规划中）：WYSIWYG",
+      "url": "https://github.com/tizuio/TizuMark-Markdown-Editor",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "editor",
+        "free",
+        "katex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 562
+    },
+    {
+      "name": "prismantis",
+      "desc": "Colorful, themeable Claude Code replies: tables, code, d",
+      "url": "https://github.com/NahumLitvin/prismantis",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "claude-code",
+        "claude-code-mod",
+        "claude-code-plugin"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 561
+    },
+    {
+      "name": "mermaid-gitbook",
+      "desc": "Documentation has been moved to docs in https://github.c",
+      "url": "https://github.com/mermaidjs/mermaid-gitbook",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "mermaid",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 558
+    },
+    {
+      "name": "mermaid-filter",
+      "desc": "Pandoc filter for creating diagrams in mermaid syntax bl",
+      "url": "https://github.com/raghur/mermaid-filter",
+      "category": "diagram",
+      "tags": [
+        "JavaScript",
+        "mermaid",
+        "pandoc",
+        "pandoc-filter"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 551
+    },
+    {
+      "name": "Moji",
+      "desc": "Open Markdown files like PDFs. A lightweight, clean desk",
+      "url": "https://github.com/alexishida/Moji",
+      "category": "diagram",
+      "tags": [
+        "TypeScript",
+        "codemirror",
+        "cross-platform",
+        "desktop-app"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 511
+    },
+    {
+      "name": "massCode",
+      "desc": "Local-first Markdown developer workspace: code snippets,",
+      "url": "https://github.com/massCodeIO/massCode",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "ai-assistant",
+        "api-client",
+        "bruno-alternative"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 7128
+    },
+    {
+      "name": "smart-excalidraw-next",
+      "desc": "A smart, powerful, and beautiful excalidraw drawing tool",
+      "url": "https://github.com/liujuntao123/smart-excalidraw-next",
+      "category": "excalidraw",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "chart",
+        "excalidraw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3552
+    },
+    {
+      "name": "revezone",
+      "desc": "A lightweight local-first graphic-centric productivity t",
+      "url": "https://github.com/revezone/revezone",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "brain-storms",
+        "canvas",
+        "capture-organize-distill-express"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2658
+    },
+    {
+      "name": "excalidraw-cn",
+      "desc": "Excalidraw-CN 是支持中文手写和多画布的 Excalidraw 白板工具。Excalidraw-CN",
+      "url": "https://github.com/hijoebon/excalidraw-cn",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "canvas",
+        "chinese-fonts",
+        "draw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2472
+    },
+    {
+      "name": "ExcaliDash",
+      "desc": "Self-hosted Excalidraw workspace and Excalidraw+ alterna",
+      "url": "https://github.com/ZimengXiong/ExcaliDash",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "collaboration",
+        "diagrams",
+        "docker-compose"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1910
+    },
+    {
+      "name": "ai-draw",
+      "desc": "Create and edit drawings through conversation.",
+      "url": "https://github.com/bugkeep/ai-draw",
+      "category": "excalidraw",
+      "tags": [
+        "Python",
+        "ai-agent",
+        "ai-drawing",
+        "diagramming"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 993
+    },
+    {
+      "name": "excalidraw-collaboration",
+      "desc": "excalidraw with collaboration feature, self-hosting, and",
+      "url": "https://github.com/alswl/excalidraw-collaboration",
+      "category": "excalidraw",
+      "tags": [
+        "collaboration",
+        "diagramming",
+        "excalidraw",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 641
+    },
+    {
+      "name": "drafft-ink",
+      "desc": "Effortlessly self-host whiteboards. High-performance, cr",
+      "url": "https://github.com/PatWie/drafft-ink",
+      "category": "excalidraw",
+      "tags": [
+        "Rust",
+        "canvas",
+        "collaboration",
+        "excalidraw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 595
+    },
+    {
+      "name": "excalidraw-clone",
+      "desc": "Excalidraw clone built with React and TypeScript.",
+      "url": "https://github.com/mirayavandiepen/excalidraw-clone",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "canvas",
+        "cypress",
+        "drawing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 462
+    },
+    {
+      "name": "smart-draw",
+      "desc": "Draw any professional and beautiful diagram you can imag",
+      "url": "https://github.com/liujuntao123/smart-draw",
+      "category": "excalidraw",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "diagram",
+        "drawio"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 430
+    },
+    {
+      "name": "Archscribe",
+      "desc": "Premium hand-drawn, dark-background animated architectur",
+      "url": "https://github.com/lazypay/Archscribe",
+      "category": "excalidraw",
+      "tags": [
+        "Python",
+        "animation",
+        "architecture-diagram",
+        "codex-skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 397
+    },
+    {
+      "name": "Loomic",
+      "desc": "Open-source AI canvas design agent — alternative to Lova",
+      "url": "https://github.com/fancyboi999/Loomic",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agent",
+        "canva-alternative"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 334
+    },
+    {
+      "name": "excalidraw-cli",
+      "desc": "Generate editable Excalidraw diagrams from DSL, JSON, or",
+      "url": "https://github.com/swiftlysingh/excalidraw-cli",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "ai-agents",
+        "automation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 322
+    },
+    {
+      "name": "inscribed",
+      "desc": "a slide-based tool for creating stop motion animations a",
+      "url": "https://github.com/chunrapeepat/inscribed",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "draw",
+        "excalidraw",
+        "react"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 320
+    },
+    {
+      "name": "awesome-system-design",
+      "desc": "System design interview prep and reference: 36 problems",
+      "url": "https://github.com/linnykoleh/awesome-system-design",
+      "category": "excalidraw",
+      "tags": [
+        "Python",
+        "caching",
+        "consistent-hashing",
+        "distributed-systems"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 312
+    },
+    {
+      "name": "MarKing",
+      "desc": "Marking：现代化跨平台 Markdown 编辑器 - 专业级编辑体验 + 可视化表格编辑 + 强大导出功能",
+      "url": "https://github.com/l06066hb/MarKing",
+      "category": "excalidraw",
+      "tags": [
+        "desktop-app",
+        "docx-export",
+        "excalidraw",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 305
+    },
+    {
+      "name": "excalidraw-converter",
+      "desc": "A command line tool for porting Excalidraw diagrams to G",
+      "url": "https://github.com/sindrel/excalidraw-converter",
+      "category": "excalidraw",
+      "tags": [
+        "Go",
+        "confluence",
+        "conversion",
+        "diagram"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 298
+    },
+    {
+      "name": "collabmd",
+      "desc": "Realtime collaboration for markdown folders, diagrams, a",
+      "url": "https://github.com/andes90/collabmd",
+      "category": "excalidraw",
+      "tags": [
+        "JavaScript",
+        "collaboration",
+        "docs",
+        "excalidraw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 297
+    },
+    {
+      "name": "web-chaos-graph",
+      "desc": "Excalidraw graph showing major web tools and frameworks",
+      "url": "https://github.com/yoavbls/web-chaos-graph",
+      "category": "excalidraw",
+      "tags": [
+        "excalidraw",
+        "frameworks",
+        "tools",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 287
+    },
+    {
+      "name": "excaliself",
+      "desc": "Your team's whiteboard, on your server. Self-hosted Exca",
+      "url": "https://github.com/maciekzygmunt/excaliself",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "collaboration",
+        "diagrams",
+        "docker"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 266
+    },
+    {
+      "name": "excalidraw-full",
+      "desc": "Excalidraw Full: Your Self-Hosted, Cloud-Ready Collabora",
+      "url": "https://github.com/BetterAndBetterII/excalidraw-full",
+      "category": "excalidraw",
+      "tags": [
+        "Go",
+        "byoc",
+        "excalidraw",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 231
+    },
+    {
+      "name": "erd-builder-pro",
+      "desc": "ERD Builder Pro is a database design and documentation t",
+      "url": "https://github.com/hadziqmtqn/erd-builder-pro",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "coding",
+        "data-engineering",
+        "data-visualization"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 208
+    },
+    {
+      "name": "research-helper",
+      "desc": "THE reference manager with features including PDF readin",
+      "url": "https://github.com/ResearchHelper/research-helper",
+      "category": "excalidraw",
+      "tags": [
+        "Vue",
+        "citation",
+        "excalidraw",
+        "markdown"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 205
+    },
+    {
+      "name": "livecanvas",
+      "desc": "LiveCanvas is a modern, feature-rich collaborative white",
+      "url": "https://github.com/kaifcoder/livecanvas",
+      "category": "excalidraw",
+      "tags": [
+        "TypeScript",
+        "convex",
+        "editorjs",
+        "excalidraw"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 201
+    },
+    {
+      "name": "stable-diffusion-webui",
+      "desc": "Stable Diffusion web UI",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "ai",
+        "ai-art",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 165430
+    },
+    {
+      "name": "unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Sup",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "chatgpt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 83577
+    },
+    {
+      "name": "LocalAI",
+      "desc": "LocalAI is the open-source AI engine. Run any model - LL",
+      "url": "https://github.com/mudler/LocalAI",
+      "category": "image-gen",
+      "tags": [
+        "Go",
+        "agents",
+        "ai",
+        "api"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 50831
+    },
+    {
+      "name": "khoj",
+      "desc": "Your AI second brain. Self-hostable. Get answers from th",
+      "url": "https://github.com/khoj-ai/khoj",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "agent",
+        "ai",
+        "assistant"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 38429
+    },
+    {
+      "name": "diffusers",
+      "desc": "Diffusers: State-of-the-art diffusion models for image,",
+      "url": "https://github.com/huggingface/diffusers",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "deep-learning",
+        "diffusion",
+        "flux"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 35093
+    },
+    {
+      "name": "InvokeAI",
+      "desc": "Invoke is a leading creative engine that uses image and",
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "category": "image-gen",
+      "tags": [
+        "TypeScript",
+        "ai-art",
+        "artificial-intelligence",
+        "generative-art"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 29330
+    },
+    {
+      "name": "pytorch-CycleGAN-and-pix2pix",
+      "desc": "Image-to-Image Translation in PyTorch",
+      "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "computer-graphics",
+        "computer-vision",
+        "cyclegan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 25291
+    },
+    {
+      "name": "stable-diffusion-webui-colab",
+      "desc": "stable diffusion webui colab",
+      "url": "https://github.com/camenduru/stable-diffusion-webui-colab",
+      "category": "image-gen",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "ai-art",
+        "colab"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 15875
+    },
+    {
+      "name": "satori",
+      "desc": "Enlightened library to convert HTML and CSS to SVG",
+      "url": "https://github.com/vercel/satori",
+      "category": "image-gen",
+      "tags": [
+        "TypeScript",
+        "css",
+        "image",
+        "image-generation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 14280
+    },
+    {
+      "name": "CycleGAN",
+      "desc": "Software that can generate photos from paintings, turn h",
+      "url": "https://github.com/junyanz/CycleGAN",
+      "category": "image-gen",
+      "tags": [
+        "Lua",
+        "computer-graphics",
+        "computer-vision",
+        "cyclegan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 12879
+    },
+    {
+      "name": "pix2pix",
+      "desc": "Image-to-image translation with conditional adversarial",
+      "url": "https://github.com/phillipi/pix2pix",
+      "category": "image-gen",
+      "tags": [
+        "Lua",
+        "computer-graphics",
+        "computer-vision",
+        "dcgan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 10667
+    },
+    {
+      "name": "VAR",
+      "desc": "[NeurIPS 2024 Best Paper Award][GPT beats diffusion] [sc",
+      "url": "https://github.com/FoundationVision/VAR",
+      "category": "image-gen",
+      "tags": [
+        "Jupyter Notebook",
+        "auto-regressive-model",
+        "autoregressive-models",
+        "diffusion-models"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 8782
+    },
+    {
+      "name": "stable-diffusion.cpp",
+      "desc": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H",
+      "url": "https://github.com/leejet/stable-diffusion.cpp",
+      "category": "image-gen",
+      "tags": [
+        "C++",
+        "ai",
+        "cplusplus",
+        "diffusion"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 8313
+    },
+    {
+      "name": "dream-textures",
+      "desc": "Stable Diffusion built-in to Blender",
+      "url": "https://github.com/carson-katri/dream-textures",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "ai",
+        "blender",
+        "blender-addon"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 8299
+    },
+    {
+      "name": "PaddleGAN",
+      "desc": "PaddlePaddle GAN library, including lots of interesting",
+      "url": "https://github.com/PaddlePaddle/PaddleGAN",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "animeganv2",
+        "basicvsrplusplus",
+        "cyclegan"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 8040
+    },
+    {
+      "name": "mmagic",
+      "desc": "OpenMMLab Multimodal Advanced, Generative, and Intellige",
+      "url": "https://github.com/open-mmlab/mmagic",
+      "category": "image-gen",
+      "tags": [
+        "Jupyter Notebook",
+        "aigc",
+        "computer-vision",
+        "deep-learning"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 7485
+    },
+    {
+      "name": "qwen21-nsfw-pose-skill",
+      "desc": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136",
+      "url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill",
+      "category": "image-gen",
+      "tags": [
+        "JavaScript",
+        "agent-skill",
+        "character-reference",
+        "comfyui"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5597
+    },
+    {
+      "name": "multidiffusion-upscaler-for-automatic1111",
+      "desc": "Tiled Diffusion and VAE optimize, licensed under CC BY-N",
+      "url": "https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "image-generation",
+        "large-image",
+        "multidiffusion"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4987
+    },
+    {
+      "name": "StableSwarmUI",
+      "desc": "StableSwarmUI, A Modular Stable Diffusion Web-User-Inter",
+      "url": "https://github.com/Stability-AI/StableSwarmUI",
+      "category": "image-gen",
+      "tags": [
+        "C#",
+        "ai",
+        "image-generation",
+        "stable-diffusion"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4938
+    },
+    {
+      "name": "DragGAN",
+      "desc": "Unofficial Implementation of DragGAN - \"Drag Your GAN: I",
+      "url": "https://github.com/OpenGVLab/DragGAN",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "draggan",
+        "gradio-interface",
+        "image-editing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4922
+    },
+    {
+      "name": "SwarmUI",
+      "desc": "SwarmUI (formerly StableSwarmUI), A Modular Stable Diffu",
+      "url": "https://github.com/mcmonkeyprojects/SwarmUI",
+      "category": "image-gen",
+      "tags": [
+        "C#",
+        "ai",
+        "comfyui",
+        "csharp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4882
+    },
+    {
+      "name": "snappy",
+      "desc": "PHP library allowing thumbnail, snapshot or PDF generati",
+      "url": "https://github.com/KnpLabs/snappy",
+      "category": "image-gen",
+      "tags": [
+        "PHP",
+        "hacktoberfest",
+        "html-to-image",
+        "html-to-pdf"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4470
+    },
+    {
+      "name": "OmniGen",
+      "desc": "OmniGen: Unified Image Generation. https://arxiv.org/pdf",
+      "url": "https://github.com/VectorSpaceLab/OmniGen",
+      "category": "image-gen",
+      "tags": [
+        "Jupyter Notebook",
+        "diffusion",
+        "image",
+        "image-edit"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4342
+    },
+    {
+      "name": "AnyDoor",
+      "desc": "Official implementations for paper: Anydoor: zero-shot o",
+      "url": "https://github.com/ali-vilab/AnyDoor",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "image-composition",
+        "image-customization",
+        "image-editing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4235
+    },
+    {
+      "name": "gpt_image_playground",
+      "desc": "支持 GPT Image、Gemini（Nano Banana）、Grok 和 Seedream 5.5 的图片",
+      "url": "https://github.com/CookSleep/gpt_image_playground",
+      "category": "image-gen",
+      "tags": [
+        "TypeScript",
+        "fal-ai",
+        "gemini",
+        "gpt-image"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4233
+    },
+    {
+      "name": "Image-Super-Resolution-via-Iterative-Refinement",
+      "desc": "Unofficial implementation of Image Super-Resolution via",
+      "url": "https://github.com/Janspiry/Image-Super-Resolution-via-Iterative-Refinement",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "ddpm",
+        "diffusion-probabilistic",
+        "image-generation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3916
+    },
+    {
+      "name": "Gemini-API",
+      "desc": "Reverse-engineered Python API for Google Gemini web app",
+      "url": "https://github.com/HanaokaYuzu/Gemini-API",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "ai",
+        "api",
+        "async"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3905
+    },
+    {
+      "name": "forge-neo-remi",
+      "desc": "A faster, Gradio-free AI image workbench built on Forge",
+      "url": "https://github.com/beautifulrem/forge-neo-remi",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "anima",
+        "anime",
+        "controlnet"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3455
+    },
+    {
+      "name": "HunyuanImage-3.0",
+      "desc": "HunyuanImage-3.0: A Powerful Native Multimodal Model for",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "image-generation",
+        "native-multimodal-model",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3319
+    },
+    {
+      "name": "takumi",
+      "desc": "Render JSX, HTML, and CSS to images, SVG, PDFs, or a pai",
+      "url": "https://github.com/kane50613/takumi",
+      "category": "image-gen",
+      "tags": [
+        "Rust",
+        "cloudflare-workers",
+        "gif",
+        "html-to-image"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3266
+    },
+    {
+      "name": "MOSS-Image",
+      "desc": "Official repository for MOSS-Image, a 5B-parameter base",
+      "url": "https://github.com/OpenMOSS/MOSS-Image",
+      "category": "image-gen",
+      "tags": [
+        "Python",
+        "controllable-generation",
+        "foundation-models",
+        "image-generation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3257
+    },
+    {
+      "name": "Dreambooth-Stable-Diffusion",
+      "desc": "Implementation of Dreambooth (https://arxiv.org/abs/2208",
+      "url": "https://github.com/JoePenna/Dreambooth-Stable-Diffusion",
+      "category": "image-gen",
+      "tags": [
+        "Jupyter Notebook",
+        "ai",
+        "artificial-intelligence",
+        "image-generation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3209
+    },
+    {
+      "name": "react-video-editor",
+      "desc": "Online react video editor using remotion. Capcut and can",
+      "url": "https://github.com/openvideodev/react-video-editor",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "canva",
+        "capcut",
+        "react"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1853
+    },
+    {
+      "name": "opus-video-prompts",
+      "desc": "Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 | Copy-ready prom",
+      "url": "https://github.com/joeseesun/opus-video-prompts",
+      "category": "remotion",
+      "tags": [
+        "claude",
+        "claude-code",
+        "motion-graphics",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1401
+    },
+    {
+      "name": "github-unwrapped",
+      "desc": "Your coding year in review",
+      "url": "https://github.com/remotion-dev/github-unwrapped",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "github",
+        "remotion",
+        "unwrapped"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1346
+    },
+    {
+      "name": "github-unwrapped-2022",
+      "desc": "Your coding year in review #GitHubUnwrapped",
+      "url": "https://github.com/remotion-dev/github-unwrapped-2022",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "github",
+        "react",
+        "remotion"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1321
+    },
+    {
+      "name": "trailer",
+      "desc": "The promo video for Remotion",
+      "url": "https://github.com/remotion-dev/trailer",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "remotion",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1167
+    },
+    {
+      "name": "AI-Video-Factory",
+      "desc": "AI video factory: from one topic to a finished, multilin",
+      "url": "https://github.com/ersinkoc/AI-Video-Factory",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "ai-video",
+        "animation",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 861
+    },
+    {
+      "name": "clip-js",
+      "desc": "online video editor built with nextjs, remotion and ffmp",
+      "url": "https://github.com/mohyware/clip-js",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "canvas",
+        "editor",
+        "ffmpeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 776
+    },
+    {
+      "name": "mortiflix-oss",
+      "desc": "A motion design studio on your own machine: Claude makes",
+      "url": "https://github.com/GTKottman/mortiflix-oss",
+      "category": "remotion",
+      "tags": [
+        "JavaScript",
+        "ai-agents",
+        "claude",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 721
+    },
+    {
+      "name": "podcast-maker",
+      "desc": "Fully automated video maker using motion graphics and te",
+      "url": "https://github.com/FelippeChemello/podcast-maker",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "nodejs",
+        "podcast",
+        "podcast-maker"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 712
+    },
+    {
+      "name": "Mockoops",
+      "desc": "Create beautiful animations from boring screen recording",
+      "url": "https://github.com/Just-Moh-it/Mockoops",
+      "category": "remotion",
+      "tags": [
+        "JavaScript",
+        "animation",
+        "browser",
+        "canvas"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 598
+    },
+    {
+      "name": "kinetograph",
+      "desc": "A blazingly fast programmatic video engine, made for age",
+      "url": "https://github.com/0xS4N4TG/kinetograph",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "agents",
+        "ai-agents",
+        "ffmpeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 578
+    },
+    {
+      "name": "livecanvas",
+      "desc": "一句话，做成有封面、有动画的 Live 图。Turn a sentence into a Live Photo",
+      "url": "https://github.com/pengchujin/livecanvas",
+      "category": "remotion",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "codex",
+        "live-photo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 569
+    },
+    {
+      "name": "fy-code-animation",
+      "desc": "把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 Dee",
+      "url": "https://github.com/Akillll-DuoHe/fy-code-animation",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "animation",
+        "chinese",
+        "code-animation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 525
+    },
+    {
+      "name": "ai-filmmaking-camera-control-seedance-2-5",
+      "desc": "AI filmmaking camera control with Seedance 2.5 and three",
+      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "ai-filmmaking",
+        "ai-video",
+        "camera-control"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 481
+    },
+    {
+      "name": "creator-generalist",
+      "desc": "AI agent skills to be professional at 2D and 3D",
+      "url": "https://github.com/codepawl/creator-generalist",
+      "category": "remotion",
+      "tags": [
+        "Python",
+        "2d-animation",
+        "3d",
+        "agent-skills"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 429
+    },
+    {
+      "name": "claude-youtube-editor",
+      "desc": "Record the talking head, Claude Code does the rest: the",
+      "url": "https://github.com/hassancs91/claude-youtube-editor",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "assemblyai",
+        "claude"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 412
+    },
+    {
+      "name": "animation-styles",
+      "desc": "39 animation styles drawn in code with Remotion, as a Cl",
+      "url": "https://github.com/deenukhan/animation-styles",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "animation",
+        "claude-code",
+        "claude-skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 391
+    },
+    {
+      "name": "OpenVideo",
+      "desc": "AI video production skill for agents: HeyGen avatars, Se",
+      "url": "https://github.com/Bomx/OpenVideo",
+      "category": "remotion",
+      "tags": [
+        "Python",
+        "agent-skill",
+        "ai-video",
+        "ffmpeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 370
+    },
+    {
+      "name": "jiang-clips",
+      "desc": "Automated pipeline that converts long-form YouTube video",
+      "url": "https://github.com/ayush-that/jiang-clips",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "content-automation",
+        "ffmpeg",
+        "reels"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 340
+    },
+    {
+      "name": "editor-pro-max",
+      "desc": "AI-powered video editor by @soyenriquerocha — built with",
+      "url": "https://github.com/soyenriquerocha/editor-pro-max",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "claude-code",
+        "motion-graphics"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 324
+    },
+    {
+      "name": "template-tiktok",
+      "desc": "Generate TikTok-style captions with Whisper.cpp",
+      "url": "https://github.com/remotion-dev/template-tiktok",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "captions",
+        "remotion",
+        "tiktok"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 316
+    },
+    {
+      "name": "weilanx-claude-videos",
+      "desc": "Hand-drawn and pixel-art explainer videos written entire",
+      "url": "https://github.com/Azure12355/weilanx-claude-videos",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "animation",
+        "explainer-video",
+        "pixel-art"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 310
+    },
+    {
+      "name": "autoclip",
+      "desc": "AutoClip｜The open-source OpusClip alternative — local-fi",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 23919
+    },
+    {
+      "name": "voice-pro",
+      "desc": "Gradio WebUI for creators and developers, featuring key",
+      "url": "https://github.com/abus-aikorea/voice-pro",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "audiobook",
+        "faster-whisper",
+        "gradio"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 13532
+    },
+    {
+      "name": "VidBee",
+      "desc": "Download video and audio from 1000+ sites, transcribe lo",
+      "url": "https://github.com/nexmoe/VidBee",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "ai-summary",
+        "audio-downloader",
+        "audio-transcription"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 11286
+    },
+    {
+      "name": "whisper-standalone-win",
+      "desc": "Whisper & Faster-Whisper standalone executables for thos",
+      "url": "https://github.com/Purfview/whisper-standalone-win",
+      "category": "subtitle",
+      "tags": [
+        "asr",
+        "ctranslate2",
+        "diarization",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 3275
+    },
+    {
+      "name": "anysub",
+      "desc": "Turn audio and video into subtitles with an easy-to-use",
+      "url": "https://github.com/pluja/anysub",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "audio-to-text",
+        "docker"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 3117
+    },
+    {
+      "name": "auto-subtitle",
+      "desc": "Automatically generate and overlay subtitles for any vid",
+      "url": "https://github.com/m1guelpf/auto-subtitle",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ffmpeg",
+        "openai-whisper",
+        "subtitle-generator"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 2303
+    },
+    {
+      "name": "subsai",
+      "desc": "Subtitles generation tool (Web-UI + CLI + Python package",
+      "url": "https://github.com/absadiki/subsai",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "cli",
+        "subtitles",
+        "subtitles-generator"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1682
+    },
+    {
+      "name": "transcribe-anything",
+      "desc": "Multi-backend whisper app. Blazing fast. Mac-arm optimiz",
+      "url": "https://github.com/zackees/transcribe-anything",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "cli",
+        "diarization",
+        "python"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1491
+    },
+    {
+      "name": "yt-whisper",
+      "desc": "Using OpenAI's Whisper to automatically generate YouTube",
+      "url": "https://github.com/m1guelpf/yt-whisper",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ffmpeg",
+        "openai",
+        "openai-whisper"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1440
+    },
+    {
+      "name": "Cueaxis",
+      "desc": "A free, local desktop app to extract subtitles (SRT) fro",
+      "url": "https://github.com/Blue-B/Cueaxis",
+      "category": "subtitle",
+      "tags": [
+        "JavaScript",
+        "desktop-app",
+        "electron",
+        "hy-mt3"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 874
+    },
+    {
+      "name": "MioSub",
+      "desc": "一站式全自动字幕生成软件，下载、转录、翻译、压制全流程覆盖，无需人工介入 / One-stop automate",
+      "url": "https://github.com/corvo007/MioSub",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "alignment",
+        "ass-subtitles",
+        "captions"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 851
+    },
+    {
+      "name": "video-fetcher-to-markdown",
+      "desc": "Portable AI-agent skill: turn YouTube, Instagram, TikTok",
+      "url": "https://github.com/JimmySadek/video-fetcher-to-markdown",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "claude-code",
+        "claude-code-skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 552
+    },
+    {
+      "name": "TeroSubtitler",
+      "desc": "Tero Subtitler is an open source, cross-platform, and fr",
+      "url": "https://github.com/URUWorks/TeroSubtitler",
+      "category": "subtitle",
+      "tags": [
+        "Pascal",
+        "ai",
+        "audio-to-text",
+        "blu-ray"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 476
+    },
+    {
+      "name": "subcast",
+      "desc": "海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitle",
+      "url": "https://github.com/joeseesun/subcast",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "ai-assistant",
+        "bilingual",
+        "desktop-app"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 427
+    },
+    {
+      "name": "AudioToText",
+      "desc": "Transcribe and translate audio to text using Whisper and",
+      "url": "https://github.com/Carleslc/AudioToText",
+      "category": "subtitle",
+      "tags": [
+        "Jupyter Notebook",
+        "audio",
+        "audio-processing",
+        "captions"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 397
+    },
+    {
+      "name": "Aria",
+      "desc": "ARIA - AI Realtime Intelligent Audio | Universal real-ti",
+      "url": "https://github.com/sayksii/Aria",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "accessibility",
+        "ai",
+        "python"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 396
+    },
+    {
+      "name": "subtitler",
+      "desc": "Free on-device web app for audio transcribing and render",
+      "url": "https://github.com/dmtrKovalenko/subtitler",
+      "category": "subtitle",
+      "tags": [
+        "ReScript",
+        "ai",
+        "rescript",
+        "subtitles"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 389
+    },
+    {
+      "name": "asmr-dubber",
+      "desc": "日语／英语／中文音视频 → 中文/英文配音与字幕。支持音色克隆、双语混音、RTF 空间处理、人声分离、批量处理和",
+      "url": "https://github.com/EveningStudy/asmr-dubber",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai-dubbing",
+        "asmr",
+        "asr"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 347
+    },
+    {
+      "name": "whisper-website",
+      "desc": "Self-hosted web application, which can be used to conver",
+      "url": "https://github.com/Kabanosk/whisper-website",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "audio-to-text",
+        "fastapi",
+        "open-source"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 325
+    },
+    {
+      "name": "universal-content-intake",
+      "desc": "One-link downloader for the Mac (videos, documents, imag",
+      "url": "https://github.com/YIAN6557/universal-content-intake",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "downloader",
+        "google-apps-script",
+        "macos"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 300
+    },
+    {
+      "name": "HaizFlow",
+      "desc": "Free Windows desktop app for AI video translation, subti",
+      "url": "https://github.com/MachHongHai/HaizFlow",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "batch-processing",
+        "ffmpeg",
+        "gemini"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 242
+    },
+    {
+      "name": "VideoHub",
+      "desc": "VideoHub 是一款本地化多平台视频处理与智能剪辑工具，支持 YouTube、抖音/TikTok、Insta",
+      "url": "https://github.com/cacity/VideoHub",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai-video",
+        "coding-agents",
+        "ffmpeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 205
+    },
+    {
+      "name": "whisper_real_time_translation",
+      "desc": "The subtitles and translations are generated in real-tim",
+      "url": "https://github.com/mldljyh/whisper_real_time_translation",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "faster-whisper",
+        "real-time",
+        "speech-to-text"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 200
+    },
+    {
+      "name": "opensubs",
+      "desc": "Subtitle any video without uploading it. Whisper, transl",
+      "url": "https://github.com/open-subs/opensubs",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "ass-subtitles",
+        "local-first",
+        "privacy"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 194
+    },
+    {
+      "name": "WhisperTimeSync",
+      "desc": "Synchronize Whisper's timestamps over an existing accura",
+      "url": "https://github.com/EtienneAb3d/WhisperTimeSync",
+      "category": "subtitle",
+      "tags": [
+        "Java",
+        "aligner",
+        "asr",
+        "nlp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 168
+    },
+    {
+      "name": "whisply",
+      "desc": "Fast, cross-platform CLI and GUI for batch transcription",
+      "url": "https://github.com/tsmdt/whisply",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "asr",
+        "automatic-speech-recognition",
+        "mlx"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 168
+    },
+    {
+      "name": "tscaps",
+      "desc": "Open-source video editor, in your browser. Focused on an",
+      "url": "https://github.com/francozanardi/tscaps",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "ai-captions",
+        "animated-captions",
+        "animated-subtitles"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 152
+    },
+    {
+      "name": "subarr",
+      "desc": "The coordination, measurement, and quality layer that su",
+      "url": "https://github.com/coaxk/subarr",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "arr-stack",
+        "bazarr",
+        "docker"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 150
+    },
+    {
+      "name": "chopify",
+      "desc": "Free local AI video clipper for Shorts, Reels and TikTok",
+      "url": "https://github.com/mehbul/chopify",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai-video",
+        "captions",
+        "content-creation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 145
+    },
+    {
+      "name": "Faster-Whisper-XXL-GUI",
+      "desc": "GUI for Faster‑Whisper‑XXL transcription tool: download",
+      "url": "https://github.com/cbro33/Faster-Whisper-XXL-GUI",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai",
+        "audio-transcription",
+        "desktop-app"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 144
+    },
+    {
+      "name": "whisper-subs",
+      "desc": "Jellyfin plugin for local AI-powered subtitle generation",
+      "url": "https://github.com/GeiserX/whisper-subs",
+      "category": "subtitle",
+      "tags": [
+        "C#",
+        "accessibility",
+        "ai",
+        "ai-subtitles"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 141
+    },
+    {
+      "name": "finesub",
+      "desc": "Long-form audio/video to accurate subtitles on your own",
+      "url": "https://github.com/caca2331/finesub",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "asr",
+        "chinese",
+        "danmaku"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 133
+    },
+    {
+      "name": "kando",
+      "desc": "Learn a language from videos in that language: downloads",
+      "url": "https://github.com/yldm-tech/kando",
+      "category": "subtitle",
+      "tags": [
+        "Go",
+        "bilingual-subtitles",
+        "desktop-app",
+        "go"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 130
+    },
+    {
+      "name": "GPT_subtitles",
+      "desc": "Download YouTube video (or supply your own) and generate",
+      "url": "https://github.com/Ifan24/GPT_subtitles",
+      "category": "subtitle",
+      "tags": [
+        "Jupyter Notebook",
+        "gpt",
+        "subtitles",
+        "translation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 121
+    },
+    {
+      "name": "recordscript",
+      "desc": "Cross-platform screen recorder, transcript, subtitle. Bu",
+      "url": "https://github.com/Recordscript/recordscript",
+      "category": "subtitle",
+      "tags": [
+        "Rust",
+        "rust",
+        "screen-recorder",
+        "subtitle"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 119
+    },
+    {
+      "name": "subtitles_translator",
+      "desc": "A program for automatically generating subtitles for vid",
+      "url": "https://github.com/viking-man/subtitles_translator",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ffmpeg",
+        "subtitles",
+        "video"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 118
+    },
+    {
+      "name": "cutawan",
+      "desc": "Free, open-source desktop video clipper for podcasts and",
+      "url": "https://github.com/JeremySNR/cutawan",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "active-speaker-detection",
+        "ai-video",
+        "auto-reframe"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 111
+    },
+    {
+      "name": "ai-highlight-clip",
+      "desc": "AI Highlight Clip turns courses, interviews, and livestr",
+      "url": "https://github.com/toki-plus/ai-highlight-clip",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai-content-creation",
+        "automation",
+        "content-creation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 110
+    },
+    {
+      "name": "dubworld",
+      "desc": "Local-first AI video dubbing pipeline: transcription, tr",
+      "url": "https://github.com/alexturkey/dubworld",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "cuda",
+        "dubbing",
+        "machine-translation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 107
+    },
+    {
+      "name": "auto-edit-workspace",
+      "desc": "AI 自動剪輯工作區：放好素材，用白話文跟 Claude Code、Codex、MiniMax Code、Cur",
+      "url": "https://github.com/dean9703111/auto-edit-workspace",
+      "category": "subtitle",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "agents-md",
+        "ai-agent"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 104
+    },
+    {
+      "name": "editor",
+      "desc": "Open-source AI video editor for Claude Code and any MCP",
+      "url": "https://github.com/MakeMyClip/editor",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "agent-skills",
+        "ai-video-editor",
+        "captions"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 103
+    },
+    {
+      "name": "subforge",
+      "desc": "Rust CLI for AI subtitle workflows: transcribe, segment,",
+      "url": "https://github.com/deusjin/subforge",
+      "category": "subtitle",
+      "tags": [
+        "Rust",
+        "cli",
+        "faster-whisper",
+        "ffmpeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 103
+    },
+    {
+      "name": "dub-anything",
+      "desc": "A tool that allows AI to direct the dubbing process, use",
+      "url": "https://github.com/swax/dub-anything",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "ai-dubbing",
+        "cuda",
+        "dubbing"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 102
+    },
+    {
+      "name": "Resume-Matcher",
+      "desc": "The #1 AI Harness for Building Resumes, PDFs, Cover Lett",
+      "url": "https://github.com/srbhr/Resume-Matcher",
+      "category": "resume-build",
+      "tags": [
+        "Python",
+        "applicant-tracking-system",
+        "ats",
+        "hacktoberfest"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 29582
+    },
+    {
+      "name": "rendercv",
+      "desc": "Resume builder for academics and engineers",
+      "url": "https://github.com/rendercv/rendercv",
+      "category": "resume-build",
+      "tags": [
+        "Python",
+        "ats-friendly",
+        "cv",
+        "cv-builder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 18124
+    },
+    {
+      "name": "get_jobs",
+      "desc": "【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘)",
+      "url": "https://github.com/loks666/get_jobs",
+      "category": "resume-build",
+      "tags": [
+        "Java",
+        "ai",
+        "ai-agent",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 10144
+    },
+    {
+      "name": "open-resume",
+      "desc": "OpenResume is a powerful open-source resume builder and",
+      "url": "https://github.com/xitanggg/open-resume",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "nextjs",
+        "react",
+        "resume"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 9015
+    },
+    {
+      "name": "LapisCV",
+      "desc": "Easily create your resume with Markdown on VSCode / Typo",
+      "url": "https://github.com/BingyanStudio/LapisCV",
+      "category": "resume-build",
+      "tags": [
+        "CSS",
+        "obsidian",
+        "resume-builder",
+        "resume-template"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 5159
+    },
+    {
+      "name": "hugo-theme-academic-cv",
+      "desc": "Academic portfolio that boosts citations. AI generates p",
+      "url": "https://github.com/HugoBlox/hugo-theme-academic-cv",
+      "category": "resume-build",
+      "tags": [
+        "Jupyter Notebook",
+        "academic",
+        "academic-website",
+        "blog-engine"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 5106
+    },
+    {
+      "name": "modern-resume-theme",
+      "desc": "A modern static resume template and theme. Powered by Je",
+      "url": "https://github.com/sproogen/modern-resume-theme",
+      "category": "resume-build",
+      "tags": [
+        "HTML",
+        "cv",
+        "cv-template",
+        "demo-template"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 2311
+    },
+    {
+      "name": "yamlresume",
+      "desc": "Resumes as code in YAML, brought to you with by PPResume",
+      "url": "https://github.com/yamlresume/yamlresume",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "curriculum-vitae",
+        "cv-builder",
+        "cv-template"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 1575
+    },
+    {
+      "name": "dnd-resume",
+      "desc": "Resume Builder 在线简历生成工具",
+      "url": "https://github.com/Arman19941113/dnd-resume",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "cv-builder",
+        "resume-builder",
+        "resume-generator"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 1415
+    },
+    {
+      "name": "resume-builder",
+      "desc": "Build a standard and professional single page resume",
+      "url": "https://github.com/sadanandpai/resume-builder",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "css",
+        "html5",
+        "javascript"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 1243
+    },
+    {
+      "name": "oh-my-cv",
+      "desc": "An in-browser, local-first Markdown resume builder.",
+      "url": "https://github.com/Renovamen/oh-my-cv",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "curriculum-vitae",
+        "cv",
+        "resume"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 1113
+    },
+    {
+      "name": "atsresume",
+      "desc": "ATSResume | Get hired with an ATS-optimized resume",
+      "url": "https://github.com/sauravhathi/atsresume",
+      "category": "resume-build",
+      "tags": [
+        "JavaScript",
+        "ats-cv",
+        "ats-resume",
+        "cv-builder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 611
+    },
+    {
+      "name": "resume-builder",
+      "desc": "Modern real-time design and 100% free resume builder.",
+      "url": "https://github.com/sramezani/resume-builder",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "cv",
+        "cv-template",
+        "resume"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 504
+    },
+    {
+      "name": "live-resume",
+      "desc": "简历模版 Create a professional website & resume that highlig",
+      "url": "https://github.com/guilhermeborgesbastos/live-resume",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-assistants",
+        "angular"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 492
+    },
+    {
+      "name": "resuminator",
+      "desc": "Build beautiful single-page resumes; without the hassle!",
+      "url": "https://github.com/resuminator/resuminator",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "hacktoberfest",
+        "mern-stack",
+        "nextjs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 491
+    },
+    {
+      "name": "ResuLLMe",
+      "desc": "Enhance your résumé with Large Language Models",
+      "url": "https://github.com/IvanIsCoding/ResuLLMe",
+      "category": "resume-build",
+      "tags": [
+        "Jinja",
+        "collaborate",
+        "generative-ai",
+        "json-resume"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 475
+    },
+    {
+      "name": "ResumeForge",
+      "desc": "简历通ResumeForge: a professional resume editor with a loca",
+      "url": "https://github.com/magicapple123/ResumeForge",
+      "category": "resume-build",
+      "tags": [
+        "Python",
+        "ai",
+        "anthropic",
+        "ats-resume"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 473
+    },
+    {
+      "name": "ResumeToJob",
+      "desc": "简历制作网站Resume Maker Website",
+      "url": "https://github.com/ltlylfun/ResumeToJob",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "cv",
+        "good-first-issue",
+        "markdown"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 452
+    },
+    {
+      "name": "resume",
+      "desc": "A Feature-Rich Resume Builder that Supports Flexible Cus",
+      "url": "https://github.com/wzdnzd/resume",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "resume",
+        "resume-builder",
+        "resume-generator"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 433
+    },
+    {
+      "name": "cvfy",
+      "desc": "CV generator built with Nuxt.js, TailwindCSS, deployed o",
+      "url": "https://github.com/claudiabdm/cvfy",
+      "category": "resume-build",
+      "tags": [
+        "Vue",
+        "curriculum-vitae",
+        "cv-template",
+        "nuxt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 416
+    },
+    {
+      "name": "resume-ai",
+      "desc": "A local, privacy-first résumé builder using LLMs and Mar",
+      "url": "https://github.com/resume-llm/resume-ai",
+      "category": "resume-build",
+      "tags": [
+        "JavaScript",
+        "ai-resume-builder",
+        "local-llm",
+        "resume-builder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 395
+    },
+    {
+      "name": "resume-nextjs",
+      "desc": "Next.js 로 누구나 쉽게 만드는 Static HTML 이력서",
+      "url": "https://github.com/uyu423/resume-nextjs",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "nextjs",
+        "resume",
+        "resume-builder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 357
+    },
+    {
+      "name": "suddi.github.io",
+      "desc": "A static single-page application resume-builder develope",
+      "url": "https://github.com/suddi/suddi.github.io",
+      "category": "resume-build",
+      "tags": [
+        "CSS",
+        "example",
+        "functional-programming",
+        "react"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 284
+    },
+    {
+      "name": "opresume",
+      "desc": "优派简历 OpResume - A free, open-source, local-first, privac",
+      "url": "https://github.com/oopooa/opresume",
+      "category": "resume-build",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "cv",
+        "jsonresume"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 272
+    },
+    {
+      "name": "AI-Interview",
+      "desc": "开源的 AI 模拟面试系统：真人数字人面试官开口提问、按你的回答追问，报告逐题打分；另含 Docker 判题笔试",
+      "url": "https://github.com/xgwangdl/AI-Interview",
+      "category": "resume-build",
+      "tags": [
+        "Java",
+        "ai-agents",
+        "ai-interview",
+        "coding-interview"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 269
+    },
+    {
+      "name": "Smart-AI-Resume-Analyzer",
+      "desc": "Smart Resume AI is a powerful tool designed to revolutio",
+      "url": "https://github.com/Hunterdii/Smart-AI-Resume-Analyzer",
+      "category": "resume-build",
+      "tags": [
+        "C",
+        "admin-panel",
+        "ai-resume-analyzer-github",
+        "courses-certificates"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 264
+    },
+    {
+      "name": "resume-evidence-workflow",
+      "desc": "一套以经历为基础的 AI 简历工作流，用于经历深挖、JD 匹配、简历改写，并覆盖可辅助面试的经历过程。",
+      "url": "https://github.com/Elowwwen/resume-evidence-workflow",
+      "category": "resume-build",
+      "tags": [
+        "HTML",
+        "jobs",
+        "resume",
+        "resume-builder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 259
+    },
+    {
+      "name": "Resume-Builder",
+      "desc": "Creating a resume is a bit tedious task for any working",
+      "url": "https://github.com/girishgr8/Resume-Builder",
+      "category": "resume-build",
+      "tags": [
+        "JavaScript",
+        "html-pdf",
+        "material-ui",
+        "multistep-react-form"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 249
+    },
+    {
+      "name": "autoresume",
+      "desc": "The open-source career agent that helps write your resum",
+      "url": "https://github.com/aadya940/autoresume",
+      "category": "resume-build",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "fastapi",
+        "latex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 246
+    },
+    {
+      "name": "quickcv",
+      "desc": "Fast cv / resume builder to create beautiful resumes ( P",
+      "url": "https://github.com/siduck/quickcv",
+      "category": "resume-build",
+      "tags": [
+        "Svelte",
+        "beautiful",
+        "cv",
+        "cv-creator"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 239
+    },
+    {
+      "name": "academia-hugo",
+      "desc": "Academia is a Hugo resume theme. You can showcase your a",
+      "url": "https://github.com/gethugothemes/academia-hugo",
+      "category": "resume-build",
+      "tags": [
+        "HTML",
+        "academia-hugo",
+        "academic",
+        "academic-template"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 230
+    },
+    {
+      "name": "JobNavigator",
+      "desc": "Self-hosted, multi-account job-hunt automation: scrape c",
+      "url": "https://github.com/vesaias/JobNavigator",
+      "category": "resume-build",
+      "tags": [
+        "Python",
+        "ai",
+        "ats",
+        "chrome-extension"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 213
+    },
+    {
+      "name": "AIResume",
+      "desc": "AI简历平台-在线简历编辑-模板丰富-结合大模型帮您快速构建您的简历-支持导出pdf等",
+      "url": "https://github.com/weidong-repo/AIResume",
+      "category": "resume-build",
+      "tags": [
+        "Vue",
+        "frontend",
+        "resume",
+        "resume-builder"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 209
+    },
+    {
+      "name": "OfferHunter",
+      "desc": "Open-source STAR resume skill for AI jobs. Use with Clau",
+      "url": "https://github.com/LofiSu/OfferHunter",
+      "category": "resume-build",
+      "tags": [
+        "TeX",
+        "agent-skills",
+        "ai",
+        "ai-jobs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 206
+    },
+    {
+      "name": "coding-interview-university",
+      "desc": "A complete computer science study plan to become a softw",
+      "url": "https://github.com/jwasham/coding-interview-university",
+      "category": "interview",
+      "tags": [
+        "algorithm",
+        "algorithms",
+        "coding-interview",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 365684
+    },
+    {
+      "name": "javascript-algorithms",
+      "desc": "Algorithms and data structures implemented in JavaScript",
+      "url": "https://github.com/trekhleb/javascript-algorithms",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "algorithm",
+        "algorithms",
+        "computer-science"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 196764
+    },
+    {
+      "name": "tech-interview-handbook",
+      "desc": "Curated coding interview preparation materials for busy",
+      "url": "https://github.com/yangshun/tech-interview-handbook",
+      "category": "interview",
+      "tags": [
+        "TypeScript",
+        "algorithm",
+        "algorithm-interview",
+        "algorithm-interview-questions"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 143943
+    },
+    {
+      "name": "interviews",
+      "desc": "Everything you need to know to get the job.",
+      "url": "https://github.com/kdn251/interviews",
+      "category": "interview",
+      "tags": [
+        "Java",
+        "algorithm",
+        "algorithm-challenges",
+        "algorithm-competitions"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 65568
+    },
+    {
+      "name": "Summer2027-Internships",
+      "desc": "Summer 2027 software engineering, data science, AI, quan",
+      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "category": "interview",
+      "tags": [
+        "Python",
+        "data-science",
+        "fall-2026",
+        "github"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 48606
+    },
+    {
+      "name": "system-design",
+      "desc": "Learn how to design systems at scale and prepare for sys",
+      "url": "https://github.com/karanpratapsingh/system-design",
+      "category": "interview",
+      "tags": [
+        "architecture",
+        "distributed-systems",
+        "engineering",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 47365
+    },
+    {
+      "name": "reactjs-interview-questions",
+      "desc": "List of top 500 ReactJS Interview Questions & Answers...",
+      "url": "https://github.com/sudheerj/reactjs-interview-questions",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "interview-preparation",
+        "interview-questions",
+        "javascript"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 44920
+    },
+    {
+      "name": "front-end-interview-handbook",
+      "desc": "Front End interview preparation materials for busy engin",
+      "url": "https://github.com/yangshun/front-end-interview-handbook",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "css",
+        "css-questions",
+        "front-end"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 43995
+    },
+    {
+      "name": "interview",
+      "desc": "C/C++ 技术面试基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘",
+      "url": "https://github.com/huihut/interview",
+      "category": "interview",
+      "tags": [
+        "C++",
+        "algorithm",
+        "c",
+        "cpp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 38340
+    },
+    {
+      "name": "C-Plus-Plus",
+      "desc": "Collection of various algorithms in mathematics, machine",
+      "url": "https://github.com/TheAlgorithms/C-Plus-Plus",
+      "category": "interview",
+      "tags": [
+        "C++",
+        "algorithm",
+        "algorithm-competitions",
+        "algorithms-implemented"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 34967
+    },
+    {
+      "name": "DSA-Bootcamp-Java",
+      "desc": "This repository consists of the code samples, assignment",
+      "url": "https://github.com/kunal-kushwaha/DSA-Bootcamp-Java",
+      "category": "interview",
+      "tags": [
+        "Java",
+        "algorithms",
+        "competitive-programming",
+        "data-structures"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 24273
+    },
+    {
+      "name": "system-design-interview",
+      "desc": "System design interview for IT companies",
+      "url": "https://github.com/checkcheckzz/system-design-interview",
+      "category": "interview",
+      "tags": [
+        "design-systems",
+        "interview",
+        "interview-preparation",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 23917
+    },
+    {
+      "name": "Go",
+      "desc": "Algorithms and Data Structures implemented in Go for beg",
+      "url": "https://github.com/TheAlgorithms/Go",
+      "category": "interview",
+      "tags": [
+        "Go",
+        "algorithms",
+        "algorithms-implemented",
+        "community-driven"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 18297
+    },
+    {
+      "name": "machine-learning-interview",
+      "desc": "Machine Learning Interviews from FAANG, Snapchat, Linked",
+      "url": "https://github.com/khangich/machine-learning-interview",
+      "category": "interview",
+      "tags": [
+        "deep-learning",
+        "interivew",
+        "interview-preparation",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 12877
+    },
+    {
+      "name": "AIMLInterviews",
+      "desc": "A Comprehensive Guide for Generative AI, Agentic AI, Mul",
+      "url": "https://github.com/alirezadir/AIMLInterviews",
+      "category": "interview",
+      "tags": [
+        "Jupyter Notebook",
+        "agentic",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 10732
+    },
+    {
+      "name": "system_design",
+      "desc": "Preparation links and resources for system design questi",
+      "url": "https://github.com/shashank88/system_design",
+      "category": "interview",
+      "tags": [
+        "architecture",
+        "concurrency",
+        "engineering",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 9300
+    },
+    {
+      "name": "sre-interview-prep-guide",
+      "desc": "Site Reliability Engineer Interview Preparation Guide",
+      "url": "https://github.com/mxssl/sre-interview-prep-guide",
+      "category": "interview",
+      "tags": [
+        "interview-preparation",
+        "preparation",
+        "site-reliability-engineer",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 9290
+    },
+    {
+      "name": "awesome-behavioral-interviews",
+      "desc": "Tips and resources to prepare for Behavioral interviews.",
+      "url": "https://github.com/ashishps1/awesome-behavioral-interviews",
+      "category": "interview",
+      "tags": [
+        "behavioral-interviews",
+        "interview-preparation",
+        "interviews",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 9024
+    },
+    {
+      "name": "low-level-design-primer",
+      "desc": "Dedicated Resources for the Low-Level System Design. Lea",
+      "url": "https://github.com/prasadgujar/low-level-design-primer",
+      "category": "interview",
+      "tags": [
+        "design",
+        "design-patterns",
+        "development",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 8012
+    },
+    {
+      "name": "Tech-OA-Interview-Questions",
+      "desc": "Daily updated list of Tech Company OAs and Interview Pro",
+      "url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
+      "category": "interview",
+      "tags": [
+        "Python",
+        "amazon",
+        "amazon-interview",
+        "amazon-interview-practice"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 7714
+    },
+    {
+      "name": "Front-end-Web-Development-Interview-Question",
+      "desc": "前端开发面试题大收集，前端面试集锦 :heart: :gift_heart: :cupid:",
+      "url": "https://github.com/paddingme/Front-end-Web-Development-Interview-Question",
+      "category": "interview",
+      "tags": [
+        "HTML",
+        "front-end-interview",
+        "interview",
+        "interview-preparation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 6830
+    },
+    {
+      "name": "mianshiya",
+      "desc": "面试鸭 - 持续维护的程序员面试题库，1 万多道企业高频面试真题与大厂面试官打磨的题解，帮你拿到满意 offer",
+      "url": "https://github.com/liyupi/mianshiya",
+      "category": "interview",
+      "tags": [
+        "TypeScript",
+        "ai",
+        "ai-agents",
+        "backend"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 6128
+    },
+    {
+      "name": "New-Grad-2024",
+      "desc": "Hey there new grad! We've put together a collection of f",
+      "url": "https://github.com/ReaVNaiL/New-Grad-2024",
+      "category": "interview",
+      "tags": [
+        "Python",
+        "fulltime",
+        "interview-preparation",
+        "jobs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 6112
+    },
+    {
+      "name": "LeetCode-Solutions",
+      "desc": "Python / Modern C++ Solutions of All 4129 LeetCode Probl",
+      "url": "https://github.com/kamyu104/LeetCode-Solutions",
+      "category": "interview",
+      "tags": [
+        "C++",
+        "algorithm",
+        "algorithms",
+        "cpp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 6098
+    },
+    {
+      "name": "InterviewGuide",
+      "desc": "「InterviewGuide」是阿秀从校园->职场多年计算机自学过程的记录以及学弟学妹们计算机校招&秋招经验总",
+      "url": "https://github.com/forthespada/InterviewGuide",
+      "category": "interview",
+      "tags": [
+        "code",
+        "cpp",
+        "data-structures-and-algorithms",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 5967
+    },
+    {
+      "name": "company-wise-dsa",
+      "desc": "Company-wise DSA questions with direct LeetCode links, p",
+      "url": "https://github.com/nishant-Tiwari24/company-wise-dsa",
+      "category": "interview",
+      "tags": [
+        "coding-interview",
+        "company-wise",
+        "dsa",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 5953
+    },
+    {
+      "name": "Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews",
+      "desc": "Several Coding Patterns for Solving Data Structures and",
+      "url": "https://github.com/Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews",
+      "category": "interview",
+      "tags": [
+        "algorithms",
+        "coding-interviews",
+        "data-structures",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 5840
+    },
+    {
+      "name": "AIGC-Interview-Book",
+      "desc": "【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI",
+      "url": "https://github.com/WeThinkIn/AIGC-Interview-Book",
+      "category": "interview",
+      "tags": [
+        "Python",
+        "ai-agent",
+        "aigc",
+        "computer-vision"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 5405
+    },
+    {
+      "name": "interviews.ai",
+      "desc": "It is my belief that you, the postgraduate students and",
+      "url": "https://github.com/BoltzmannEntropy/interviews.ai",
+      "category": "interview",
+      "tags": [
+        "artificial-intelligence",
+        "autograd",
+        "bayesian-statistics",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4904
+    },
+    {
+      "name": "frontend-learning-kit",
+      "desc": "Frontend tech guide and curated collection of frontend m",
+      "url": "https://github.com/sadanandpai/frontend-learning-kit",
+      "category": "interview",
+      "tags": [
+        "angular",
+        "css",
+        "frontend",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4698
+    },
+    {
+      "name": "SDE-Interview-and-Prep-Roadmap",
+      "desc": "Welcome to the SDE Interview Preparation Roadmap! This r",
+      "url": "https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap",
+      "category": "interview",
+      "tags": [
+        "Python",
+        "interview-preparation",
+        "roadmap",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4634
+    },
+    {
+      "name": "Awesome-Android-Interview",
+      "desc": ":fire: A awesome android expert interview questions and",
+      "url": "https://github.com/JsonChao/Awesome-Android-Interview",
+      "category": "interview",
+      "tags": [
+        "android",
+        "android-interview",
+        "android-interview-practice",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4610
+    },
+    {
+      "name": "interview-questions",
+      "desc": "Популярные HTML / CSS / JavaScript / ECMAScript / TypeSc",
+      "url": "https://github.com/YauhenKavalchuk/interview-questions",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "accessibility",
+        "angular",
+        "css"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4563
+    },
+    {
+      "name": "javascript-code-challenges",
+      "desc": "A collection of JavaScript modern interview code challen",
+      "url": "https://github.com/sadanandpai/javascript-code-challenges",
+      "category": "interview",
+      "tags": [
+        "MDX",
+        "challenges",
+        "coding-interview",
+        "frontend"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4464
+    },
+    {
+      "name": "interview-guide",
+      "desc": "An opinionated, actionable guide for software engineerin",
+      "url": "https://github.com/nas5w/interview-guide",
+      "category": "interview",
+      "tags": [
+        "Astro",
+        "interview",
+        "interview-preparation",
+        "leetcode"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4315
+    },
+    {
+      "name": "interviewGuide",
+      "desc": "《大厂面试指北》——包括Java基础、JVM、数据库、mysql、redis、计算机网络、算法、数据结构、操作系",
+      "url": "https://github.com/NotFound9/interviewGuide",
+      "category": "interview",
+      "tags": [
+        "Java",
+        "algorithms",
+        "backend",
+        "code-interview"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 4013
+    },
+    {
+      "name": "Competitive-Programming-Resources",
+      "desc": "Competitive Programming & System Design Resources.",
+      "url": "https://github.com/kunal-kushwaha/Competitive-Programming-Resources",
+      "category": "interview",
+      "tags": [
+        "competitive-programming",
+        "interview-preparation",
+        "programming-competition",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3945
+    },
+    {
+      "name": "ai-engineering-interview-questions",
+      "desc": "Your Cheat Sheet for AI Engineering Interview – Question",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
+      "category": "interview",
+      "tags": [
+        "Markdown",
+        "agents",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3921
+    },
+    {
+      "name": "Awesome-JavaScript-Interviews",
+      "desc": "Popular JavaScript / React / Node / Mongo stack Intervie",
+      "url": "https://github.com/rohan-paul/Awesome-JavaScript-Interviews",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "challenges",
+        "css",
+        "expressjs"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3741
+    },
+    {
+      "name": "frontend-hard-mode-interview",
+      "desc": "《前端内参》，有关于JavaScript、编程范式、设计模式、软件开发的艺术等大前端范畴内的知识分享，旨在帮助前",
+      "url": "https://github.com/coffe1891/frontend-hard-mode-interview",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "design-patterns-js",
+        "fp",
+        "frontend-interview"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3518
+    },
+    {
+      "name": "google-interview-preparation-problems",
+      "desc": "leetcode problems I solved to prepare for my Google inte",
+      "url": "https://github.com/mgechev/google-interview-preparation-problems",
+      "category": "interview",
+      "tags": [
+        "JavaScript",
+        "google",
+        "google-interview",
+        "interview"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3284
+    },
+    {
+      "name": "interview-questions",
+      "desc": "Interview Questions for Google, Amazon, Apple, etc. 根据超过",
+      "url": "https://github.com/resumejob/interview-questions",
+      "category": "interview",
+      "tags": [
+        "interview",
+        "interview-preparation",
+        "interview-questions",
+        "精选Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3262
+    },
+    {
+      "name": "sadservers",
+      "desc": "SadServers: Linux & DevOps Troubleshooting Scenarios Saa",
+      "url": "https://github.com/SadServers/sadservers",
+      "category": "interview",
+      "tags": [
+        "HCL",
+        "devops",
+        "interview-practice",
+        "interview-preparation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 3170
+    },
+    {
+      "name": "DataStructures-Algorithms",
+      "desc": "The best library for implementation of all Data Structur",
+      "url": "https://github.com/rachitiitr/DataStructures-Algorithms",
+      "category": "interview",
+      "tags": [
+        "C++",
+        "algorithms",
+        "competitive-programming",
+        "cpp"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 2964
+    },
+    {
+      "name": "TorchLeet",
+      "desc": "LeetCode for PyTorch — 65 ML/AI interview problems from",
+      "url": "https://github.com/Exorust/TorchLeet",
+      "category": "interview",
+      "tags": [
+        "Jupyter Notebook",
+        "coding-interviews",
+        "deep-learning",
+        "from-scratch"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 2689
+    },
+    {
+      "name": "DSAlgo",
+      "desc": "A repository that contains all the Data Structures and A",
+      "url": "https://github.com/SamirPaulb/DSAlgo",
+      "category": "interview",
+      "tags": [
+        "Python",
+        "algorithm",
+        "algorithms",
+        "coding-interviews"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 2629
+    },
+    {
+      "name": "awesome-architecture",
+      "desc": "The System Design Primer for the AI Era: 40 bilingual tu",
+      "url": "https://github.com/study8677/awesome-architecture",
+      "category": "interview",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "ai-coding",
+        "ai-native"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "career",
+      "hot": 2612
     }
   ],
   "categories": [
