@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:34:21.602Z",
+  "updatedAt": "2026-12-12T14:40:24.347Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -12869,6 +12869,640 @@
       "bg": "",
       "tool": "video",
       "hot": 504
+    },
+    {
+      "name": "graphify",
+      "desc": "Turn any codebase, with its docs, SQL schemas, configs,",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "category": "diagram",
+      "tags": [
+        "Python",
+        "ai-agents",
+        "antigravity",
+        "ast"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 160126
+    },
+    {
+      "name": "caveman",
+      "desc": "why use many token when few token do trick. Skill + loca",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "category": "methodology",
+      "tags": [
+        "Go",
+        "ai",
+        "anthropic",
+        "caveman"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 126315
+    },
+    {
+      "name": "awesome-claude-code",
+      "desc": "A hand-picked collection of the finest of resources for",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "agentic-code",
+        "agentic-coding"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 59902
+    },
+    {
+      "name": "LibreChat",
+      "desc": "The open-source, self-hosted AI platform. Unified access",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "agentic-ai",
+        "ai",
+        "ai-agents"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 48127
+    },
+    {
+      "name": "reverse-skill",
+      "desc": "Reverse Engineering / Authorized Penetration Testing / S",
+      "url": "https://github.com/zhaoxuya520/reverse-skill",
+      "category": "methodology",
+      "tags": [
+        "PowerShell",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 46133
+    },
+    {
+      "name": "Claude-Code-Game-Studios",
+      "desc": "Turn Claude Code into a full game dev studio — 49 AI age",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "ai-agents",
+        "ai-assisted-development",
+        "anthropic"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 42997
+    },
+    {
+      "name": "imagegen-skills",
+      "desc": "Design image-generation skills for coding agents: websit",
+      "url": "https://github.com/Leonxlnx/imagegen-skills",
+      "category": "image-gen",
+      "tags": [
+        "JavaScript",
+        "agent-skills",
+        "claude-code",
+        "codex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 156
+    },
+    {
+      "name": "open-codesign",
+      "desc": "Open-source Claude Design alternative. One-click import",
+      "url": "https://github.com/OpenCoworkAI/open-codesign",
+      "category": "ppt",
+      "tags": [
+        "TypeScript",
+        "ai-design",
+        "anthropic",
+        "byok"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 8346
+    },
+    {
+      "name": "apple-design-skill",
+      "desc": "Cross-platform UI/UX design reviewer based on Apple HIG.",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "category": "design",
+      "tags": [
+        "JavaScript",
+        "apple-hig",
+        "claude-code",
+        "codex"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 7894
+    },
+    {
+      "name": "interface-design",
+      "desc": "Design engineering for Claude Code. Craft, memory, and e",
+      "url": "https://github.com/Dammyjay93/interface-design",
+      "category": "design",
+      "tags": [
+        "Shell",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 6126
+    },
+    {
+      "name": "mg-styles-15",
+      "desc": "15 motion design styles, each made by Claude Opus 5.5 wr",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "category": "design",
+      "tags": [
+        "Python",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4809
+    },
+    {
+      "name": "claude-code-spec-workflow",
+      "desc": "Automated workflows for Claude Code. Features spec-drive",
+      "url": "https://github.com/Pimzino/claude-code-spec-workflow",
+      "category": "design",
+      "tags": [
+        "TypeScript",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3849
+    },
+    {
+      "name": "nothing-design-skill",
+      "desc": "A Claude Code skill for generating UI in the Nothing des",
+      "url": "https://github.com/dominikmartn/nothing-design-skill",
+      "category": "design",
+      "tags": [
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2933
+    },
+    {
+      "name": "skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents dire",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 345419
+    },
+    {
+      "name": "superpowers",
+      "desc": "An agentic skills framework & software development metho",
+      "url": "https://github.com/obra/superpowers",
+      "category": "methodology",
+      "tags": [
+        "Shell",
+        "ai",
+        "brainstorming",
+        "coding"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 336717
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "desc": "A single CLAUDE.md file to improve Claude Code behavior,",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "category": "methodology",
+      "tags": [
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 240425
+    },
+    {
+      "name": "awesome-llm-apps",
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Ope",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agents",
+        "llms",
+        "python"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 147714
+    },
+    {
+      "name": "30-seconds-of-code",
+      "desc": "Coding articles to level up your development skills",
+      "url": "https://github.com/Chalarangelo/30-seconds-of-code",
+      "category": "design",
+      "tags": [
+        "JavaScript",
+        "astro",
+        "awesome-list",
+        "css"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 129726
+    },
+    {
+      "name": "app-ideas",
+      "desc": "A Collection of application ideas which can be used to i",
+      "url": "https://github.com/florinpop17/app-ideas",
+      "category": "methodology",
+      "tags": [
+        "applications",
+        "coding",
+        "codingchallenges",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 98896
+    },
+    {
+      "name": "OpenMontage",
+      "desc": "World's first open-source, agentic video production syst",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "agent",
+        "agentic-ai",
+        "ai"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 87140
+    },
+    {
+      "name": "langfuse",
+      "desc": "Open source AI engineering platform: AI Gateway, agent o",
+      "url": "https://github.com/langfuse/langfuse",
+      "category": "methodology",
+      "tags": [
+        "TypeScript",
+        "ai-gateway",
+        "analytics",
+        "evaluation"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 38521
+    },
+    {
+      "name": "ai-guide",
+      "desc": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型",
+      "url": "https://github.com/liyupi/ai-guide",
+      "category": "methodology",
+      "tags": [
+        "JavaScript",
+        "ai",
+        "ai-agent",
+        "artificial-intelligence"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 22841
+    },
+    {
+      "name": "hve-core",
+      "desc": "A refined collection of Hypervelocity Engineering compon",
+      "url": "https://github.com/microsoft/hve-core",
+      "category": "methodology",
+      "tags": [
+        "PowerShell",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1677
+    },
+    {
+      "name": "image-prompt-reverse",
+      "desc": "高还原度图片反推提示词 Skill（整图复现 / 画风迁移 / 构图复用 / 成图修词）| High-fidel",
+      "url": "https://github.com/LunarXuan/image-prompt-reverse",
+      "category": "image-gen",
+      "tags": [
+        "agent-skills",
+        "ai-art",
+        "claude-code",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1486
+    },
+    {
+      "name": "skills",
+      "desc": "Agent Skills for Langfuse, the open source LLM engineeri",
+      "url": "https://github.com/langfuse/skills",
+      "category": "methodology",
+      "tags": [
+        "Python",
+        "evaluation",
+        "langfuse",
+        "skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 358
+    },
+    {
+      "name": "remotion",
+      "desc": "Make videos programmatically with React",
+      "url": "https://github.com/remotion-dev/remotion",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "javascript",
+        "react",
+        "video"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 79097
+    },
+    {
+      "name": "fframes",
+      "desc": "programmatic video rendering framework that is actually",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "category": "remotion",
+      "tags": [
+        "Rust",
+        "agentic-ai",
+        "motion-graphics",
+        "remotion"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 6881
+    },
+    {
+      "name": "vdo.ninja",
+      "desc": "VDO.Ninja is a powerful tool that lets you bring remote",
+      "url": "https://github.com/steveseguin/vdo.ninja",
+      "category": "ai-video",
+      "tags": [
+        "JavaScript",
+        "live",
+        "low-latency",
+        "ninja"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 4200
+    },
+    {
+      "name": "awesome-claude-video-skills",
+      "desc": "Open-source skills and toolkits that let Claude Code, Co",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "category": "ai-video",
+      "tags": [
+        "agent-skills",
+        "awesome-list",
+        "claude-code",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 3766
+    },
+    {
+      "name": "agent-video-toolkit",
+      "desc": "Make videos with your coding agent: script, AI voiceover",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "category": "ai-video",
+      "tags": [
+        "Python",
+        "agent-skills",
+        "ai-video",
+        "ai-video-generator"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 3010
+    },
+    {
+      "name": "FadCam",
+      "desc": "Open-source, ad-free Android multimedia recorder with ba",
+      "url": "https://github.com/anonfaded/FadCam",
+      "category": "ai-video",
+      "tags": [
+        "Java",
+        "android-app",
+        "android-studio",
+        "cam"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 2963
+    },
+    {
+      "name": "videoeditor",
+      "desc": "Your Creative Copilot for Video Editing",
+      "url": "https://github.com/trykimu/videoeditor",
+      "category": "ai-video",
+      "tags": [
+        "TypeScript",
+        "canva",
+        "capcut",
+        "editor"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 2323
+    },
+    {
+      "name": "remocn",
+      "desc": "Production-ready animations, transitions, backgrounds, a",
+      "url": "https://github.com/Remocn/remocn",
+      "category": "remotion",
+      "tags": [
+        "TypeScript",
+        "ai-agents",
+        "claude-code",
+        "demo-video"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 2171
+    },
+    {
+      "name": "film-studio-skills",
+      "desc": "7 installable agent skills that run the pipeline behind",
+      "url": "https://github.com/machina-exm/film-studio-skills",
+      "category": "ai-video",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "claude-code",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 204
+    },
+    {
+      "name": "lazy-frames",
+      "desc": "Lazy Frames — agentic video generation. Feed the skill U",
+      "url": "https://github.com/cosmicstack-labs/lazy-frames",
+      "category": "ai-video",
+      "tags": [
+        "TypeScript",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 172
+    },
+    {
+      "name": "SmartSub",
+      "desc": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / Fu",
+      "url": "https://github.com/buxuku/SmartSub",
+      "category": "subtitle",
+      "tags": [
+        "TypeScript",
+        "deepseek",
+        "faster-whisper",
+        "fireredasr"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 6324
+    },
+    {
+      "name": "Whisper-WebUI",
+      "desc": "A Web UI for easy subtitle using whisper model.",
+      "url": "https://github.com/jhj0517/Whisper-WebUI",
+      "category": "design",
+      "tags": [
+        "Python",
+        "ai",
+        "gradio",
+        "open-source"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2905
+    },
+    {
+      "name": "WhisperJAV",
+      "desc": "ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, W",
+      "url": "https://github.com/meizhong986/WhisperJAV",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "aitranslate",
+        "hallucination",
+        "japanese"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 2561
+    },
+    {
+      "name": "N46Whisper",
+      "desc": "Whisper based Japanese subtitle generator",
+      "url": "https://github.com/Ayanaminn/N46Whisper",
+      "category": "subtitle",
+      "tags": [
+        "Jupyter Notebook",
+        "Skill"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1702
+    },
+    {
+      "name": "video-subtitle-generator",
+      "desc": "视频音频生成字幕，生成srt文件。无需申请第三方API，本地实现音频转文本。基于Transformer的视频字幕",
+      "url": "https://github.com/YaoFANGUK/video-subtitle-generator",
+      "category": "subtitle",
+      "tags": [
+        "Python",
+        "audio2text",
+        "generation",
+        "srt"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1212
+    },
+    {
+      "name": "VideoSubtitleGenerator",
+      "desc": "批量为本地视频生成字幕文件，并可将字幕文件翻译成其它语言， 跨平台支持 window, mac 系统",
+      "url": "https://github.com/buxuku/VideoSubtitleGenerator",
+      "category": "subtitle",
+      "tags": [
+        "JavaScript",
+        "subtitle",
+        "translate",
+        "whisper"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 878
     }
   ],
   "categories": [
