@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:30:14.535Z",
+  "updatedAt": "2026-12-13T16:01:09.233Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -20917,6 +20917,327 @@
       "bg": "",
       "tool": "career",
       "hot": 2612
+    },
+    {
+      "name": "Excalidraw Diagram Generator",
+      "desc": "把文本内容转成 Excalidraw 流程图/思维导图，含三种输出模式与配色规范",
+      "url": "https://github.com/breferrari/obsidian-mind",
+      "category": "excalidraw",
+      "tags": [
+        "Excalidraw",
+        "流程图",
+        "Obsidian",
+        "可视化",
+        "SVG"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5598
+    },
+    {
+      "name": "Make a Logo",
+      "desc": "用 moodboard 与量化参考，产出六个方向的 logo 方案与商标表",
+      "url": "https://github.com/arla6ka/design.how",
+      "category": "design",
+      "tags": [
+        "Logo",
+        "品牌设计",
+        "SVG",
+        "moodboard"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 676
+    },
+    {
+      "name": "Make Motion",
+      "desc": "用 Remotion 制作 15-25 秒产品动效，含节拍编排与音频测量",
+      "url": "https://github.com/arla6ka/design.how",
+      "category": "animation",
+      "tags": [
+        "Remotion",
+        "产品动效",
+        "发布视频",
+        "音乐卡点"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 676
+    },
+    {
+      "name": "配图出图",
+      "desc": "28 种带样张风格库，为文章批量配图并生成统一对比页",
+      "url": "https://github.com/yunshu0909/yunshu_skillshub",
+      "category": "image-gen",
+      "tags": [
+        "配图",
+        "图像生成",
+        "风格库",
+        "中文",
+        "公众号"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 798
+    },
+    {
+      "name": "漫画小课堂",
+      "desc": "固定 IP 老师讲概念，产出 3:4 竖版 6-9 页教程漫画",
+      "url": "https://github.com/yunshu0909/yunshu_skillshub",
+      "category": "animation",
+      "tags": [
+        "漫画",
+        "教程",
+        "角色IP",
+        "中文",
+        "图像生成"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 798
+    },
+    {
+      "name": "Gentle Design",
+      "desc": "输出多个自包含 HTML artboard 设计方向并同步设计系统",
+      "url": "https://github.com/Gentleman-Programming/gentle-shell",
+      "category": "design",
+      "tags": [
+        "UI设计",
+        "HTML",
+        "artboard",
+        "设计系统",
+        "原型"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3402
+    },
+    {
+      "name": "Design Director",
+      "desc": "只做创意方向与设计包（含批判与验收标准），不写实现",
+      "url": "https://github.com/dragonked2/alphacode",
+      "category": "design",
+      "tags": [
+        "设计指导",
+        "art-direction",
+        "品牌",
+        "评审",
+        "设计包"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 760
+    },
+    {
+      "name": "Three.js Animation",
+      "desc": "Three.js 关键帧/骨骼/形变动画，WebGL 与 WebGPU 程序化运动",
+      "url": "https://github.com/cloudai-x/threejs-skills",
+      "category": "animation",
+      "tags": [
+        "Three.js",
+        "3D动画",
+        "WebGL",
+        "WebGPU",
+        "程序化动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5169
+    },
+    {
+      "name": "Feima Poster",
+      "desc": "经 MCP 生成海报与社媒图，配 198 套设计系统与多格式导出",
+      "url": "https://github.com/feimacode/open-design-agent-kit",
+      "category": "design",
+      "tags": [
+        "海报",
+        "社媒图",
+        "设计系统",
+        "MCP",
+        "导出"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1258
+    },
+    {
+      "name": "Clio 创意总监",
+      "desc": "脑暴转演讲/随笔/剧本，建立声音圣经并去除 AI 腔",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "category": "methodology",
+      "tags": [
+        "创意写作",
+        "声音圣经",
+        "去AI味",
+        "BMAD",
+        "演讲"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 56585
+    },
+    {
+      "name": "网文工坊·大纲",
+      "desc": "按平台/频道/题材驱动，生成多层大纲与伏笔总表",
+      "url": "https://github.com/tance-mang/chinese-webnovel-skills",
+      "category": "longform",
+      "tags": [
+        "网文",
+        "大纲",
+        "伏笔",
+        "中文",
+        "长篇"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 186
+    },
+    {
+      "name": "影视创作·故事五元素",
+      "desc": "小说/IP 改编短剧长剧电影的五元素拆解与改编评估",
+      "url": "https://github.com/VanGong1999/screen-creative-skills",
+      "category": "methodology",
+      "tags": [
+        "影视",
+        "剧本",
+        "IP改编",
+        "短剧",
+        "故事分析"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 548
+    },
+    {
+      "name": "社区发布文案",
+      "desc": "Product Hunt/HN/Reddit 分平台发布包与红线审查",
+      "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "category": "methodology",
+      "tags": [
+        "发布文案",
+        "Product Hunt",
+        "Hacker News",
+        "营销",
+        "写作规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 3257
+    },
+    {
+      "name": "Make the Film",
+      "desc": "一句话脚本，Agent 自写渲染器与配乐产出声画同步短片",
+      "url": "https://github.com/jamesdimachkie/make-the-film",
+      "category": "fullstack",
+      "tags": [
+        "短片",
+        "代码驱动",
+        "配乐",
+        "无框架",
+        "声画同步"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 800
+    },
+    {
+      "name": "Subtle 动态字幕",
+      "desc": "本地转录渲染 39 种动态字幕并导出 SRT，无需密钥",
+      "url": "https://github.com/0xpratzyy/subtle",
+      "category": "subtitle",
+      "tags": [
+        "字幕",
+        "Whisper",
+        "动态字幕",
+        "SRT",
+        "本地"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 182
+    },
+    {
+      "name": "AI Voiceover 配音",
+      "desc": "ElevenLabs 配音与旁白技能，含 VOICE 框架与授权规范",
+      "url": "https://github.com/social-media-skills/skills",
+      "category": "dubbing",
+      "tags": [
+        "配音",
+        "ElevenLabs",
+        "TTS",
+        "旁白",
+        "授权规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 569
+    },
+    {
+      "name": "Runway 开发者技能",
+      "desc": "Runway 官方技能：用最新 API 契约与官方 SDK 生成视频",
+      "url": "https://github.com/runwayml/skills",
+      "category": "ai-video",
+      "tags": [
+        "Runway",
+        "AI视频",
+        "官方SDK",
+        "API",
+        "媒体处理"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 80
+    },
+    {
+      "name": "ElevenLabs 语音转文字",
+      "desc": "官方转录技能：词级时间戳与字幕生成",
+      "url": "https://github.com/elevenlabs/skills",
+      "category": "subtitle",
+      "tags": [
+        "转录",
+        "字幕",
+        "ElevenLabs",
+        "SRT",
+        "词级时间戳"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 621
+    },
+    {
+      "name": "ElevenLabs 文字转语音",
+      "desc": "官方配音技能：90 多种语言、自带效果评测",
+      "url": "https://github.com/elevenlabs/skills",
+      "category": "dubbing",
+      "tags": [
+        "TTS",
+        "配音",
+        "多语种",
+        "ElevenLabs",
+        "评测"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 621
     }
   ],
   "categories": [
