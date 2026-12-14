@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:01:09.233Z",
+  "updatedAt": "2026-12-14T16:01:30.223Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -21238,6 +21238,329 @@
       "bg": "",
       "tool": "video",
       "hot": 621
+    },
+    {
+      "name": "Baoyu Diagram",
+      "desc": "自包含 SVG 图表生成器，一键输出深浅双主题与 2x PNG",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "category": "diagram",
+      "tags": [
+        "SVG",
+        "双主题",
+        "流程图",
+        "时序图",
+        "技术配图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 28401
+    },
+    {
+      "name": "Three.js 视觉任务路由",
+      "desc": "把 Three.js 视觉任务路由到最小专家技能集，覆盖几何、材质、水体与 VFX",
+      "url": "https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "category": "design",
+      "tags": [
+        "Three.js",
+        "程序化图形",
+        "PBR",
+        "VFX",
+        "路由"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1110
+    },
+    {
+      "name": "视觉绘图提示词",
+      "desc": "以美术指导视角编写 Nano Banana / GPT Image 精准绘图提示词",
+      "url": "https://github.com/smixs/visual-skills",
+      "category": "image-gen",
+      "tags": [
+        "绘图提示词",
+        "NanoBanana",
+        "GPTImage",
+        "封面海报",
+        "美术指导"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 908
+    },
+    {
+      "name": "Glassmorphism 玻璃拟态",
+      "desc": "构建可访问的毛玻璃与 Liquid Glass 界面，锁定光源与实体回退",
+      "url": "https://github.com/pedronauck/skills",
+      "category": "design",
+      "tags": [
+        "玻璃拟态",
+        "UI质感",
+        "可访问性",
+        "组件",
+        "LiquidGlass"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 665
+    },
+    {
+      "name": "信息图与数据可视化",
+      "desc": "用 CHART 框架把真实数据做成三秒可读、来源可溯的诚实信息图",
+      "url": "https://github.com/social-media-skills/skills",
+      "category": "dataviz",
+      "tags": [
+        "信息图",
+        "CHART框架",
+        "可信数据",
+        "社交图",
+        "无障碍"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 576
+    },
+    {
+      "name": "Storytelling with Data 数据叙事",
+      "desc": "Cole Knaflic 六课框架，用于图表、仪表盘与数据 deck 的创建和评审",
+      "url": "https://github.com/sammcj/agentic-coding",
+      "category": "dataviz",
+      "tags": [
+        "数据叙事",
+        "SWD框架",
+        "仪表盘",
+        "评审",
+        "图表"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 174
+    },
+    {
+      "name": "网文写作全流程",
+      "desc": "中文网文扫榜、拆文、写作到去 AI 味的一体化创作技能",
+      "url": "https://github.com/reason-machines/trending-skills",
+      "category": "longform",
+      "tags": [
+        "网文",
+        "拆文",
+        "长篇",
+        "去AI味",
+        "中文"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 100
+    },
+    {
+      "name": "社区文案生成器",
+      "desc": "按社区规则研究后判定 Go/No-Go，再产出平台定制文案",
+      "url": "https://github.com/marcosmodly/marketing-skill",
+      "category": "methodology",
+      "tags": [
+        "文案",
+        "社区规则",
+        "平台定制",
+        "合规",
+        "来源置信度"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 162
+    },
+    {
+      "name": "俄语去 AI 味与事实核对",
+      "desc": "俄语润色含 38 种模式，附带数字、日期与引语事实核查脚本",
+      "url": "https://github.com/Vladimir-Human/humanizer-ru",
+      "category": "humanizer",
+      "tags": [
+        "俄语",
+        "去AI味",
+        "事实核查",
+        "linter",
+        "稀缺语言"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 181
+    },
+    {
+      "name": "Humaniseur FR 法语去 AI 味",
+      "desc": "法语去 AI 味 38 种模式，专治英式表达与 -ant 从句",
+      "url": "https://github.com/samber/cc-skills",
+      "category": "humanizer",
+      "tags": [
+        "法语",
+        "去AI味",
+        "翻译腔",
+        "稀缺语言",
+        "润色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 386
+    },
+    {
+      "name": "Remotion Geist 视频",
+      "desc": "Vercel 官方技能：用 Geist 设计系统生成 Remotion 视频",
+      "url": "https://github.com/vercel-labs/skill-remotion-geist",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "Geist",
+        "设计系统",
+        "程序化视频",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 26
+    },
+    {
+      "name": "AI 短剧全流水线",
+      "desc": "文字转可发布 AI 短剧：编剧、分镜、多模型生成、配音与剪辑",
+      "url": "https://github.com/xixihhhh/ai-short-drama-skill",
+      "category": "fullstack",
+      "tags": [
+        "短剧",
+        "全链路",
+        "分镜",
+        "配音",
+        "质检"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 143
+    },
+    {
+      "name": "AI 分镜导演",
+      "desc": "按剧本设计观看顺序、调度与电影摄影，产出分镜和视频提示词",
+      "url": "https://github.com/62656456/ai-film-skills",
+      "category": "prompting",
+      "tags": [
+        "分镜",
+        "电影摄影",
+        "场面调度",
+        "视频提示词",
+        "导演"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 187
+    },
+    {
+      "name": "AI 短剧制片合同",
+      "desc": "把短剧创意编排成六种可控生产合同，含门禁回炉",
+      "url": "https://github.com/62656456/ai-film-skills",
+      "category": "ai-video",
+      "tags": [
+        "短剧",
+        "制片合同",
+        "布光",
+        "动作设计",
+        "门禁"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 187
+    },
+    {
+      "name": "Seedance 2.0 中文提示词",
+      "desc": "即梦 Seedance 2.0 视频提示词，含相机四维编码与长视频流水线",
+      "url": "https://github.com/MapleShaw/seedance2.0-prompt-skill",
+      "category": "prompting",
+      "tags": [
+        "Seedance",
+        "即梦",
+        "中文提示词",
+        "相机编码",
+        "长视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 857
+    },
+    {
+      "name": "短剧视频与配乐提示词",
+      "desc": "把短剧分镜和首尾帧转成可复制的多模型视频与配乐提示词",
+      "url": "https://github.com/zenstory-ai/drama-skills",
+      "category": "prompting",
+      "tags": [
+        "短剧",
+        "视频提示词",
+        "配乐",
+        "多模型",
+        "首尾帧"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 5719
+    },
+    {
+      "name": "短剧分镜与场面调度",
+      "desc": "把短剧剧本拆成分镜、场面调度与首尾帧提示词",
+      "url": "https://github.com/zenstory-ai/drama-skills",
+      "category": "prompting",
+      "tags": [
+        "分镜",
+        "场面调度",
+        "首尾帧",
+        "短剧",
+        "轴线"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 5719
+    },
+    {
+      "name": "HeyGen 数字人视频制片",
+      "desc": "HeyGen 官方技能：从创意到成片的数字人视频制片管线",
+      "url": "https://github.com/heygen-com/skills",
+      "category": "ai-video",
+      "tags": [
+        "HeyGen",
+        "数字人",
+        "v3管线",
+        "官方",
+        "制片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 604
+    },
+    {
+      "name": "HeyGen 视频翻译配音",
+      "desc": "HeyGen 官方技能：175 种以上语言的克隆配音与唇形同步",
+      "url": "https://github.com/heygen-com/skills",
+      "category": "dubbing",
+      "tags": [
+        "视频翻译",
+        "配音克隆",
+        "唇形同步",
+        "多语言",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 604
     }
   ],
   "categories": [
