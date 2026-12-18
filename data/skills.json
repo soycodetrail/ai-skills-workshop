@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:01:30.223Z",
+  "updatedAt": "2026-12-18T04:02:32.555Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -21561,6 +21561,805 @@
       "bg": "",
       "tool": "video",
       "hot": 604
+    },
+    {
+      "name": "宝玉文章封面图",
+      "desc": "5 维参数生成文章封面图，多比例高质感",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "category": "image-gen",
+      "tags": [
+        "封面图",
+        "宝玉",
+        "文章配图",
+        "多比例",
+        "文生图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 28420
+    },
+    {
+      "name": "宝玉信息图",
+      "desc": "21 种布局 × 22 种风格生成出版级信息图",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "category": "dataviz",
+      "tags": [
+        "信息图",
+        "宝玉",
+        "知识可视化",
+        "出版级",
+        "长图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 28420
+    },
+    {
+      "name": "宝玉知识漫画",
+      "desc": "多风格分格知识漫画批量生成",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "category": "image-gen",
+      "tags": [
+        "知识漫画",
+        "宝玉",
+        "分格",
+        "角色一致",
+        "科普"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 28420
+    },
+    {
+      "name": "宝玉小红书图文卡片",
+      "desc": "12 种风格小红书图文卡片系列生成",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "category": "design",
+      "tags": [
+        "小红书",
+        "宝玉",
+        "图文卡片",
+        "爆款风格",
+        "社媒"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 28420
+    },
+    {
+      "name": "宝玉幻灯片图",
+      "desc": "先大纲后逐页生成的幻灯片图片",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "category": "ppt",
+      "tags": [
+        "幻灯片",
+        "宝玉",
+        "演讲配图",
+        "大纲先行",
+        "图片式PPT"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 28420
+    },
+    {
+      "name": "Scenario 通用生图",
+      "desc": "Scenario MCP 通用文生图与图生图",
+      "url": "https://github.com/scenario-labs/skills",
+      "category": "image-gen",
+      "tags": [
+        "Scenario",
+        "文生图",
+        "图生图",
+        "官方",
+        "资产管理"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5083
+    },
+    {
+      "name": "Scenario 品牌 VI 套件",
+      "desc": "生成可编辑的品牌 VI 与 logo 套件",
+      "url": "https://github.com/scenario-labs/skills",
+      "category": "design",
+      "tags": [
+        "Scenario",
+        "品牌VI",
+        "logo",
+        "设计系统",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5083
+    },
+    {
+      "name": "Scenario 电商产品图",
+      "desc": "影视棚拍级电商产品图生成",
+      "url": "https://github.com/scenario-labs/skills",
+      "category": "image-gen",
+      "tags": [
+        "Scenario",
+        "电商",
+        "产品图",
+        "棚拍",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5083
+    },
+    {
+      "name": "Scenario 精准文字海报",
+      "desc": "字母级精准文字叠加海报生成",
+      "url": "https://github.com/scenario-labs/skills",
+      "category": "design",
+      "tags": [
+        "Scenario",
+        "海报",
+        "文字叠加",
+        "精准排版",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5083
+    },
+    {
+      "name": "图表诊断 Roast my chart",
+      "desc": "按 61 条数据可视化戒律审查图表",
+      "url": "https://github.com/holtzy/dataviz-skills",
+      "category": "dataviz",
+      "tags": [
+        "图表审查",
+        "数据可视化",
+        "Data to Viz",
+        "质量把关",
+        "61戒律"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 250
+    },
+    {
+      "name": "D3 React 图表构建",
+      "desc": "React/Next 中 D3 图表与动效实现",
+      "url": "https://github.com/holtzy/dataviz-skills",
+      "category": "dataviz",
+      "tags": [
+        "D3",
+        "React",
+        "图表",
+        "数据可视化",
+        "动效"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 250
+    },
+    {
+      "name": "微软白板转信息图",
+      "desc": "手绘白板照片转客户级信息图",
+      "url": "https://github.com/microsoft/cat-agent-skills",
+      "category": "dataviz",
+      "tags": [
+        "微软官方",
+        "白板",
+        "信息图",
+        "会议",
+        "PPTX"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 129
+    },
+    {
+      "name": "编剧故事结构",
+      "desc": "融合 Field / Save the Cat / McKee 的故事结构",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "category": "methodology",
+      "tags": [
+        "编剧",
+        "故事结构",
+        "节奏",
+        "Save the Cat",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2345
+    },
+    {
+      "name": "编剧场景写作",
+      "desc": "场景价值转折、潜台词与悬念设计",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "category": "methodology",
+      "tags": [
+        "编剧",
+        "场景",
+        "潜台词",
+        "悬念",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2345
+    },
+    {
+      "name": "编剧对白写作",
+      "desc": "对白动作性、潜台词与角色声音塑造",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "category": "methodology",
+      "tags": [
+        "编剧",
+        "对白",
+        "潜台词",
+        "角色声音",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2345
+    },
+    {
+      "name": "编剧格式与改编",
+      "desc": "剧本格式规范、写作流程与小说改编",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "category": "methodology",
+      "tags": [
+        "编剧",
+        "剧本格式",
+        "Fountain",
+        "改编",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2345
+    },
+    {
+      "name": "契诃夫戏剧法",
+      "desc": "蒸馏契诃夫全集的群像剧与潜台词写法",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "category": "methodology",
+      "tags": [
+        "契诃夫",
+        "戏剧",
+        "群像剧",
+        "潜台词",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2345
+    },
+    {
+      "name": "继承之战群像剧写法",
+      "desc": "蒸馏《继承之战》四季完整剧本的写法",
+      "url": "https://github.com/jtydhr88/screenwriting-skills",
+      "category": "methodology",
+      "tags": [
+        "继承之战",
+        "群像剧",
+        "剧集",
+        "编剧",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2345
+    },
+    {
+      "name": "学术论文去 AI 味",
+      "desc": "科研语体去 AI 味，保留学术严谨",
+      "url": "https://github.com/stephenturner/skill-deslop",
+      "category": "humanizer",
+      "tags": [
+        "学术写作",
+        "去AI味",
+        "科研语体",
+        "论文",
+        "Stephen Turner"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 456
+    },
+    {
+      "name": "国自然申请书撰写自检",
+      "desc": "国家自然科学基金申请书撰写与自检",
+      "url": "https://github.com/LeonChaoX/qinyan-academic-skills",
+      "category": "methodology",
+      "tags": [
+        "国自然",
+        "基金申请",
+        "学术写作",
+        "立项依据",
+        "自检"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1103
+    },
+    {
+      "name": "韩语写作去 AI 味",
+      "desc": "基于 KatFishNet 论文的 40 型韩语 AI 痕迹改写",
+      "url": "https://github.com/daleseo/korean-skills",
+      "category": "humanizer",
+      "tags": [
+        "韩语",
+        "去AI味",
+        "KatFishNet",
+        "小语种",
+        "学术"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 321
+    },
+    {
+      "name": "押韵绘本故事创作",
+      "desc": "为 2-9 岁儿童创作押韵绘本故事",
+      "url": "https://github.com/jamesrochabrun/skills",
+      "category": "longform",
+      "tags": [
+        "绘本",
+        "儿童故事",
+        "押韵",
+        "长篇创作",
+        "亲子"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 237
+    },
+    {
+      "name": "中文内部技术写作",
+      "desc": "中文设计文档与复盘报告的语气句法约束",
+      "url": "https://github.com/luoling8192/technical-writing",
+      "category": "methodology",
+      "tags": [
+        "技术写作",
+        "设计文档",
+        "复盘",
+        "中文",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 227
+    },
+    {
+      "name": "Remotion 解说短片",
+      "desc": "代码驱动的吸引人解说短片多风格模板",
+      "url": "https://github.com/Barty-Bart/motion-graphics",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "解说片",
+        "动效模板",
+        "代码驱动",
+        "短视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1820
+    },
+    {
+      "name": "56 种口播视频特效",
+      "desc": "面部追踪的 56 种口播视频特效",
+      "url": "https://github.com/Vibha-Ramprakash/claude-video-effects",
+      "category": "fullstack",
+      "tags": [
+        "口播视频",
+        "视频特效",
+        "面部追踪",
+        "Hop Studio",
+        "56种"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1545
+    },
+    {
+      "name": "视频转写断句校对字幕",
+      "desc": "转写→口播断句→AI 校对→SRT 烧录",
+      "url": "https://github.com/spacezephyr/creator-buddy",
+      "category": "subtitle",
+      "tags": [
+        "字幕",
+        "转写",
+        "断句",
+        "SRT",
+        "烧录"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 2109
+    },
+    {
+      "name": "Premiere Pro MCP 剪辑",
+      "desc": "通过 MCP 操控 PR 时间线与特效",
+      "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
+      "category": "fullstack",
+      "tags": [
+        "Premiere Pro",
+        "MCP",
+        "剪辑",
+        "时间线",
+        "prproj"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1049
+    },
+    {
+      "name": "CartCut 时间线剪辑",
+      "desc": "面向 Agent 的时间线剪辑器",
+      "url": "https://github.com/cartesiancs/cartcut",
+      "category": "fullstack",
+      "tags": [
+        "剪辑",
+        "时间线",
+        "Agent",
+        "工程文件",
+        "视频编排"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 845
+    },
+    {
+      "name": "长视频直播切片",
+      "desc": "长视频与直播切片成竖屏爆款",
+      "url": "https://github.com/xixihhhh/hotclip",
+      "category": "fullstack",
+      "tags": [
+        "视频切片",
+        "直播切片",
+        "竖屏",
+        "爆款",
+        "社媒"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 580
+    },
+    {
+      "name": "Capsule Cinema 短视频 recipe",
+      "desc": "短视频分镜→生成→剪辑→字幕一体化 recipe",
+      "url": "https://github.com/JuneYaooo/capsule-cinema",
+      "category": "fullstack",
+      "tags": [
+        "短视频",
+        "分镜",
+        "recipe",
+        "字幕",
+        "全链路"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 465
+    },
+    {
+      "name": "多元素动效编排",
+      "desc": "协调多个元素协同动画的编排规则",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/choreograph",
+      "category": "animation",
+      "tags": [
+        "动效编排",
+        "交错动画",
+        "首屏入场",
+        "过渡",
+        "前端动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "动画性能与帧预算",
+      "desc": "让 Web 动画稳定跑在帧预算内",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/animation-performance",
+      "category": "animation",
+      "tags": [
+        "动画性能",
+        "帧预算",
+        "GPU 合成",
+        "掉帧排查",
+        "前端动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "动效术语反查词典",
+      "desc": "把模糊的动效描述映射到精确术语",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/animation-vocabulary",
+      "category": "animation",
+      "tags": [
+        "动效术语",
+        "动画词汇",
+        "设计沟通",
+        "反查词典",
+        "前端动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "动效机会挖掘",
+      "desc": "在代码库中找出该动却未动的位置",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/find-animation-opportunities",
+      "category": "animation",
+      "tags": [
+        "动效审查",
+        "交互机会",
+        "只读建议",
+        "UI 打磨",
+        "前端动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "Emil 设计工程学",
+      "desc": "shadcn 作者的 UI 打磨与设计工程哲学",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
+      "category": "design",
+      "tags": [
+        "设计工程",
+        "UI 打磨",
+        "交互细节",
+        "组件设计",
+        "设计评审"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "UI 极端数据压力测试",
+      "desc": "用最坏数据把界面撑破并逐项修复",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
+      "category": "design",
+      "tags": [
+        "UI 压力测试",
+        "边界数据",
+        "极端案例",
+        "健壮性",
+        "组件测试"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "设计审美规则沉淀",
+      "desc": "把会话中的设计修正固化为可复用规则",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/learn-taste",
+      "category": "design",
+      "tags": [
+        "设计审美",
+        "规则沉淀",
+        "DESIGN.md",
+        "lint 检查",
+        "设计协作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66122
+    },
+    {
+      "name": "UIZZE 真实案例 UI 设计",
+      "desc": "基于 80 万+真实屏幕案例设计 Web 与移动界面",
+      "url": "https://github.com/uizze/uizze/tree/main/skills/ui-design",
+      "category": "design",
+      "tags": [
+        "UI 设计",
+        "真实案例",
+        "响应式",
+        "设计系统",
+        "视觉打磨"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 414
+    },
+    {
+      "name": "截图 1:1 还原为 UI",
+      "desc": "把图片、截图或原型 1:1 还原为界面代码",
+      "url": "https://github.com/uizze/uizze/tree/main/skills/image-to-ui",
+      "category": "design",
+      "tags": [
+        "截图还原",
+        "设计稿落地",
+        "高保真",
+        "界面复刻",
+        "视觉比对"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 414
+    },
+    {
+      "name": "UIZZE 案例雷达",
+      "desc": "检索并对比 80 万+真实 Web 与 iOS 界面案例",
+      "url": "https://github.com/uizze/uizze/tree/main/skills/ui-radar",
+      "category": "design",
+      "tags": [
+        "UI 调研",
+        "竞品案例",
+        "设计参考",
+        "交互模式",
+        "灵感检索"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 414
+    },
+    {
+      "name": "Excalidraw 实时画布制图",
+      "desc": "通过 MCP 在实时 Excalidraw 画布绘制并导出图表",
+      "url": "https://github.com/thomast1906/github-copilot-agent-skills/tree/main/.github/skills/excalidraw-mcp-diagramming",
+      "category": "excalidraw",
+      "tags": [
+        "Excalidraw",
+        "MCP 画布",
+        "架构图",
+        "流程图",
+        "实时协作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 206
+    },
+    {
+      "name": "Humanizer 去 AI 味评分改写",
+      "desc": "识别 55 种 AI 写作痕迹并按五种声线改写",
+      "url": "https://github.com/Aboudjem/humanizer-skill/tree/main/skills/humanizer",
+      "category": "humanizer",
+      "tags": [
+        "去 AI 味",
+        "写作润色",
+        "AI 痕迹评分",
+        "声线改写",
+        "零依赖"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 346
+    },
+    {
+      "name": "面向 Agent 的文档写作",
+      "desc": "编写 Skill、AGENTS.md 与 CLAUDE.md 的方法论",
+      "url": "https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents",
+      "category": "methodology",
+      "tags": [
+        "Agent 文档",
+        "Skill 编写",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 349826
+    },
+    {
+      "name": "论文复现细节考据",
+      "desc": "从原始论文补齐复现关键细节并记录冲突",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/tree/main/skills/paper-context-resolver",
+      "category": "methodology",
+      "tags": [
+        "论文复现",
+        "细节考据",
+        "一手来源",
+        "冲突记录",
+        "学术方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 470
+    },
+    {
+      "name": "AI 视频制片人剧组",
+      "desc": "用导演、摄影、灯光等角色一键生成分镜与提示词",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/film-crew",
+      "category": "prompting",
+      "tags": [
+        "AI 视频",
+        "分镜清单",
+        "制片人",
+        "提示词诊断",
+        "多角色协作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 51626
+    },
+    {
+      "name": "Edge TTS 神经语音合成",
+      "desc": "用 uvx edge-tts 生成多语种高质量配音",
+      "url": "https://github.com/aahl/skills/tree/main/skills/edge-tts",
+      "category": "dubbing",
+      "tags": [
+        "TTS",
+        "语音合成",
+        "多语种配音",
+        "字幕生成",
+        "edge-tts"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 165
+    },
+    {
+      "name": "Noiz 文本转语音与配音",
+      "desc": "双后端 TTS 支持时间轴对齐、声音克隆与字幕转音频",
+      "url": "https://github.com/noizai/skills/tree/main/skills/tts",
+      "category": "dubbing",
+      "tags": [
+        "文本转语音",
+        "声音克隆",
+        "字幕配音",
+        "时间轴对齐",
+        "有声书"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 545
     }
   ],
   "categories": [
