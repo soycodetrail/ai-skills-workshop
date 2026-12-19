@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:02:32.555Z",
+  "updatedAt": "2026-12-19T04:02:59.313Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -22360,6 +22360,652 @@
       "bg": "",
       "tool": "video",
       "hot": 545
+    },
+    {
+      "name": "Inkworks 机械原理交互图纸",
+      "desc": "把机械原理做成可步进、可拖动、可录制的交互式 3D 工程图纸页面",
+      "url": "https://github.com/Moh4696/inkworks-skill/tree/main/skills/inkworks",
+      "category": "design",
+      "tags": [
+        "机械原理",
+        "交互图纸",
+        "3D 教学",
+        "运动学",
+        "工程可视化"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1056
+    },
+    {
+      "name": "Blender Anything 真实场景重建",
+      "desc": "从手机视频按真实尺度重建 Blender 场景并给出可核对的证据表",
+      "url": "https://github.com/TiElixir/blender-anything/tree/main/skills/blender-anything",
+      "category": "design",
+      "tags": [
+        "Blender",
+        "视频解算",
+        "真实尺度",
+        "3D 建模",
+        "证据校验"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 840
+    },
+    {
+      "name": "NB3 像素角色精灵表",
+      "desc": "生成并自动装配游戏可用的多方向像素角色动画精灵表",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "category": "image-gen",
+      "tags": [
+        "像素画",
+        "角色动画",
+        "精灵表",
+        "游戏美术",
+        "IK 骨架"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1170
+    },
+    {
+      "name": "Generate Icons 原创图标库",
+      "desc": "从项目设计 token 推导并手绘一整套风格统一的原创 SVG 图标库",
+      "url": "https://github.com/sergiobanhos/generate-icons",
+      "category": "design",
+      "tags": [
+        "SVG 图标",
+        "设计 token",
+        "图标库",
+        "组件导出",
+        "手绘"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 333
+    },
+    {
+      "name": "Text to CAD 参数化建模",
+      "desc": "用参数化 Python 建模并导出 STEP/STL/GLB 的 3D CAD 零件",
+      "url": "https://github.com/earthtojake/text-to-cad/tree/main/skills/cad",
+      "category": "design",
+      "tags": [
+        "CAD",
+        "参数化建模",
+        "build123d",
+        "3D 打印",
+        "STEP/STL"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 29028
+    },
+    {
+      "name": "Kubai Icons 动效图标",
+      "desc": "按统一风格批量绘制带 hover 动效的功能图标",
+      "url": "https://github.com/kubai087/kubai-icons",
+      "category": "animation",
+      "tags": [
+        "图标设计",
+        "hover 动效",
+        "批量绘制",
+        "SVG",
+        "自检脚本"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2189
+    },
+    {
+      "name": "House Plan Designer 户型设计器",
+      "desc": "把户型图/CAD 还原成可交互的 2D+3D 装修设计器网页",
+      "url": "https://github.com/ZWD11/house-plan-designer",
+      "category": "diagram",
+      "tags": [
+        "户型图",
+        "CAD",
+        "2D/3D",
+        "装修设计",
+        "HouseSpec"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1212
+    },
+    {
+      "name": "卖点信息图设计",
+      "desc": "把已核实的产品卖点做成手机端可读的电商信息图",
+      "url": "https://github.com/xianyu110/ecommerce-image-skills/tree/main/skills/selling-point-infographic",
+      "category": "dataviz",
+      "tags": [
+        "信息图",
+        "电商",
+        "卖点提炼",
+        "手机可读",
+        "文案先行"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 241
+    },
+    {
+      "name": "法律图表大师",
+      "desc": "把法律数据按严格口径画成可编辑的统计图与课件图",
+      "url": "https://github.com/MiaoQichuan/new-litigation-visualization/tree/main/plugins/mqc-nlv/skills/mqc-legal-chart-master",
+      "category": "dataviz",
+      "tags": [
+        "法律数据",
+        "统计图",
+        "数据守卫",
+        "SVG",
+        "PPTX"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 193
+    },
+    {
+      "name": "Motion2Code 动效还原",
+      "desc": "把动效视频重建为可编辑的 SVG+GSAP 代码并逐帧比对验证",
+      "url": "https://github.com/lovisdotio/motion2code/tree/main/skills/motion2code",
+      "category": "animation",
+      "tags": [
+        "动效还原",
+        "GSAP",
+        "SVG",
+        "逐帧比对",
+        "无缝循环"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 382
+    },
+    {
+      "name": "JSON Canvas 白板脑图",
+      "desc": "生成和编辑 Obsidian 的 .canvas 脑图、流程图与白板",
+      "url": "https://github.com/kepano/obsidian-skills/tree/main/plugins/obsidian/skills/json-canvas",
+      "category": "diagram",
+      "tags": [
+        "Obsidian",
+        "JSON Canvas",
+        "脑图",
+        "流程图",
+        "知识管理"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 59242
+    },
+    {
+      "name": "Hairline Create 等轴测线描",
+      "desc": "绘制单幅随指针响应的等轴测线描交互插画",
+      "url": "https://github.com/lucasmarkes/hairline/tree/main/skills/hairline-create",
+      "category": "design",
+      "tags": [
+        "等轴测",
+        "线描插画",
+        "交互响应",
+        "八图联检",
+        "矢量"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 5100
+    },
+    {
+      "name": "Hands-on Deck PPTX 精修",
+      "desc": "用声明式 JSON 补丁精确编辑 PPTX 并渲染验收",
+      "url": "https://github.com/EveryInc/hands-on-deck/tree/main/skills/hands-on-deck",
+      "category": "ppt",
+      "tags": [
+        "PPTX",
+        "JSON 补丁",
+        "原子编辑",
+        "渲染验收",
+        "课件"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 225
+    },
+    {
+      "name": "Skill Deck 结论式 Pitch Deck",
+      "desc": "从简报生成带结论式标题与证据核验的 pitch deck",
+      "url": "https://github.com/nyldn/claude-octopus/tree/main/skills/skill-deck",
+      "category": "ppt",
+      "tags": [
+        "Pitch Deck",
+        "结论式标题",
+        "证据核验",
+        "PPTX",
+        "大纲门禁"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4588
+    },
+    {
+      "name": "Email Drafter 商务邮件起草",
+      "desc": "按意图与收件人生成多语气的商务邮件与跟进序列",
+      "url": "https://github.com/genspark-ai/genoffice/tree/main/skills/recommended/email-drafter",
+      "category": "methodology",
+      "tags": [
+        "商务邮件",
+        "语气控制",
+        "跟进序列",
+        "AI 办公",
+        "写作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 15352
+    },
+    {
+      "name": "电商视觉文案",
+      "desc": "把商品资料转成主图、详情页与 Listing 图内文案及生图提示词",
+      "url": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
+      "category": "methodology",
+      "tags": [
+        "电商文案",
+        "主图文案",
+        "Listing",
+        "生图 Prompt",
+        "详情页"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1805
+    },
+    {
+      "name": "Promo Writer 音乐宣发文案",
+      "desc": "从专辑主题与歌词生成分平台的音乐宣发文案",
+      "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/main/skills/promo-writer",
+      "category": "methodology",
+      "tags": [
+        "音乐宣发",
+        "分平台文案",
+        "专辑",
+        "歌词",
+        "内容运营"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 779
+    },
+    {
+      "name": "英文学术写作",
+      "desc": "按证据边界分阶段起草、修订与校对英文学术稿件",
+      "url": "https://github.com/wenyuchiou/academic-writing-skills/tree/main/skills/academic-writing-skills",
+      "category": "methodology",
+      "tags": [
+        "学术写作",
+        "英文论文",
+        "证据边界",
+        "校对",
+        "科研素养"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 782
+    },
+    {
+      "name": "Paper Review 审稿意见",
+      "desc": "以审稿人视角分模块评估论文并按轮次输出优先级意见",
+      "url": "https://github.com/wenyuchiou/academic-writing-skills/tree/main/skills/paper-review",
+      "category": "methodology",
+      "tags": [
+        "论文审稿",
+        "分模块评估",
+        "优先级意见",
+        "科研训练",
+        "同行评审"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 782
+    },
+    {
+      "name": "Writing Clearly and Concisely",
+      "desc": "用《风格的要素》规则精简文档、报错信息与 UI 文案",
+      "url": "https://github.com/obra/the-elements-of-style/tree/main/skills/writing-clearly-and-concisely",
+      "category": "methodology",
+      "tags": [
+        "风格的要素",
+        "简洁写作",
+        "UI 文案",
+        "报错信息",
+        "写作基本功"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 655
+    },
+    {
+      "name": "Content Strategy 内容策略",
+      "desc": "规划主题集群、编辑日历与内容优先级并对接搜索与客户阶段",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy",
+      "category": "methodology",
+      "tags": [
+        "内容策略",
+        "主题集群",
+        "编辑日历",
+        "SEO",
+        "内容运营"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 67046
+    },
+    {
+      "name": "Reader Panel 读者试读",
+      "desc": "用多个模拟读者子代理对书稿做 beta 试读反馈",
+      "url": "https://github.com/danjdewhurst/story-skills/tree/main/skills/reader-panel",
+      "category": "longform",
+      "tags": [
+        "读者试读",
+        "beta 反馈",
+        "书稿评估",
+        "多代理",
+        "小说创作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 550
+    },
+    {
+      "name": "Novel Studio Create 网文章节创作",
+      "desc": "按角色卡与情节指南用四代理流水线创作韩文网文章节",
+      "url": "https://github.com/MJbae/awesome-novel-studio/tree/main/skills/create",
+      "category": "longform",
+      "tags": [
+        "网文创作",
+        "韩文写作",
+        "四代理流水线",
+        "角色卡",
+        "情节指南"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 166
+    },
+    {
+      "name": "Fanfic Background Assistant 背景考据",
+      "desc": "为同人写作考据时代、职业与制度背景并维护背景手册",
+      "url": "https://github.com/Elowwwen/Fanfic-background-assistant/tree/main/fanfic-background-assistant",
+      "category": "longform",
+      "tags": [
+        "同人写作",
+        "背景考据",
+        "来源核验",
+        "世界观",
+        "资料手册"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 146
+    },
+    {
+      "name": "Produce Long-form Novel 长篇小说",
+      "desc": "一句话生成中文长篇并从大纲到可校验整书 TXT",
+      "url": "https://github.com/ExplosiveCoderflome/ani-book-skill",
+      "category": "longform",
+      "tags": [
+        "长篇小说",
+        "中文写作",
+        "大纲分卷",
+        "整书输出",
+        "流程化创作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 135
+    },
+    {
+      "name": "Humanizer-zh-next 中文去 AI 腔",
+      "desc": "中文去 AI 腔并保留语义强度，附营销、学术与基金申请分支",
+      "url": "https://github.com/Hyacehila/humanizer-zh-next",
+      "category": "humanizer",
+      "tags": [
+        "去 AI 味",
+        "中文写作",
+        "语义保留",
+        "多场景分支",
+        "学术基金"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 284
+    },
+    {
+      "name": "Humanize Text Skill 双语去 AI 味",
+      "desc": "中英双语去 AI 味，支持 detect/edit、场景包与声音校准",
+      "url": "https://github.com/lynote-ai/humanize-text-skill",
+      "category": "humanizer",
+      "tags": [
+        "去 AI 味",
+        "中英双语",
+        "声音校准",
+        "场景包",
+        "文本检测"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 244
+    },
+    {
+      "name": "Humanizer JA 日语去 AI 味",
+      "desc": "针对敬语、主语省略与片假名泛滥的日语去 AI 味",
+      "url": "https://github.com/gonta223/humanizer-ja",
+      "category": "humanizer",
+      "tags": [
+        "日语写作",
+        "去 AI 味",
+        "敬语",
+        "片假名",
+        "多语种"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 170
+    },
+    {
+      "name": "Anti-vibe Writing 终稿去模板腔",
+      "desc": "中英终稿去模板腔与 AI 版式痕迹，改回自然打字感",
+      "url": "https://github.com/weijt606/anti-vibe-writing/tree/main/skills/anti-vibe-writing",
+      "category": "humanizer",
+      "tags": [
+        "去模板腔",
+        "中英双语",
+        "终稿润色",
+        "自然表达",
+        "AI 版式"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 141
+    },
+    {
+      "name": "AI 视频导演与分镜",
+      "desc": "面向 AI 视频生成器的分镜、导演、提示词创作与审查一体化技能",
+      "url": "https://github.com/smixs/visual-skills/tree/main/video",
+      "category": "prompting",
+      "tags": [
+        "AI 视频",
+        "分镜",
+        "导演",
+        "提示词",
+        "Seedance/Veo"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 956
+    },
+    {
+      "name": "精确视频描述",
+      "desc": "把已有视频客观转写为可供提示词交接的精确时序语言",
+      "url": "https://github.com/calesthio/generative-media-skills/tree/main/skills/production/creative-direction/precise-video-description",
+      "category": "prompting",
+      "tags": [
+        "视频描述",
+        "时序语言",
+        "证据分级",
+        "提示词交接",
+        "CHAI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 287
+    },
+    {
+      "name": "Seedance 2.0 提示词设计",
+      "desc": "把多模态素材与模糊意图转成 Seedance 2.0 结构化提示词 JSON",
+      "url": "https://github.com/pexoai/pexo-skills/tree/main/skills/seedance-2.0-prompter",
+      "category": "prompting",
+      "tags": [
+        "Seedance 2.0",
+        "多模态提示词",
+        "结构化 JSON",
+        "@asset 语法",
+        "AI 视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 843
+    },
+    {
+      "name": "Sync Labs 口型同步",
+      "desc": "用 Sync Labs API 做口型同步、多语配音与视觉本地化",
+      "url": "https://github.com/calesthio/generative-media-skills/tree/main/skills/providers/lip-sync/sync-labs-lipsync",
+      "category": "dubbing",
+      "tags": [
+        "口型同步",
+        "多语配音",
+        "视频本地化",
+        "Sync Labs",
+        "肖像合规"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 287
+    },
+    {
+      "name": "剪辑与蒙太奇导演",
+      "desc": "Provider 独立的剪辑与蒙太奇导演决策技能",
+      "url": "https://github.com/calesthio/generative-media-skills/tree/main/skills/production/post-production/editing-montage",
+      "category": "fullstack",
+      "tags": [
+        "剪辑",
+        "蒙太奇",
+        "J/L cut",
+        "卡点",
+        "影视语言"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 287
+    },
+    {
+      "name": "微短剧剧本创作全流程",
+      "desc": "从选题到 50-100 集完稿，覆盖合规与出海的微短剧剧本全流程",
+      "url": "https://github.com/0xsline/short-drama",
+      "category": "fullstack",
+      "tags": [
+        "微短剧",
+        "分集结构",
+        "付费卡点",
+        "出海",
+        "剧本全流程"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1769
+    },
+    {
+      "name": "短剧剪辑成片",
+      "desc": "把生成素材与录音剪成带字幕混音的短剧成片",
+      "url": "https://github.com/zenstory-ai/drama-skills/tree/main/skills/short-drama-edit",
+      "category": "fullstack",
+      "tags": [
+        "短剧剪辑",
+        "剪辑单",
+        "字幕混音",
+        "成片导出",
+        "AI 视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 5969
+    },
+    {
+      "name": "AI Video Generation 多模型生成",
+      "desc": "经 inference.sh CLI 调用 40+ 模型做文/图/参考生视频与口型同步",
+      "url": "https://github.com/inference-sh/skills/tree/main/tools/video/ai-video-generation",
+      "category": "ai-video",
+      "tags": [
+        "多模型",
+        "文生视频",
+        "图生视频",
+        "lipsync",
+        "inference.sh"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 845
+    },
+    {
+      "name": "Video Shortform 短视频单镜头",
+      "desc": "用 Seedance 2、Kling、Veo、Sora 生成 3-10 秒短视频单镜头",
+      "url": "https://github.com/feimacode/open-design-agent-kit/tree/main/packages/content/assets/open-design/design-templates/video-shortform",
+      "category": "ai-video",
+      "tags": [
+        "短视频",
+        "单镜头",
+        "Seedance/Kling",
+        "dispatcher",
+        "AI 生成"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1273
     }
   ],
   "categories": [
