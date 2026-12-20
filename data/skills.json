@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:02:59.313Z",
+  "updatedAt": "2026-12-20T04:03:09.965Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -23006,6 +23006,312 @@
       "bg": "",
       "tool": "video",
       "hot": 1273
+    },
+    {
+      "name": "Stickman Video Director 火柴人白板动画导演",
+      "desc": "把脚本转成火柴人/白板动画 MP4，含 20 种风格与配音字幕",
+      "url": "https://github.com/doorlessai/stickman-video-director/tree/main/skills/directing-stickman-videos",
+      "category": "animation",
+      "tags": [
+        "火柴人动画",
+        "白板动画",
+        "脚本转视频",
+        "配音字幕",
+        "MG 动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 12700
+    },
+    {
+      "name": "Cinematic Poster 电影级海报构图",
+      "desc": "用 36 种电影构图版式生成海报，输出版式建议与生图提示词",
+      "url": "https://github.com/VaneAi888/vane-gpt-image-skills/tree/main/skills/vane-cinematic-poster",
+      "category": "image-gen",
+      "tags": [
+        "电影海报",
+        "构图版式",
+        "生图提示词",
+        "视觉设计",
+        "封面制作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2556
+    },
+    {
+      "name": "Unslop Anything UI 去味审查",
+      "desc": "审查并消除通用 AI 味界面，提供 review/treat/style 修复流程",
+      "url": "https://github.com/erkamyaman/unslop-anything/tree/main/skills/unslop-anything",
+      "category": "design",
+      "tags": [
+        "UI 审查",
+        "去 AI 味",
+        "设计修复",
+        "界面质感",
+        "前端设计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4631
+    },
+    {
+      "name": "Antislop Human 去 AI 腔文案",
+      "desc": "从文案层面清除 AI 腔与通用模板表达",
+      "url": "https://github.com/miqdadbadjuber/anti-slop/tree/main/skills/antislop-human",
+      "category": "humanizer",
+      "tags": [
+        "去 AI 味",
+        "文案润色",
+        "自然表达",
+        "模板化表达",
+        "文字改写"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 11643
+    },
+    {
+      "name": "STE80 Humanizer 简化英语去 AI 味",
+      "desc": "按 ASD-STE100 简化英语八成规则改写文本去 AI 味",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "category": "humanizer",
+      "tags": [
+        "去 AI 味",
+        "简化英语",
+        "ASD-STE100",
+        "英文写作",
+        "文本改写"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1424
+    },
+    {
+      "name": "WeWrite 公众号内容流水线",
+      "desc": "公众号全流程内容生产：热点选题、写稿、审稿到草稿箱",
+      "url": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-write",
+      "category": "methodology",
+      "tags": [
+        "公众号",
+        "选题",
+        "内容运营",
+        "写稿审稿",
+        "AI 办公"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 3894
+    },
+    {
+      "name": "公文起草 Gongwen Draft",
+      "desc": "只用给定素材起草公文防编造，300 篇语料校准文风",
+      "url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen-draft",
+      "category": "methodology",
+      "tags": [
+        "公文写作",
+        "素材约束",
+        "文风校准",
+        "AI 办公",
+        "格式规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1071
+    },
+    {
+      "name": "公文起草与规范化",
+      "desc": "Codex 公文起草与规范化，输出 Markdown 与国标 Word",
+      "url": "https://github.com/zhaohui-yang/official-document-drafting",
+      "category": "methodology",
+      "tags": [
+        "公文起草",
+        "国标格式",
+        "Word 输出",
+        "AI 办公",
+        "规范化"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 166
+    },
+    {
+      "name": "Explainer Video 爆款动画复刻",
+      "desc": "用 Three.js/Canvas 复刻 100+ 爆款 YouTube 动画频道风格",
+      "url": "https://github.com/doorlessai/explainer-video/tree/main/skills/explainer-video",
+      "category": "remotion",
+      "tags": [
+        "科普动画",
+        "Three.js",
+        "Canvas",
+        "风格复刻",
+        "MG 动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 3879
+    },
+    {
+      "name": "Audio to Subtitles 真实时间戳字幕",
+      "desc": "以最终音频流为唯一时间源生成真实时间戳字幕",
+      "url": "https://github.com/pluviobyte/rnskill/tree/main/skills/ra-audio-to-subtitles",
+      "category": "subtitle",
+      "tags": [
+        "字幕",
+        "时间戳",
+        "音频对齐",
+        "转录",
+        "视频后期"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1810
+    },
+    {
+      "name": "Video Short 成品短视频",
+      "desc": "原始录制到 B-roll、动效、字幕、音乐的成品 short",
+      "url": "https://github.com/petergyang/video-short/tree/main/skills/video-short",
+      "category": "fullstack",
+      "tags": [
+        "短视频",
+        "B-roll",
+        "节奏卡点",
+        "字幕音乐",
+        "视频剪辑"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 261
+    },
+    {
+      "name": "Story Studio 故事视频一条龙",
+      "desc": "历史人物故事写作到配音、分镜配图、剪映草稿一条龙",
+      "url": "https://github.com/konlu/story-studio",
+      "category": "fullstack",
+      "tags": [
+        "故事视频",
+        "配音",
+        "分镜配图",
+        "剪映草稿",
+        "全链路"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1777
+    },
+    {
+      "name": "Design With Images 参考图迭代设计",
+      "desc": "以参考图为锚点反复对照截图迭代，产出与视觉稿一致的设计",
+      "url": "https://github.com/dzhng/skills/tree/main/skills/visual/design-with-images",
+      "category": "design",
+      "tags": [
+        "参考图",
+        "设计还原",
+        "截图迭代",
+        "前端设计",
+        "视觉一致性"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1547
+    },
+    {
+      "name": "Craft Diorama 微缩场景提示词",
+      "desc": "把主题编译成 gpt-image 直出提示词，含中文排版规范与多种艺术风格",
+      "url": "https://github.com/FANzR-arch/Phil-design-skills/tree/main/craft-diorama-still-life",
+      "category": "image-gen",
+      "tags": [
+        "微缩场景",
+        "生图提示词",
+        "中文排版",
+        "艺术风格",
+        "静物"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 118
+    },
+    {
+      "name": "Excalidraw Skill 可编辑图表",
+      "desc": "生成可编辑 Excalidraw 图并导出 PNG/SVG/PDF，文本语法自动布局",
+      "url": "https://github.com/agents365-ai/365-skills/tree/main/plugins/excalidraw/skills/excalidraw-skill",
+      "category": "diagram",
+      "tags": [
+        "Excalidraw",
+        "可编辑图表",
+        "文本布局",
+        "导出",
+        "架构图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 115
+    },
+    {
+      "name": "Animate Expo 生产级界面动画",
+      "desc": "用 Expo/Reanimated 做生产级界面动效，面向设计工程师",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/animate-expo",
+      "category": "animation",
+      "tags": [
+        "Expo",
+        "Reanimated",
+        "界面动画",
+        "动效开发",
+        "设计工程"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 66794
+    },
+    {
+      "name": "Imagegen 前端网页生成",
+      "desc": "本地优先协作 AI 设计工作台，一句话生成网页/App 原型与宣传图",
+      "url": "https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web",
+      "category": "design",
+      "tags": [
+        "AI 设计工作台",
+        "网页原型",
+        "App 原型",
+        "宣传图",
+        "本地优先"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 112803
+    },
+    {
+      "name": "Writing Assistant 中文写作流水线",
+      "desc": "从模糊想法经挖掘、选题、框架到成稿的四阶段中文写作流水线",
+      "url": "https://github.com/yunshu0909/yunshu_skillshub/tree/master/writing/writing-assistant",
+      "category": "longform",
+      "tags": [
+        "中文写作",
+        "选题",
+        "写作框架",
+        "四阶段",
+        "成稿"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 799
     }
   ],
   "categories": [
