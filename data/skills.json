@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:03:09.965Z",
+  "updatedAt": "2026-12-21T04:04:15.700Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -23312,6 +23312,329 @@
       "bg": "",
       "tool": "writing",
       "hot": 799
+    },
+    {
+      "name": "Cinematic three.js Scenes 电影感三维场景",
+      "desc": "把参考图变成电影质感的实时 three.js 场景或预告片，含镜头语言与 4K 离线渲染",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents/tree/main/skills/threejs-cinematic-scenes",
+      "category": "animation",
+      "tags": [
+        "three.js",
+        "电影感",
+        "三维场景",
+        "镜头语言",
+        "预告片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 395
+    },
+    {
+      "name": "Scrolltide AI Studio 滚动动效网页",
+      "desc": "生成随滚动运动的网页：滚动影片、分层视差、自绘制路径并在桌面与手机校验",
+      "url": "https://github.com/scrolltide/ai-studio-skill/tree/main/skills/scrolltide-ai-studio",
+      "category": "animation",
+      "tags": [
+        "滚动动效",
+        "视差",
+        "网页动画",
+        "前端设计",
+        "响应式"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1684
+    },
+    {
+      "name": "Guizang Material Illustration 质感标注插画",
+      "desc": "把文章、图表截图或概念转成带标注的质感插画与图表美化，绘制前先查证冷知识",
+      "url": "https://github.com/op7418/guizang-material-illustration",
+      "category": "image-gen",
+      "tags": [
+        "质感插画",
+        "标注图示",
+        "图表美化",
+        "参考检索",
+        "封面配图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1333
+    },
+    {
+      "name": "Infographic Generator 品牌信息图规格",
+      "desc": "从任意内容或数据生成品牌信息图规格：版式、文案、数据可视化与配色方案",
+      "url": "https://github.com/Affitor/affiliate-skills/tree/main/skills/content/infographic-generator",
+      "category": "dataviz",
+      "tags": [
+        "信息图",
+        "数据可视化",
+        "品牌配色",
+        "版式设计",
+        "社媒图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 862
+    },
+    {
+      "name": "Data Visualization Expert 科研数据绘图",
+      "desc": "从 CSV/JSON/Excel 生成 matplotlib、seaborn、plotly、ggplot2 出版级绘图脚本",
+      "url": "https://github.com/beita6969/ScienceClaw/tree/main/skills/data-visualization-expert",
+      "category": "dataviz",
+      "tags": [
+        "科研绘图",
+        "matplotlib",
+        "数据可视化",
+        "统计图表",
+        "出版级"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1041
+    },
+    {
+      "name": "Expo Native UI 原生质感界面",
+      "desc": "用语义色、平台控件、媒体与响应式布局构建原生质感的 Expo 界面",
+      "url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui",
+      "category": "design",
+      "tags": [
+        "Expo",
+        "原生 UI",
+        "移动端",
+        "响应式",
+        "语义色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4431
+    },
+    {
+      "name": "Mobile App UI Design 移动应用界面设计",
+      "desc": "面向移动应用的界面设计技能，覆盖布局、组件与视觉规范",
+      "url": "https://github.com/ceorkm/mobile-app-ui-design",
+      "category": "design",
+      "tags": [
+        "移动应用",
+        "界面设计",
+        "UI 规范",
+        "布局",
+        "组件"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 750
+    },
+    {
+      "name": "Logo Designer 标志设计",
+      "desc": "按品牌定位设计标志，给出概念、字形与可交付的矢量方案",
+      "url": "https://github.com/luongnv89/skills/tree/main/skills/logo-designer",
+      "category": "design",
+      "tags": [
+        "标志设计",
+        "品牌",
+        "矢量图形",
+        "字形",
+        "视觉识别"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 152
+    },
+    {
+      "name": "Interior Design Expert 室内设计专家",
+      "desc": "按空间功能与风格给出室内布局、配色与软装搭配方案",
+      "url": "https://github.com/curiositech/some_claude_skills/tree/main/.claude/skills/interior-design-expert",
+      "category": "design",
+      "tags": [
+        "室内设计",
+        "空间布局",
+        "配色",
+        "软装",
+        "风格搭配"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 299
+    },
+    {
+      "name": "Animated Component Libraries 动效组件库",
+      "desc": "指导选用 Magic UI 等动画组件库，构建可访问且可控的页面动效",
+      "url": "https://github.com/freshtechbro/claudedesignskills/tree/main/.claude/skills/animated-component-libraries",
+      "category": "animation",
+      "tags": [
+        "动画组件",
+        "Magic UI",
+        "前端动效",
+        "可访问性",
+        "交互设计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1572
+    },
+    {
+      "name": "Aceternity UI 组件实现",
+      "desc": "预览真实注册表条目后再加入本地，构建可关闭的视觉层与交互组件",
+      "url": "https://github.com/secondsky/claude-skills/tree/main/plugins/aceternity-ui/skills/aceternity-ui",
+      "category": "design",
+      "tags": [
+        "Aceternity UI",
+        "组件库",
+        "交互组件",
+        "前端设计",
+        "视觉层"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 261
+    },
+    {
+      "name": "RW PhD Write 论文写作投稿入口",
+      "desc": "按研究材料与可核验来源组织科研文本，先判断必要性与位置再处理证据与表达",
+      "url": "https://github.com/ozrwayne/rw-research-skill/tree/main/skills/rw-phd-write",
+      "category": "longform",
+      "tags": [
+        "学术写作",
+        "论文投稿",
+        "证据核验",
+        "科研文本",
+        "写作流程"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 245
+    },
+    {
+      "name": "RW Peer Review 同行评审",
+      "desc": "按审稿标准审阅稿件，区分证据、论证与表达问题并给出可执行的评审意见",
+      "url": "https://github.com/ozrwayne/rw-research-skill/tree/main/skills/rw-peer-review",
+      "category": "methodology",
+      "tags": [
+        "同行评审",
+        "论文审阅",
+        "科研方法",
+        "论证评估",
+        "审稿意见"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 245
+    },
+    {
+      "name": "OMA Academic Writing 出版级学术英文",
+      "desc": "撰写、修订与审查出版级学术英文，句式清晰、动词准确、克制表达并核验主张",
+      "url": "https://github.com/first-fluke/oh-my-agent/tree/main/skills/oma-academic-writing",
+      "category": "longform",
+      "tags": [
+        "学术英文",
+        "出版级写作",
+        "反 AI 味",
+        "证据映射",
+        "论文润色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1526
+    },
+    {
+      "name": "Scientific Writing 科研论文写作",
+      "desc": "按 IMRaD 结构撰写论文、摘要、LaTeX 与审稿回复，规范基金申请与引用",
+      "url": "https://github.com/beita6969/ScienceClaw/tree/main/skills/scientific-writing",
+      "category": "methodology",
+      "tags": [
+        "科研写作",
+        "IMRaD",
+        "LaTeX",
+        "审稿回复",
+        "基金申请"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1041
+    },
+    {
+      "name": "GPT Code Video Skills 视频拆解与分镜提示词",
+      "desc": "把参考视频拆成镜头、分镜与重制提示词，并路由到合适的视频技能",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "category": "prompting",
+      "tags": [
+        "视频拆解",
+        "分镜",
+        "提示词",
+        "视频复刻",
+        "镜头分析"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1221
+    },
+    {
+      "name": "Wrap Anything 年度回顾视频",
+      "desc": "把个人数据做成 Wrapped 风格的竖屏年度回顾视频",
+      "url": "https://github.com/Butter-Creatives/wrap-anything/tree/main/skills/wrap-anything",
+      "category": "ai-video",
+      "tags": [
+        "年度回顾",
+        "数据视频",
+        "竖屏短视频",
+        "Wrapped",
+        "视频模板"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 404
+    },
+    {
+      "name": "Lumina SFX 离线音效工作室",
+      "desc": "从数千个可编辑音效中塑造并渲染音效，覆盖按键到风暴等场景",
+      "url": "https://github.com/LuminaBench/lumina-sfx",
+      "category": "fullstack",
+      "tags": [
+        "音效设计",
+        "声音素材",
+        "离线渲染",
+        "视频配音",
+        "转场音效"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 378
+    },
+    {
+      "name": "Create Short 竖屏短视频流水线",
+      "desc": "制作 9:16 竖屏短视频：前三秒钩子、逐字字幕、背景音乐与快切节奏",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers/tree/main/skills/create-short",
+      "category": "remotion",
+      "tags": [
+        "竖屏短视频",
+        "Remotion",
+        "逐字字幕",
+        "短视频钩子",
+        "快切节奏"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 227
     }
   ],
   "categories": [
