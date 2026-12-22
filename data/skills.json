@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:04:15.700Z",
+  "updatedAt": "2026-12-22T04:22:56.168Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -23635,6 +23635,550 @@
       "bg": "",
       "tool": "video",
       "hot": 227
+    },
+    {
+      "name": "PPT Agent Skill 咨询级演示文稿",
+      "desc": "六步流水线生成 PPT，26 种风格 + 18 种图表，导出 HTML 与可编辑 PPTX",
+      "url": "https://github.com/Akxan/ppt-agent-skill",
+      "category": "ppt",
+      "tags": [
+        "PPT",
+        "演示文稿",
+        "图表",
+        "可编辑PPTX",
+        "六步流水线"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 275
+    },
+    {
+      "name": "AntV AVA 数据可视化分析",
+      "desc": "连接文件或数据库查数并生成交互式图表，AntV 官方 2026 新开源可视化 Agent",
+      "url": "https://github.com/antvis/AVA/tree/ai/skills/ava",
+      "category": "dataviz",
+      "tags": [
+        "AntV",
+        "数据可视化",
+        "交互图表",
+        "数据分析",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1745
+    },
+    {
+      "name": "Visualise 图表与可视化生成",
+      "desc": "按设计系统与组件规范生成图表和可视化，含配色与排版约束",
+      "url": "https://github.com/bentossell/visualise",
+      "category": "diagram",
+      "tags": [
+        "可视化",
+        "图表",
+        "设计系统",
+        "配色规范",
+        "SVG"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 495
+    },
+    {
+      "name": "Nano Banana 2 图像生成 Skill",
+      "desc": "Nano Banana 2 图像生成 Skill 与 CLI，2026 高热度提示词工作流",
+      "url": "https://github.com/kingbootoshi/nano-banana-2-skill/tree/main/plugins/nano-banana/skills/nano-banana",
+      "category": "image-gen",
+      "tags": [
+        "Nano Banana",
+        "图像生成",
+        "提示词",
+        "CLI",
+        "一致性"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 430
+    },
+    {
+      "name": "Higgsfield Cinematic 电影感视觉",
+      "desc": "Higgsfield 电影感图像与 Seedance 视频提示词自动化，19 个技能矩阵之一",
+      "url": "https://github.com/AKCodez/higgsfield-claude-skills/tree/master/01-cinematic",
+      "category": "image-gen",
+      "tags": [
+        "Higgsfield",
+        "电影感",
+        "Seedance",
+        "提示词",
+        "广告"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 535
+    },
+    {
+      "name": "Icon Design 图标体系设计",
+      "desc": "匹配现有图标体系或绘制整套自定义图标，含 SVG 描摹与对齐校验",
+      "url": "https://github.com/Jaksenc/icon-design/tree/main/skills/icon-design",
+      "category": "design",
+      "tags": [
+        "图标",
+        "SVG",
+        "设计系统",
+        "描摹",
+        "UI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1068
+    },
+    {
+      "name": "Hire Your Mck 咨询级 PPT",
+      "desc": "麦肯锡式故事线 + 可编辑图表的咨询级演示文稿生成",
+      "url": "https://github.com/brianlee0113/hire-your-mck/tree/main/plugin/skills/hire-your-mck",
+      "category": "ppt",
+      "tags": [
+        "PPT",
+        "麦肯锡",
+        "咨询报告",
+        "可编辑图表",
+        "故事线"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2073
+    },
+    {
+      "name": "Beautify GitHub README 主页美化",
+      "desc": "重设计 GitHub README 主页并生成项目专属视觉资产",
+      "url": "https://github.com/oil-oil/beautify-github-readme/tree/main/skills/beautify-github-readme",
+      "category": "design",
+      "tags": [
+        "README",
+        "GitHub",
+        "开源项目",
+        "视觉资产",
+        "中文"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2114
+    },
+    {
+      "name": "Banana3 2.5D 视差动画",
+      "desc": "用 Nano Banana 3 原生 RGBA 分层把平面图做成 60fps 2.5D 视差短片",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "category": "animation",
+      "tags": [
+        "2.5D",
+        "视差",
+        "Nano Banana",
+        "RGBA分层",
+        "动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1381
+    },
+    {
+      "name": "Live2D Forge 立绘转交互",
+      "desc": "单张角色立绘转可交互 WebGPU Live2D，含七项校验器",
+      "url": "https://github.com/pengx17/live2d-forge",
+      "category": "animation",
+      "tags": [
+        "Live2D",
+        "角色立绘",
+        "WebGPU",
+        "交互",
+        "校验器"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 663
+    },
+    {
+      "name": "PixelCore 像素风场景生成",
+      "desc": "像素风场景、游戏、循环动画与海报生成，24KB 像素艺术规范",
+      "url": "https://github.com/xikhar/pixelcore/tree/main/skills/pixelcore",
+      "category": "image-gen",
+      "tags": [
+        "像素艺术",
+        "逐帧动画",
+        "海报",
+        "调色板",
+        "游戏素材"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3365
+    },
+    {
+      "name": "Figma Generate Design 设计生成",
+      "desc": "从代码或描述生成复用设计系统的 Figma 页面与组件库，Figma 官方出品",
+      "url": "https://github.com/figma/mcp-server-guide/tree/main/skills/figma-generate-design",
+      "category": "design",
+      "tags": [
+        "Figma",
+        "MCP",
+        "组件库",
+        "设计系统",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2649
+    },
+    {
+      "name": "Penguin Harness Writing 证据优先写作",
+      "desc": "证据优先的技术写作规范，要求声明与验证结果逐条对应",
+      "url": "https://github.com/Prism-Shadow/penguin-harness/tree/main/.agents/skills/penguin-harness-writing",
+      "category": "methodology",
+      "tags": [
+        "技术写作",
+        "证据优先",
+        "PR描述",
+        "可验证",
+        "文档"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 4091
+    },
+    {
+      "name": "OMD Humanize 多语种本地化润色",
+      "desc": "五语种本地化润色，AUDIT / REWRITE / LOCALE 三模式各语种独立改写",
+      "url": "https://github.com/kwakseongjae/oh-my-design/tree/main/.claude/skills/omd-humanize",
+      "category": "humanizer",
+      "tags": [
+        "多语种",
+        "本地化",
+        "润色",
+        "双语写作",
+        "文体"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 680
+    },
+    {
+      "name": "Book Translation 书籍长文翻译",
+      "desc": "书籍与长文档翻译，保结构、建术语表、分块并做一致性质检",
+      "url": "https://github.com/ChatAndBuild/chatchat-skills/tree/main/skills/book-translation",
+      "category": "longform",
+      "tags": [
+        "翻译",
+        "长文档",
+        "术语表",
+        "一致性",
+        "书籍"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 463
+    },
+    {
+      "name": "Sci Polish 学术英语两阶段润色",
+      "desc": "学术英语去 AI 痕迹 + 八维质量提升，严格保护 LaTeX 公式与引用",
+      "url": "https://github.com/ShZhao27208/Aut_Sci_Write/tree/main/skills/sci-polish",
+      "category": "methodology",
+      "tags": [
+        "学术写作",
+        "英语润色",
+        "LaTeX",
+        "评测脚本",
+        "SCI"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 313
+    },
+    {
+      "name": "Solo Founder Humanize 创始人叙事",
+      "desc": "创始人叙事文案工作流，voice-first 结构附 27KB 模式库",
+      "url": "https://github.com/whawkinsiv/solo-founder-skills/tree/main/skills/humanize",
+      "category": "humanizer",
+      "tags": [
+        "创始人叙事",
+        "品牌语气",
+        "文案",
+        "模式库",
+        "voice-first"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 279
+    },
+    {
+      "name": "Swyx Writing 非虚构写作方法论",
+      "desc": "知名作者 swyx 的非虚构写作方法：读者认知变化、三遍编辑与引用归属",
+      "url": "https://github.com/swyxio/skills/tree/main/swyx-writing",
+      "category": "methodology",
+      "tags": [
+        "非虚构写作",
+        "swyx",
+        "编辑流程",
+        "引用规范",
+        "认知"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 203
+    },
+    {
+      "name": "Fiction Studio 多智能体小说创作",
+      "desc": "多专家智能体协作完成小说从设定到定稿，含连续性检查与 10+ 模板",
+      "url": "https://github.com/tronghieu/agent-skills/tree/main/skills/fiction-studio",
+      "category": "longform",
+      "tags": [
+        "小说",
+        "多智能体",
+        "连续性检查",
+        "长篇",
+        "模板"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 140
+    },
+    {
+      "name": "Diataxis Writer 技术文档体系",
+      "desc": "Diátaxis 文档分类 + 简化技术英语 + AI 行文特征识别",
+      "url": "https://github.com/tronghieu/agent-skills/tree/main/skills/diataxis-writer",
+      "category": "methodology",
+      "tags": [
+        "Diataxis",
+        "技术文档",
+        "简化英语",
+        "文档分类",
+        "STE"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 140
+    },
+    {
+      "name": "Clinical Reports 临床报告写作",
+      "desc": "科研写作 80 技能之一，生成有安全边界的临床报告并做本地确定性校验",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-writer/tree/main/.claude/skills/clinical-reports",
+      "category": "methodology",
+      "tags": [
+        "临床报告",
+        "科研写作",
+        "安全边界",
+        "校验脚本",
+        "医学"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 2670
+    },
+    {
+      "name": "MD2Wechat 公众号排版发布",
+      "desc": "Markdown 转微信公众号排版 HTML，含 AI 配图、预览与草稿创建",
+      "url": "https://github.com/geekjourneyx/md2wechat-skill/tree/main/skills/md2wechat",
+      "category": "longform",
+      "tags": [
+        "公众号",
+        "Markdown",
+        "排版",
+        "AI配图",
+        "发布"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 3862
+    },
+    {
+      "name": "AI 漫剧全流程导演",
+      "desc": "21 题材 AI 漫剧全流程：一句话点子到企划、资产库、分集剧本与发布包",
+      "url": "https://github.com/zhanghao123vip/ai-manju-skills/tree/main/skills/xuanhuan-manju",
+      "category": "prompting",
+      "tags": [
+        "漫剧",
+        "分集剧本",
+        "导演手册",
+        "资产库",
+        "短剧"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1183
+    },
+    {
+      "name": "BB Video 纯代码视频创作",
+      "desc": "HTML/Canvas 逐帧渲染 + 代码合成音效，37 种视觉风格含中文触发词",
+      "url": "https://github.com/BubbleBrainBB/BB-Video/tree/main/skills/bb-video",
+      "category": "prompting",
+      "tags": [
+        "纯代码视频",
+        "Canvas",
+        "37种风格",
+        "音效合成",
+        "中文触发词"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 307
+    },
+    {
+      "name": "Fal AI 分镜到短片",
+      "desc": "分镜到短片全流程：连续性锚定、逐镜生成、音画装配与 QA 交付",
+      "url": "https://github.com/fal-ai-community/skills/tree/main/skills/storyboard-to-short-film",
+      "category": "fullstack",
+      "tags": [
+        "fal.ai",
+        "分镜",
+        "短片",
+        "连续性",
+        "官方社区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 299
+    },
+    {
+      "name": "阿里云 Wan 数字人视频",
+      "desc": "单张人像图 + 音频生成说话、唱歌、演讲数字人视频，基于 wan2.2-s2v",
+      "url": "https://github.com/cinience/alicloud-skills/tree/main/skills/ai/video/aliyun-wan-digital-human",
+      "category": "ai-video",
+      "tags": [
+        "数字人",
+        "阿里云",
+        "wan2.2",
+        "口播",
+        "演讲"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 396
+    },
+    {
+      "name": "Video Edit Reels 精剪",
+      "desc": "原始口播素材到精品 Reel：多机位择优、4K punch-in、去背景文字与逐点校验",
+      "url": "https://github.com/tenfoldmarc/video-edit-skill",
+      "category": "fullstack",
+      "tags": [
+        "剪辑",
+        "Reels",
+        "多机位",
+        "punch-in",
+        "逐点校验"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 222
+    },
+    {
+      "name": "OpenFilm 开源影片生产",
+      "desc": "与编码智能体协作的开源影片生产 Agent，含 Blender、浏览器、剪辑等插件技能",
+      "url": "https://github.com/openfilm/openfilm/tree/main/plugins/film/skills/film",
+      "category": "fullstack",
+      "tags": [
+        "影片生产",
+        "Blender",
+        "插件技能",
+        "开源",
+        "剪辑"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 11040
+    },
+    {
+      "name": "Popost 爆款视频翻拍",
+      "desc": "从十余个平台链接反解并翻拍爆款视频与图文帖",
+      "url": "https://github.com/PopostAI/popost/tree/main/skills/popost",
+      "category": "ai-video",
+      "tags": [
+        "爆款翻拍",
+        "内容平台",
+        "钩子",
+        "选题",
+        "成片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 7955
+    },
+    {
+      "name": "Raea 万物渲染引擎",
+      "desc": "Render Anything Engine：用 React 与 TypeScript 生成视频、动态图形与 3D",
+      "url": "https://github.com/shinyobjectz/raea/tree/main/skills/raea",
+      "category": "remotion",
+      "tags": [
+        "渲染引擎",
+        "React",
+        "动态图形",
+        "3D",
+        "TypeScript"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 6489
+    },
+    {
+      "name": "Motion Graphics Director 动态图形导演",
+      "desc": "规划、执导并产出代码绘制的 2D/3D 动态图形与剪辑，53KB 密集指令",
+      "url": "https://github.com/mattypark/Motion-graphics-skill/tree/main/skills/motion-video-director",
+      "category": "prompting",
+      "tags": [
+        "动态图形",
+        "导演",
+        "2D/3D",
+        "代码绘制",
+        "剪辑"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 330
+    },
+    {
+      "name": "Real SFX 真实音效匹配",
+      "desc": "为动态视频按节拍匹配真实录制音效，49.6KB 声音设计规则",
+      "url": "https://github.com/Clipwing/skills/tree/main/skills/real-sfx",
+      "category": "dubbing",
+      "tags": [
+        "音效",
+        "声音设计",
+        "节拍匹配",
+        "后期",
+        "官方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 383
     }
   ],
   "categories": [
