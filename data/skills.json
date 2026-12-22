@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:22:56.168Z",
+  "updatedAt": "2026-12-22T04:37:21.543Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -15,7 +15,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 31080
+      "hot": 31601
     },
     {
       "name": "Codex PPT",
@@ -31,7 +31,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 8447
+      "hot": 8641
     },
     {
       "name": "NanoBanana PPT",
@@ -47,7 +47,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3413
+      "hot": 3456
     },
     {
       "name": "PPT Master",
@@ -62,7 +62,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 83292
+      "hot": 86102
     },
     {
       "name": "Make Slide",
@@ -77,7 +77,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 147
+      "hot": 148
     },
     {
       "name": "PowerPoint Skill",
@@ -92,7 +92,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 136
+      "hot": 138
     },
     {
       "name": "Deckset Skill",
@@ -139,7 +139,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1427
+      "hot": 1460
     },
     {
       "name": "Motion Design Skill",
@@ -155,7 +155,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4299
+      "hot": 4885
     },
     {
       "name": "Motion Skills 合集",
@@ -170,7 +170,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2799
+      "hot": 3513
     },
     {
       "name": "AI Animation Skill",
@@ -185,7 +185,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 639
+      "hot": 642
     },
     {
       "name": "AI Animation 合集",
@@ -200,7 +200,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1919
+      "hot": 1980
     },
     {
       "name": "Generative Illustration",
@@ -215,7 +215,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 10
+      "hot": 11
     },
     {
       "name": "WebGL Animation",
@@ -231,7 +231,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 83
+      "hot": 92
     },
     {
       "name": "Pixel Art Studio",
@@ -247,7 +247,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 140
+      "hot": 153
     },
     {
       "name": "Blender Skills",
@@ -263,7 +263,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 458
+      "hot": 512
     },
     {
       "name": "Nano Banana Pro Prompts",
@@ -278,7 +278,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1928
+      "hot": 1955
     },
     {
       "name": "Ultimate AI Media Generator",
@@ -294,7 +294,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 126
+      "hot": 133
     },
     {
       "name": "ComfyUI Workflow Skill",
@@ -310,7 +310,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 465
+      "hot": 468
     },
     {
       "name": "ComfyUI Skills (OpenClaw)",
@@ -356,7 +356,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5416
+      "hot": 5472
     },
     {
       "name": "Axton Obsidian Visual",
@@ -372,7 +372,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3699
+      "hot": 3704
     },
     {
       "name": "Excalidraw Skill (Robonuggets)",
@@ -420,7 +420,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 7706
+      "hot": 7785
     },
     {
       "name": "Fireworks Tech Graph",
@@ -436,7 +436,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 12152
+      "hot": 12232
     },
     {
       "name": "Best Skills 合集",
@@ -452,7 +452,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3280
+      "hot": 3316
     },
     {
       "name": "Chart Visualization Skills",
@@ -468,7 +468,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 549
+      "hot": 557
     },
     {
       "name": "Claude Infographic Charts",
@@ -500,7 +500,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28305
+      "hot": 28616
     },
     {
       "name": "Design Buddy",
@@ -517,7 +517,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 190
+      "hot": 191
     },
     {
       "name": "Anthropic 官方 Skills",
@@ -534,7 +534,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205881
+      "hot": 210624
     },
     {
       "name": "Video Shotcraft",
@@ -550,7 +550,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 25862
+      "hot": 28304
     },
     {
       "name": "Remotion Video Skill",
@@ -566,7 +566,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 495
+      "hot": 499
     },
     {
       "name": "Visual Skills",
@@ -582,7 +582,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 854
+      "hot": 977
     },
     {
       "name": "Video Prompting",
@@ -598,7 +598,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 201
+      "hot": 207
     },
     {
       "name": "AI Video Skill (AITuber)",
@@ -631,7 +631,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "文字转语音",
@@ -647,7 +647,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Claude Remotion Skill",
@@ -663,7 +663,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1655
+      "hot": 1926
     },
     {
       "name": "Remotion 官方 Skills",
@@ -680,7 +680,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "烧字幕",
@@ -696,7 +696,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "视频配音",
@@ -711,7 +711,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "视频转文字",
@@ -726,7 +726,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "多机位配音",
@@ -741,7 +741,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "翻译字幕",
@@ -756,7 +756,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "视频剪辑",
@@ -771,7 +771,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Video Skills",
@@ -787,7 +787,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 80
+      "hot": 81
     },
     {
       "name": "画中画视频",
@@ -802,7 +802,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "屏幕录制",
@@ -817,7 +817,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Openwrite",
@@ -833,7 +833,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1086
+      "hot": 1124
     },
     {
       "name": "oh-story",
@@ -849,7 +849,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 9250
+      "hot": 9647
     },
     {
       "name": "AI Fiction Writer",
@@ -865,7 +865,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 81
+      "hot": 91
     },
     {
       "name": "Writing Agent",
@@ -881,7 +881,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 472
+      "hot": 481
     },
     {
       "name": "AIWriteX",
@@ -897,7 +897,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2389
+      "hot": 2470
     },
     {
       "name": "WeChat Skill",
@@ -912,7 +912,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 147
+      "hot": 150
     },
     {
       "name": "Humanizer",
@@ -927,7 +927,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 78379
+      "hot": 83318
     },
     {
       "name": "Humanizer-zh",
@@ -942,7 +942,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 24581
+      "hot": 25365
     },
     {
       "name": "说人话",
@@ -957,7 +957,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2994
+      "hot": 3149
     },
     {
       "name": "AI Flavor Remover",
@@ -972,7 +972,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1219
+      "hot": 1223
     },
     {
       "name": "De-AI Tone",
@@ -1015,7 +1015,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 987
+      "hot": 1178
     },
     {
       "name": "Speak Human TW",
@@ -1030,7 +1030,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1249
+      "hot": 1294
     },
     {
       "name": "De-AI Prompt Enhancer",
@@ -1045,7 +1045,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1035
+      "hot": 1074
     },
     {
       "name": "Distilled Novel Toolbox",
@@ -1060,7 +1060,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 194
+      "hot": 195
     },
     {
       "name": "Chinese WebNovel Skill",
@@ -1075,7 +1075,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1129
+      "hot": 1195
     },
     {
       "name": "Writer DNA",
@@ -1090,7 +1090,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 120
+      "hot": 122
     },
     {
       "name": "3brown1blue",
@@ -1103,7 +1103,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 63
+      "hot": 71
     },
     {
       "name": "Agnes Ai Generation Skill",
@@ -1116,7 +1116,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 433
+      "hot": 431
     },
     {
       "name": "Ai Game Art Pipeline Skill",
@@ -1129,7 +1129,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 315
+      "hot": 299
     },
     {
       "name": "Ai Media Generator Skill",
@@ -1142,7 +1142,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 283
+      "hot": 287
     },
     {
       "name": "Ai Shortfilm Prompts Skill",
@@ -1155,7 +1155,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 595
+      "hot": 631
     },
     {
       "name": "Ai Visual Director Skill",
@@ -1168,7 +1168,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 191
+      "hot": 196
     },
     {
       "name": "Bananahub Skill",
@@ -1194,7 +1194,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 72
+      "hot": 79
     },
     {
       "name": "Remotion Skills - Remotion 最佳实践技能库",
@@ -1207,7 +1207,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 164
+      "hot": 163
     },
     {
       "name": "Cartoon Synth Skill",
@@ -1220,7 +1220,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2
+      "hot": 3
     },
     {
       "name": "Cc Blender Skill",
@@ -1233,7 +1233,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 234
+      "hot": 263
     },
     {
       "name": "Cc Nano Banana",
@@ -1246,7 +1246,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 387
+      "hot": 394
     },
     {
       "name": "Character Animation Creator Skill",
@@ -1259,7 +1259,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 378
+      "hot": 387
     },
     {
       "name": "Claude Art Skill",
@@ -1286,7 +1286,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2983
+      "hot": 3117
     },
     {
       "name": "Claude Real Video",
@@ -1300,7 +1300,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2385
+      "hot": 2461
     },
     {
       "name": "Dashmotion",
@@ -1313,7 +1313,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 210
+      "hot": 215
     },
     {
       "name": "Document Illustrator Skill",
@@ -1326,7 +1326,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 616
+      "hot": 614
     },
     {
       "name": "Fpv Video Prompting Skill",
@@ -1353,7 +1353,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 836
+      "hot": 842
     },
     {
       "name": "Generative Media Skills",
@@ -1366,7 +1366,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 71
+      "hot": 87
     },
     {
       "name": "Google Genai Skills",
@@ -1392,7 +1392,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 471
+      "hot": 475
     },
     {
       "name": "Haidrrrry Remotion Skill",
@@ -1405,7 +1405,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1655
+      "hot": 1926
     },
     {
       "name": "Heygen Hyperframes Launches",
@@ -1418,7 +1418,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 763
+      "hot": 777
     },
     {
       "name": "HeyGen Skills",
@@ -1431,7 +1431,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 592
+      "hot": 618
     },
     {
       "name": "Hyperframes",
@@ -1444,7 +1444,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 97517
+      "hot": 111644
     },
     {
       "name": "Ad Video Skills",
@@ -1458,7 +1458,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 27
+      "hot": 30
     },
     {
       "name": "Data Animation Skills",
@@ -1471,7 +1471,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 28
+      "hot": 37
     },
     {
       "name": "E-Commerce Video Skills",
@@ -1485,7 +1485,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 20
+      "hot": 22
     },
     {
       "name": "Explainer Video Skills",
@@ -1499,7 +1499,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 218
+      "hot": 285
     },
     {
       "name": "Kinetic Typography Skills",
@@ -1512,7 +1512,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 52
+      "hot": 61
     },
     {
       "name": "Manim Skills",
@@ -1525,7 +1525,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 33
+      "hot": 34
     },
     {
       "name": "Map Animation Skills",
@@ -1538,7 +1538,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 37
+      "hot": 48
     },
     {
       "name": "Motion Design Skills",
@@ -1551,7 +1551,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 312
+      "hot": 352
     },
     {
       "name": "Text Message Video Skills",
@@ -1565,7 +1565,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 10
+      "hot": 11
     },
     {
       "name": "TikTok Video Skills",
@@ -1579,7 +1579,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 47
+      "hot": 58
     },
     {
       "name": "Web Animation Skills",
@@ -1592,7 +1592,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 133
+      "hot": 144
     },
     {
       "name": "YouTube Video Skills",
@@ -1606,7 +1606,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 8
+      "hot": 10
     },
     {
       "name": "Interactive Class Diagram Generator",
@@ -1658,7 +1658,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 622
+      "hot": 715
     },
     {
       "name": "Lanshu Animated Architecture Diagram",
@@ -1671,7 +1671,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1073
+      "hot": 1085
     },
     {
       "name": "Leoyeai Seedance Skills",
@@ -1684,7 +1684,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 68
+      "hot": 73
     },
     {
       "name": "Lovart",
@@ -1697,7 +1697,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 162
+      "hot": 166
     },
     {
       "name": "Motion Anything",
@@ -1710,7 +1710,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1164
+      "hot": 1202
     },
     {
       "name": "Motion Dev Animations Skill",
@@ -1723,7 +1723,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 250
+      "hot": 256
     },
     {
       "name": "Nano Banana Pro Prompts Skill",
@@ -1736,7 +1736,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1928
+      "hot": 1955
     },
     {
       "name": "Nano Image Generator Skill",
@@ -1775,7 +1775,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2778
+      "hot": 2819
     },
     {
       "name": "Portrait Prompt Generator Skill",
@@ -1788,7 +1788,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1542
+      "hot": 1548
     },
     {
       "name": "Power Design Skill",
@@ -1801,7 +1801,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 831
+      "hot": 846
     },
     {
       "name": "Mondo Style Design Generator",
@@ -1814,7 +1814,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1447
+      "hot": 1477
     },
     {
       "name": "Remotion Bits",
@@ -1827,7 +1827,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 525
+      "hot": 531
     },
     {
       "name": "Remotion Custom Transitions",
@@ -1840,7 +1840,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 72
+      "hot": 74
     },
     {
       "name": "Robonuggets Seedance Skill",
@@ -1866,7 +1866,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3058
+      "hot": 3090
     },
     {
       "name": "Seedance Viral Forge",
@@ -1892,7 +1892,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 4658
+      "hot": 4687
     },
     {
       "name": "Spine Animation Ai",
@@ -1905,7 +1905,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 883
+      "hot": 919
     },
     {
       "name": "Tvc Director Skill",
@@ -1918,7 +1918,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 378
+      "hot": 389
     },
     {
       "name": "Vibe Creating Skill",
@@ -1931,7 +1931,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 170
+      "hot": 171
     },
     {
       "name": "Vibe Motion Skills",
@@ -1944,7 +1944,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2585
+      "hot": 2998
     },
     {
       "name": "Video Production Buddy",
@@ -1972,7 +1972,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1931
+      "hot": 1949
     },
     {
       "name": "Videodb Skills",
@@ -1986,7 +1986,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 161
+      "hot": 163
     },
     {
       "name": "Vox Director Skill",
@@ -1999,7 +1999,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3492
+      "hot": 3707
     },
     {
       "name": "Whiteboard Animation Skills",
@@ -2012,7 +2012,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 77
+      "hot": 78
     },
     {
       "name": "Manim Skill for Claude Code",
@@ -2025,7 +2025,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 235
+      "hot": 249
     },
     {
       "name": "Z-Image Generation",
@@ -2051,7 +2051,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 161
+      "hot": 145
     },
     {
       "name": "DaisyWriter",
@@ -2077,7 +2077,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 993
+      "hot": 1033
     },
     {
       "name": "Lorn.NovelWriteSkills",
@@ -2091,7 +2091,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 267
+      "hot": 270
     },
     {
       "name": "Novel Control Station Skill",
@@ -2105,7 +2105,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 436
+      "hot": 439
     },
     {
       "name": "NovelForge",
@@ -2119,7 +2119,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1301
+      "hot": 1313
     },
     {
       "name": "Academic Humanizer",
@@ -2132,7 +2132,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 7338
+      "hot": 7887
     },
     {
       "name": "Agent Xiaohongshu Workbench",
@@ -2145,7 +2145,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 185
+      "hot": 189
     },
     {
       "name": "Ai Novelist",
@@ -2172,7 +2172,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 733
+      "hot": 759
     },
     {
       "name": "Anti-AI-Slop Writing Skill",
@@ -2185,7 +2185,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 646
+      "hot": 678
     },
     {
       "name": "Avoid Ai Writing",
@@ -2198,7 +2198,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6600
+      "hot": 6856
     },
     {
       "name": "Best AI Humanizer Handbook",
@@ -2212,7 +2212,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 360
+      "hot": 359
     },
     {
       "name": "Chinese Novelist Skill",
@@ -2226,7 +2226,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6158
+      "hot": 6618
     },
     {
       "name": "5 Skills That Fix Claude's Writing",
@@ -2239,7 +2239,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 208
+      "hot": 266
     },
     {
       "name": "Econ Writing Skill",
@@ -2252,7 +2252,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 779
+      "hot": 802
     },
     {
       "name": "Human Writing",
@@ -2265,7 +2265,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 4896
+      "hot": 5062
     },
     {
       "name": "Humanizer Br",
@@ -2291,7 +2291,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 240
+      "hot": 257
     },
     {
       "name": "Humanizer-ZH-Academic：中文学术写作去AI味指南",
@@ -2304,7 +2304,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 407
+      "hot": 426
     },
     {
       "name": "Liurun Bookwriter Skills",
@@ -2318,7 +2318,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 296
+      "hot": 298
     },
     {
       "name": "Natural Japanese",
@@ -2331,7 +2331,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2112
+      "hot": 2146
     },
     {
       "name": "No Ai Slop Writing Rules",
@@ -2344,7 +2344,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 721
+      "hot": 724
     },
     {
       "name": "Novel Creator Skill",
@@ -2358,7 +2358,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 745
+      "hot": 752
     },
     {
       "name": "Novel-Harness",
@@ -2386,7 +2386,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 962
+      "hot": 966
     },
     {
       "name": "Novel Writing Framework",
@@ -2400,7 +2400,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 284
+      "hot": 287
     },
     {
       "name": "公文写作",
@@ -2413,7 +2413,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 491
+      "hot": 509
     },
     {
       "name": "Official Document Writing Skill",
@@ -2439,7 +2439,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 395
+      "hot": 399
     },
     {
       "name": "须弥写作 (Sumeru Writing)",
@@ -2452,7 +2452,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 254
+      "hot": 266
     },
     {
       "name": "Tianming Skill",
@@ -2465,7 +2465,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 162
+      "hot": 165
     },
     {
       "name": "台灣正式文件撰寫助手",
@@ -2478,7 +2478,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 211
+      "hot": 212
     },
     {
       "name": "Ux Writing Skill",
@@ -2491,7 +2491,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 277
+      "hot": 290
     },
     {
       "name": "Webnovel Writer",
@@ -2505,7 +2505,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 8161
+      "hot": 8252
     },
     {
       "name": "WeChat Article Publisher Skill",
@@ -2531,7 +2531,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 793
+      "hot": 813
     },
     {
       "name": "Wechat Publisher",
@@ -2544,7 +2544,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 123
+      "hot": 126
     },
     {
       "name": "WeChat Writing Team",
@@ -2557,7 +2557,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 49
+      "hot": 50
     },
     {
       "name": "Wjs Burning Subtitles",
@@ -2572,7 +2572,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Converting Text To Video",
@@ -2587,7 +2587,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Dubbing Video",
@@ -2602,7 +2602,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Editing Multicam",
@@ -2617,7 +2617,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Localizing Video",
@@ -2632,7 +2632,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Overlaying Video",
@@ -2647,7 +2647,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Reframing Video",
@@ -2662,7 +2662,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Segmenting Video",
@@ -2677,7 +2677,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Syncing Multicam",
@@ -2692,7 +2692,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Transcribing Audio",
@@ -2707,7 +2707,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Translating Subtitles",
@@ -2722,7 +2722,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Wjs Uploading Video",
@@ -2737,7 +2737,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "VoiceDrop",
@@ -2752,7 +2752,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "VoiceDrop Cover Selection",
@@ -2767,7 +2767,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "VoiceDrop 文章后处理",
@@ -2782,7 +2782,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 151
     },
     {
       "name": "Remotion Best Practices",
@@ -2797,7 +2797,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Captions",
@@ -2812,7 +2812,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Create",
@@ -2827,7 +2827,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Docs",
@@ -2842,7 +2842,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Interactivity",
@@ -2857,7 +2857,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Maps",
@@ -2872,7 +2872,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Markup",
@@ -2887,7 +2887,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Multimedia",
@@ -2902,7 +2902,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Render",
@@ -2917,7 +2917,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Saas",
@@ -2932,7 +2932,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Remotion Studio",
@@ -2947,7 +2947,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "Upgrade Remotion",
@@ -2962,7 +2962,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9009
+      "hot": 9956
     },
     {
       "name": "知识讲解视频生成器",
@@ -2977,7 +2977,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 80
+      "hot": 81
     },
     {
       "name": "Lottie 动画讲解短视频生成器",
@@ -2992,7 +2992,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 80
+      "hot": 81
     },
     {
       "name": "Tumblr Post Video Generator",
@@ -3007,7 +3007,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 80
+      "hot": 81
     },
     {
       "name": "Frontend Slides",
@@ -3023,7 +3023,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 34101
+      "hot": 34895
     },
     {
       "name": "HTML PPT Studio",
@@ -3039,7 +3039,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 9380
+      "hot": 9499
     },
     {
       "name": "PPT Agent Skills",
@@ -3055,7 +3055,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 935
+      "hot": 936
     },
     {
       "name": "Claude Office Skills",
@@ -3071,7 +3071,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 853
+      "hot": 857
     },
     {
       "name": "McKinsey PPTX",
@@ -3119,7 +3119,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 11183
+      "hot": 11365
     },
     {
       "name": "Research Writing Skill",
@@ -3135,7 +3135,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3756
+      "hot": 3808
     },
     {
       "name": "Academic Paper (ARS)",
@@ -3151,7 +3151,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 60081
+      "hot": 61427
     },
     {
       "name": "Clipify",
@@ -3167,7 +3167,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 720
+      "hot": 735
     },
     {
       "name": "花叔 Design",
@@ -3184,7 +3184,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 31919
+      "hot": 32668
     },
     {
       "name": "Dashi PPT",
@@ -3200,7 +3200,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 11666
+      "hot": 12000
     },
     {
       "name": "Apple Bento Grid",
@@ -3216,7 +3216,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 255
+      "hot": 258
     },
     {
       "name": "Baseline UI",
@@ -3232,7 +3232,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 11977
+      "hot": 12526
     },
     {
       "name": "小互公众号排版",
@@ -3264,7 +3264,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 13641
+      "hot": 13895
     },
     {
       "name": "女娲 · 造人术",
@@ -3280,7 +3280,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 40014
+      "hot": 40967
     },
     {
       "name": "Video Use",
@@ -3296,7 +3296,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 32053
+      "hot": 32632
     },
     {
       "name": "OpenEdit 视频剪辑",
@@ -3312,7 +3312,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1876
+      "hot": 1888
     },
     {
       "name": "口播视频精剪",
@@ -3344,7 +3344,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1958
+      "hot": 1963
     },
     {
       "name": "Scientific Writing 科研写作",
@@ -3360,7 +3360,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 59977
+      "hot": 61282
     },
     {
       "name": "Scientific Schematics 科研配图",
@@ -3376,7 +3376,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 59977
+      "hot": 61282
     },
     {
       "name": "Stop Slop 去 AI 味",
@@ -3392,7 +3392,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 19506
+      "hot": 19770
     },
     {
       "name": "ljg-writes 中文写作引擎",
@@ -3408,7 +3408,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 7875
+      "hot": 7929
     },
     {
       "name": "Claude Blog 博客写作",
@@ -3424,7 +3424,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3039
+      "hot": 3177
     },
     {
       "name": "Anthropic Frontend Design",
@@ -3440,7 +3440,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "Anthropic Canvas Design",
@@ -3456,7 +3456,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "KrillinAI 字幕",
@@ -3472,7 +3472,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 14976
+      "hot": 2
     },
     {
       "name": "KrillinAI 配音",
@@ -3488,7 +3488,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 14976
+      "hot": 2
     },
     {
       "name": "Algorithmic Art (官方)",
@@ -3504,7 +3504,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "PPTX (官方)",
@@ -3520,7 +3520,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "Brand Guidelines (官方)",
@@ -3536,7 +3536,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "Theme Factory (官方)",
@@ -3552,7 +3552,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "Web Artifacts Builder (官方)",
@@ -3568,7 +3568,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "DOCX (官方)",
@@ -3584,7 +3584,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "Doc Co-Authoring (官方)",
@@ -3600,7 +3600,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "AI Motion Director",
@@ -3616,7 +3616,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 729
+      "hot": 737
     },
     {
       "name": "Dark SaaS Magic Video",
@@ -3632,7 +3632,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 729
+      "hot": 737
     },
     {
       "name": "Diagram Design",
@@ -3649,7 +3649,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 80763
+      "hot": 83443
     },
     {
       "name": "PDF 处理（Anthropic 官方）",
@@ -3666,7 +3666,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "内部沟通写作（Anthropic 官方）",
@@ -3683,7 +3683,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "网文长篇写作 oh-story",
@@ -3700,7 +3700,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 9250
+      "hot": 9647
     },
     {
       "name": "OpenClaw Video Toolkit",
@@ -3717,7 +3717,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2983
+      "hot": 3118
     },
     {
       "name": "i-have-adhd 输出整形",
@@ -3733,7 +3733,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 65529
+      "hot": 67369
     },
     {
       "name": "Agent Sprite Forge",
@@ -3750,7 +3750,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6650
+      "hot": 6937
     },
     {
       "name": "Text-to-Lottie",
@@ -3767,7 +3767,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5882
+      "hot": 5930
     },
     {
       "name": "Logo Generator",
@@ -3784,7 +3784,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2440
+      "hot": 2460
     },
     {
       "name": "归藏社媒卡片",
@@ -3801,7 +3801,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 8452
+      "hot": 8610
     },
     {
       "name": "Superpowers · 写作计划",
@@ -3818,7 +3818,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 334992
+      "hot": 341935
     },
     {
       "name": "Matt Pocock · Grill Me",
@@ -3835,7 +3835,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 342817
+      "hot": 354797
     },
     {
       "name": "VideoCut 字幕",
@@ -3852,7 +3852,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 304
+      "hot": 305
     },
     {
       "name": "DeerFlow PPT 生成",
@@ -3868,7 +3868,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 86266
+      "hot": 86691
     },
     {
       "name": "DeerFlow 图像生成",
@@ -3884,7 +3884,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 86266
+      "hot": 86691
     },
     {
       "name": "Web Design Engineer",
@@ -3900,7 +3900,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 16440
+      "hot": 17032
     },
     {
       "name": "DeerFlow 视频生成",
@@ -3916,7 +3916,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 86266
+      "hot": 86691
     },
     {
       "name": "Web Video Presentation",
@@ -3932,7 +3932,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 16440
+      "hot": 17032
     },
     {
       "name": "Content Research Writer",
@@ -3948,7 +3948,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2032
+      "hot": 2042
     },
     {
       "name": "Conversion Copywriting",
@@ -3964,7 +3964,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 65213
+      "hot": 67660
     },
     {
       "name": "ML Paper Writing",
@@ -3980,7 +3980,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 15107
+      "hot": 15365
     },
     {
       "name": "DBS 内容创作诊断",
@@ -3996,7 +3996,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 11700
+      "hot": 11797
     },
     {
       "name": "Gorden PPT 技能",
@@ -4012,7 +4012,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4462
+      "hot": 4649
     },
     {
       "name": "Ian 小黑正文配图",
@@ -4028,7 +4028,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 13484
+      "hot": 13614
     },
     {
       "name": "GPT Image 2 生图",
@@ -4044,7 +4044,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6312
+      "hot": 6399
     },
     {
       "name": "Impeccable 前端设计",
@@ -4060,7 +4060,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 124060
+      "hot": 129354
     },
     {
       "name": "Taste 反模板前端",
@@ -4076,7 +4076,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 127142
+      "hot": 132134
     },
     {
       "name": "科研论文写作",
@@ -4092,7 +4092,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 8905
+      "hot": 9167
     },
     {
       "name": "麦肯锡 PPT 设计系统",
@@ -4108,7 +4108,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 360
+      "hot": 380
     },
     {
       "name": "设计奖项匹配",
@@ -4124,7 +4124,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 711
+      "hot": 663
     },
     {
       "name": "Vega 数据图表",
@@ -4140,7 +4140,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3436
+      "hot": 3441
     },
     {
       "name": "乔木智能视频导演",
@@ -4156,7 +4156,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 393
+      "hot": 397
     },
     {
       "name": "故事转手绘动画",
@@ -4172,7 +4172,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2595
+      "hot": 2631
     },
     {
       "name": "Archify 架构图",
@@ -4187,7 +4187,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 106272
+      "hot": 113075
     },
     {
       "name": "Banana 图像创意总监",
@@ -4202,7 +4202,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1303
+      "hot": 1333
     },
     {
       "name": "学术 PPT 结构师",
@@ -4217,7 +4217,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1825
+      "hot": 1923
     },
     {
       "name": "Pretty Mermaid 美化",
@@ -4232,7 +4232,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1609
+      "hot": 1621
     },
     {
       "name": "Effective HTML 原型",
@@ -4247,7 +4247,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4410
+      "hot": 4474
     },
     {
       "name": "NotebookLM 研究写作",
@@ -4262,7 +4262,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 512
+      "hot": 518
     },
     {
       "name": "Pexo AI 视频工厂",
@@ -4277,7 +4277,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 844
+      "hot": 845
     },
     {
       "name": "IP as Logo",
@@ -4293,7 +4293,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6851
+      "hot": 6931
     },
     {
       "name": "女性人像提示词导演",
@@ -4309,7 +4309,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1827
+      "hot": 1854
     },
     {
       "name": "极简 Zine 海报",
@@ -4325,7 +4325,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 7597
+      "hot": 7629
     },
     {
       "name": "PPT Image First",
@@ -4341,7 +4341,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1258
+      "hot": 1256
     },
     {
       "name": "图片转可编辑 PPT",
@@ -4357,7 +4357,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3667
+      "hot": 3763
     },
     {
       "name": "Deep Research",
@@ -4373,7 +4373,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1240
+      "hot": 1244
     },
     {
       "name": "真实感视频提示词",
@@ -4389,7 +4389,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 349
+      "hot": 355
     },
     {
       "name": "AI 自动剪辑 Vlog",
@@ -4405,7 +4405,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 198
+      "hot": 209
     },
     {
       "name": "宝玉 Design（本地版 Claude Design）",
@@ -4421,7 +4421,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1332
+      "hot": 1956
     },
     {
       "name": "Lieflat Charts 图表品味法典",
@@ -4437,7 +4437,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 7106
+      "hot": 7225
     },
     {
       "name": "Design DNA 设计基因提取",
@@ -4453,7 +4453,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2212
+      "hot": 2307
     },
     {
       "name": "ScrollCraft 滚动叙事站",
@@ -4469,7 +4469,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5817
+      "hot": 6618
     },
     {
       "name": "Codex Slides 幻灯工作台",
@@ -4485,7 +4485,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1013
+      "hot": 1022
     },
     {
       "name": "FLUX 3 商品广告图（BFL 官方）",
@@ -4501,7 +4501,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 149
+      "hot": 154
     },
     {
       "name": "im-not-ai 韩语去 AI 味",
@@ -4517,7 +4517,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6963
+      "hot": 7160
     },
     {
       "name": "Sepia 去 AI 味（叙事 + 职场双通道）",
@@ -4533,7 +4533,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 4068
+      "hot": 4128
     },
     {
       "name": "DeepPaperNote 论文精读笔记",
@@ -4549,7 +4549,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1481
+      "hot": 1595
     },
     {
       "name": "AI 短剧制作（全链路）",
@@ -4565,7 +4565,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5525
+      "hot": 6096
     },
     {
       "name": "HyperFrames 动效导演（中文优先）",
@@ -4581,7 +4581,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 487
+      "hot": 491
     },
     {
       "name": "Video Explainer（Remotion 带闸门）",
@@ -4597,7 +4597,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 130
+      "hot": 131
     },
     {
       "name": "Video Talkcraft 口播视频",
@@ -4613,7 +4613,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2737
+      "hot": 2931
     },
     {
       "name": "SQL to ER 图",
@@ -4629,7 +4629,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 195
+      "hot": 196
     },
     {
       "name": "tldraw 白板绘图",
@@ -4661,7 +4661,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 587
+      "hot": 588
     },
     {
       "name": "Faceless Shorts 生成式短视频",
@@ -4677,7 +4677,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 435
+      "hot": 463
     },
     {
       "name": "Bolt Slides",
@@ -4693,7 +4693,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1179
+      "hot": 1190
     },
     {
       "name": "GPT Image Skill",
@@ -4709,7 +4709,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 194
+      "hot": 198
     },
     {
       "name": "Kill AI Slop",
@@ -4725,7 +4725,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1502
+      "hot": 1519
     },
     {
       "name": "Codebase to Course",
@@ -4741,7 +4741,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 5871
+      "hot": 5907
     },
     {
       "name": "学术论文写作·撰稿",
@@ -4757,7 +4757,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1527
+      "hot": 1551
     },
     {
       "name": "学术论文写作·策略规划",
@@ -4773,7 +4773,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1527
+      "hot": 1551
     },
     {
       "name": "Lanshu AI 主讲人视频",
@@ -4789,7 +4789,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3116
+      "hot": 3143
     },
     {
       "name": "No AI Slop",
@@ -4805,7 +4805,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 14088
+      "hot": 14364
     },
     {
       "name": "Awesome Novel Agent",
@@ -4821,7 +4821,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 913
+      "hot": 921
     },
     {
       "name": "Violin 视频翻译",
@@ -4837,7 +4837,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1094
+      "hot": 1099
     },
     {
       "name": "FireRed OpenStoryline",
@@ -4853,7 +4853,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3798
+      "hot": 3847
     },
     {
       "name": "Emil Kowalski 设计动画技能合集",
@@ -4869,7 +4869,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 63776
+      "hot": 67247
     },
     {
       "name": "Meng To 设计 UI 技能合集",
@@ -4885,7 +4885,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 9799
+      "hot": 12594
     },
     {
       "name": "Visual Explainer",
@@ -4902,7 +4902,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 11647
+      "hot": 11865
     },
     {
       "name": "Claude Shorts",
@@ -4919,7 +4919,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 754
+      "hot": 935
     },
     {
       "name": "Video Podcast Maker",
@@ -4936,7 +4936,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1748
+      "hot": 1759
     },
     {
       "name": "Paper Writing Skill",
@@ -4970,7 +4970,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 896
+      "hot": 902
     },
     {
       "name": "Nature Skills · 学术写作",
@@ -4986,7 +4986,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 56609
+      "hot": 57877
     },
     {
       "name": "Supervisor Skills · 论文写作",
@@ -5002,7 +5002,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 14496
+      "hot": 15371
     },
     {
       "name": "ARIS · 论文写作",
@@ -5018,7 +5018,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 20589
+      "hot": 21161
     },
     {
       "name": "Markdown Viewer · 信息图",
@@ -5034,7 +5034,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3436
+      "hot": 3441
     },
     {
       "name": "SenseNova · 标准 PPT",
@@ -5050,7 +5050,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6146
+      "hot": 6122
     },
     {
       "name": "VideoCut · 视频剪辑",
@@ -5066,7 +5066,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3305
+      "hot": 3341
     },
     {
       "name": "Remotion Video Toolkit",
@@ -5151,7 +5151,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 508
+      "hot": 571
     },
     {
       "name": "YouTube Clipper",
@@ -5169,7 +5169,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2430
+      "hot": 2460
     },
     {
       "name": "Narrator AI 解说大师",
@@ -5186,7 +5186,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3428
+      "hot": 3527
     },
     {
       "name": "BibiGPT 视频总结",
@@ -5203,7 +5203,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 150
+      "hot": 157
     },
     {
       "name": "UI/UX Pro Max",
@@ -5221,7 +5221,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 161138
+      "hot": 166537
     },
     {
       "name": "X Article Publisher",
@@ -5238,7 +5238,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 880
+      "hot": 883
     },
     {
       "name": "Vercel Web 设计指南",
@@ -5254,7 +5254,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 35669
+      "hot": 36205
     },
     {
       "name": "InkOS 小说创作",
@@ -5270,7 +5270,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 11681
+      "hot": 11846
     },
     {
       "name": "OpenMontage AI 视频生成",
@@ -5286,7 +5286,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 86387
+      "hot": 90265
     },
     {
       "name": "Seedance 爆款短片提示词",
@@ -5302,7 +5302,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 521
+      "hot": 551
     },
     {
       "name": "MuAPI Logo 品牌包",
@@ -5318,7 +5318,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 71
+      "hot": 87
     },
     {
       "name": "Noiz AI 视频翻译配音",
@@ -5334,7 +5334,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 541
+      "hot": 546
     },
     {
       "name": "Claude Design 专家",
@@ -5351,7 +5351,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 228
+      "hot": 234
     },
     {
       "name": "Book Illustrator 童书插画",
@@ -5367,7 +5367,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 237
+      "hot": 238
     },
     {
       "name": "Soviet Storybook 复古插画",
@@ -5383,7 +5383,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 640
+      "hot": 652
     },
     {
       "name": "Viral Short-Form 短视频爆款",
@@ -5400,7 +5400,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 364
+      "hot": 453
     },
     {
       "name": "Flyworks 数字人视频",
@@ -5416,7 +5416,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 478
+      "hot": 480
     },
     {
       "name": "GitHub Generate Image",
@@ -5432,7 +5432,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 41952
+      "hot": 42330
     },
     {
       "name": "GitHub Anti UI Slop",
@@ -5448,7 +5448,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 41952
+      "hot": 42330
     },
     {
       "name": "GitHub Premium Frontend UI",
@@ -5464,7 +5464,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 41952
+      "hot": 42330
     },
     {
       "name": "GitHub Excalidraw 图表生成",
@@ -5480,7 +5480,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 41952
+      "hot": 42330
     },
     {
       "name": "GitHub Web Design Reviewer",
@@ -5496,7 +5496,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 41952
+      "hot": 42330
     },
     {
       "name": "GitHub 文档写作（Diátaxis）",
@@ -5512,7 +5512,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 41952
+      "hot": 42330
     },
     {
       "name": "Diagram Design",
@@ -5544,7 +5544,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6963
+      "hot": 7160
     },
     {
       "name": "视频解说 Recap",
@@ -5560,7 +5560,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 679
+      "hot": 712
     },
     {
       "name": "Econ Writing (经济学论文写作)",
@@ -5576,7 +5576,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 779
+      "hot": 802
     },
     {
       "name": "Slack GIF Creator",
@@ -5592,7 +5592,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 205883
+      "hot": 210624
     },
     {
       "name": "Diagrammer 蓝图图表",
@@ -5608,7 +5608,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 34907
+      "hot": 35165
     },
     {
       "name": "ImageGen 图像生成（OpenAI）",
@@ -5624,7 +5624,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 34907
+      "hot": 35165
     },
     {
       "name": "Marp 幻灯片",
@@ -5640,7 +5640,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 34907
+      "hot": 35165
     },
     {
       "name": "Motion Canvas 动画",
@@ -5656,7 +5656,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 34907
+      "hot": 35165
     },
     {
       "name": "Sora 视频生成",
@@ -5672,7 +5672,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 34907
+      "hot": 35165
     },
     {
       "name": "文献综述 Literature Review",
@@ -5688,7 +5688,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 59977
+      "hot": 61283
     },
     {
       "name": "同行评审 Peer Review",
@@ -5704,7 +5704,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 59977
+      "hot": 61283
     },
     {
       "name": "AI 图像生成器",
@@ -5720,7 +5720,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1140
+      "hot": 1158
     },
     {
       "name": "Create Viz 数据可视化",
@@ -5736,7 +5736,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 37747
+      "hot": 38531
     },
     {
       "name": "DeerFlow 图表可视化",
@@ -5752,7 +5752,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 86266
+      "hot": 86691
     },
     {
       "name": "Deep Research 深度研究",
@@ -5768,7 +5768,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 60081
+      "hot": 61427
     },
     {
       "name": "讯飞视频翻译",
@@ -5784,7 +5784,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 217
+      "hot": 218
     },
     {
       "name": "Resume Master 简历导师",
@@ -5800,7 +5800,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 259
+      "hot": 266
     },
     {
       "name": "Vibe Resume",
@@ -5816,7 +5816,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 111
+      "hot": 115
     },
     {
       "name": "Resume Builder 中文简历",
@@ -5832,7 +5832,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 195
+      "hot": 199
     },
     {
       "name": "ASu 高密度履历",
@@ -5848,7 +5848,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 487
+      "hot": 500
     },
     {
       "name": "ResumeSkills 求职技能库",
@@ -5864,7 +5864,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 3525
+      "hot": 3717
     },
     {
       "name": "Resume Optimizer 简历优化",
@@ -5879,7 +5879,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 591
+      "hot": 601
     },
     {
       "name": "Resume Tailoring",
@@ -5894,7 +5894,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 930
+      "hot": 956
     },
     {
       "name": "Repo to Resume",
@@ -5909,7 +5909,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 129
+      "hot": 130
     },
     {
       "name": "牛肉项目雷达",
@@ -5925,7 +5925,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 392
+      "hot": 393
     },
     {
       "name": "LLMInternSkill",
@@ -5957,7 +5957,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 87399
+      "hot": 89938
     },
     {
       "name": "AI Job Search",
@@ -5973,7 +5973,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 75097
+      "hot": 76778
     },
     {
       "name": "ASu-skills 中文求职工作流",
@@ -5989,7 +5989,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 6885
+      "hot": 7121
     },
     {
       "name": "Job OK",
@@ -6005,7 +6005,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 467
+      "hot": 472
     },
     {
       "name": "Job Application Agent",
@@ -6021,7 +6021,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 183
+      "hot": 191
     },
     {
       "name": "Proficiently 求职技能包",
@@ -6037,7 +6037,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 487
+      "hot": 503
     },
     {
       "name": "Offer Toolkit",
@@ -6053,7 +6053,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 594
+      "hot": 598
     },
     {
       "name": "实习.skill",
@@ -6069,7 +6069,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 795
+      "hot": 809
     },
     {
       "name": "Mokio 面试技能",
@@ -6101,7 +6101,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 467
+      "hot": 470
     },
     {
       "name": "Magic Resume",
@@ -6117,7 +6117,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 11709
+      "hot": 11786
     },
     {
       "name": "简历打分 Skill（Uncle城）",
@@ -6164,7 +6164,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 6488
+      "hot": 6724
     },
     {
       "name": "Composio 简历定制生成器",
@@ -6179,7 +6179,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 81262
+      "hot": 82045
     },
     {
       "name": "国内求职一条龙",
@@ -6195,7 +6195,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 55
+      "hot": 56
     },
     {
       "name": "Career Ops 求职插件",
@@ -6211,7 +6211,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 517
+      "hot": 523
     },
     {
       "name": "Auto Job Apply",
@@ -6227,7 +6227,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 201
+      "hot": 207
     },
     {
       "name": "Job Seeker",
@@ -6243,7 +6243,7 @@
       "icon": "",
       "bg": "",
       "tool": "career",
-      "hot": 157
+      "hot": 161
     },
     {
       "name": "Resume Tuning",
@@ -6290,7 +6290,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 68600
+      "hot": 71942
     },
     {
       "name": "Anything2Explainer",
@@ -6306,7 +6306,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3973
+      "hot": 4221
     },
     {
       "name": "PR Lens",
@@ -6322,7 +6322,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2478
+      "hot": 2498
     },
     {
       "name": "Excalidraw 手绘图表",
@@ -6338,7 +6338,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 762
+      "hot": 776
     },
     {
       "name": "Jianying Headless",
@@ -6370,7 +6370,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 973
+      "hot": 979
     },
     {
       "name": "PPTAgent",
@@ -6386,7 +6386,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5307
+      "hot": 5335
     },
     {
       "name": "Extract Design System",
@@ -6402,7 +6402,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 380
+      "hot": 417
     },
     {
       "name": "Landing Page Design",
@@ -6418,7 +6418,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 17420
+      "hot": 17858
     },
     {
       "name": "公众号文章转视频",
@@ -6434,7 +6434,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 217
+      "hot": 218
     },
     {
       "name": "口播视频 Remotion",
@@ -6450,7 +6450,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 217
+      "hot": 218
     },
     {
       "name": "Content Production",
@@ -6466,7 +6466,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 31072
+      "hot": 31524
     },
     {
       "name": "Copy Editing",
@@ -6482,7 +6482,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 31072
+      "hot": 31524
     },
     {
       "name": "Tailwind 设计系统",
@@ -6499,7 +6499,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 43353
+      "hot": 44014
     },
     {
       "name": "Better UI 界面打磨",
@@ -6516,7 +6516,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 13814
+      "hot": 14417
     },
     {
       "name": "CLI Anything 字幕生成",
@@ -6533,7 +6533,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 71977
+      "hot": 75220
     },
     {
       "name": "Auto Empirical 学术论文",
@@ -6550,7 +6550,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 5515
+      "hot": 5670
     },
     {
       "name": "SEO/AEO 博客写作",
@@ -6567,7 +6567,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 51144
+      "hot": 53595
     },
     {
       "name": "OJO 设计方法论",
@@ -6584,7 +6584,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 218
+      "hot": 230
     },
     {
       "name": "Figma 命令式/声明式画布操控",
@@ -6601,7 +6601,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 616
+      "hot": 619
     },
     {
       "name": "整书翻译流水线",
@@ -6618,7 +6618,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2542
+      "hot": 2619
     },
     {
       "name": "技术文章翻译（中英/中日）",
@@ -6635,7 +6635,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1693
+      "hot": 1700
     },
     {
       "name": "DTCG 设计令牌",
@@ -6652,7 +6652,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3296
+      "hot": 3345
     },
     {
       "name": "自然语言动画视频生成",
@@ -6669,7 +6669,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 463
+      "hot": 485
     },
     {
       "name": "文章塑形（Writing Shape）",
@@ -6686,7 +6686,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 342817
+      "hot": 354797
     },
     {
       "name": "叙事节拍（Writing Beats）",
@@ -6703,7 +6703,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 342817
+      "hot": 354797
     },
     {
       "name": "素材碎片（Writing Fragments）",
@@ -6719,7 +6719,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 342817
+      "hot": 354797
     },
     {
       "name": "场景视频编辑器（Video Editor）",
@@ -6736,7 +6736,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 346
+      "hot": 345
     },
     {
       "name": "爆款短视频脚本（Viral Short Video）",
@@ -6753,7 +6753,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 346
+      "hot": 345
     },
     {
       "name": "Logo Design Skill",
@@ -6769,7 +6769,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 8897
+      "hot": 9802
     },
     {
       "name": "Appllama App Design",
@@ -6785,7 +6785,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5869
+      "hot": 6313
     },
     {
       "name": "Agent Vision Toolkit",
@@ -6801,7 +6801,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1267
+      "hot": 1271
     },
     {
       "name": "OpenChatCut",
@@ -6817,7 +6817,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3543
+      "hot": 3723
     },
     {
       "name": "原生字幕拼图",
@@ -6833,7 +6833,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3040
+      "hot": 3059
     },
     {
       "name": "自媒体内容生产流",
@@ -6849,7 +6849,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 769
+      "hot": 790
     },
     {
       "name": "ElevenLabs Dubbing",
@@ -6865,7 +6865,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 835
+      "hot": 848
     },
     {
       "name": "YouTube Script Writer",
@@ -6881,7 +6881,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 9296
+      "hot": 10933
     },
     {
       "name": "Creative Writing Muse",
@@ -6897,7 +6897,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 639
+      "hot": 664
     },
     {
       "name": "Claude Blog Writer",
@@ -6913,7 +6913,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3039
+      "hot": 3177
     },
     {
       "name": "AntV Chart Visualization",
@@ -6929,7 +6929,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 549
+      "hot": 557
     },
     {
       "name": "MiniMax PPT 生成器",
@@ -6946,7 +6946,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 13986
+      "hot": 14028
     },
     {
       "name": "iOS HIG 设计规范",
@@ -6964,7 +6964,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3185
+      "hot": 3695
     },
     {
       "name": "GooseWorks 图像生成 (FAL)",
@@ -6981,7 +6981,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1390
+      "hot": 1423
     },
     {
       "name": "Google 广告文案生成",
@@ -6998,7 +6998,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 4383
+      "hot": 4430
     },
     {
       "name": "SEO 内容写作",
@@ -7015,7 +7015,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 437
+      "hot": 447
     },
     {
       "name": "GooseWorks 视频生成 (FAL)",
@@ -7033,7 +7033,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1390
+      "hot": 1423
     },
     {
       "name": "GooseWorks 字幕烧录",
@@ -7050,7 +7050,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1390
+      "hot": 1423
     },
     {
       "name": "Tastemaker 设计品味",
@@ -7067,7 +7067,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 651
+      "hot": 671
     },
     {
       "name": "Stitch 设计生成",
@@ -7084,7 +7084,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 17379
+      "hot": 18671
     },
     {
       "name": "编剧专业技能集",
@@ -7101,7 +7101,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2290
+      "hot": 2394
     },
     {
       "name": "Animate 程序化短片",
@@ -7118,7 +7118,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2868
+      "hot": 3083
     },
     {
       "name": "写作 DNA 蒸馏器",
@@ -7135,7 +7135,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3462
+      "hot": 3591
     },
     {
       "name": "Dream Loop",
@@ -7152,7 +7152,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2694
+      "hot": 2856
     },
     {
       "name": "STEM 科研插图",
@@ -7169,7 +7169,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 162
+      "hot": 169
     },
     {
       "name": "Holo Card Studio",
@@ -7186,7 +7186,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2189
+      "hot": 2225
     },
     {
       "name": "Showtime",
@@ -7203,7 +7203,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 351
+      "hot": 361
     },
     {
       "name": "Yomiyasu（読みやすさ）",
@@ -7220,7 +7220,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3690
+      "hot": 3844
     },
     {
       "name": "归藏 Product Video（产品宣传片）",
@@ -7237,7 +7237,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1003
+      "hot": 1019
     },
     {
       "name": "Remotion Video Factory",
@@ -7254,7 +7254,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 156
+      "hot": 152
     },
     {
       "name": "Logo Designer（SVG 迭代）",
@@ -7271,7 +7271,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 224
+      "hot": 234
     },
     {
       "name": "Shuohao 小说转短剧（剧本）",
@@ -7288,7 +7288,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 7579
+      "hot": 7892
     },
     {
       "name": "AniDoodle（代码动画）",
@@ -7305,7 +7305,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2957
+      "hot": 3323
     },
     {
       "name": "GSAP 官方动效技能（核心）",
@@ -7321,7 +7321,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 19701
+      "hot": 20285
     },
     {
       "name": "Mono Color 单色编辑风生图",
@@ -7337,7 +7337,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3803
+      "hot": 3889
     },
     {
       "name": "Three.js 程序化几何",
@@ -7353,7 +7353,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1094
+      "hot": 1150
     },
     {
       "name": "Higgsfield 叙事解说视频",
@@ -7369,7 +7369,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2168
+      "hot": 2239
     },
     {
       "name": "BaoCut 本地字幕剪辑",
@@ -7385,7 +7385,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1962
+      "hot": 2010
     },
     {
       "name": "Book-to-Skill 知识蒸馏",
@@ -7401,7 +7401,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 40014
+      "hot": 40696
     },
     {
       "name": "Editable Design 可编辑海报",
@@ -7417,7 +7417,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1296
+      "hot": 1247
     },
     {
       "name": "Photo Abstract Editorial",
@@ -7433,7 +7433,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6200
+      "hot": 6223
     },
     {
       "name": "Gorden Super PPT",
@@ -7449,7 +7449,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2358
+      "hot": 2415
     },
     {
       "name": "SRT 白板动画",
@@ -7465,7 +7465,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 6070
+      "hot": 6240
     },
     {
       "name": "Lieflat 去 AI 腔",
@@ -7481,7 +7481,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 10281
+      "hot": 11085
     },
     {
       "name": "YouTube 留存分析仪",
@@ -7497,7 +7497,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9297
+      "hot": 10933
     },
     {
       "name": "邮票风格边框",
@@ -7513,7 +7513,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 180
+      "hot": 179
     },
     {
       "name": "小红书笔记创作",
@@ -7529,7 +7529,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2520
+      "hot": 2549
     },
     {
       "name": "CRT 复古界面漫画",
@@ -7545,7 +7545,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 569
+      "hot": 576
     },
     {
       "name": "Photo Relic 编辑感海报",
@@ -7561,7 +7561,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 463
+      "hot": 460
     },
     {
       "name": "生命感人像摄影",
@@ -7577,7 +7577,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 488
+      "hot": 498
     },
     {
       "name": "实景拼贴杂志海报",
@@ -7593,7 +7593,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5739
+      "hot": 5764
     },
     {
       "name": "演示设计（断言-证据法）",
@@ -7609,7 +7609,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 202
+      "hot": 211
     },
     {
       "name": "SCI/SSCI 科研写作",
@@ -7625,7 +7625,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 168
+      "hot": 175
     },
     {
       "name": "口播视频图形包装",
@@ -7641,7 +7641,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 386
+      "hot": 409
     },
     {
       "name": "ChatCut 视频译制",
@@ -7657,7 +7657,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1156
+      "hot": 1214
     },
     {
       "name": "Claude Watch 视频理解",
@@ -7673,7 +7673,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 23107
+      "hot": 24113
     },
     {
       "name": "Higgsfield 电影工作室",
@@ -7689,7 +7689,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 971
+      "hot": 974
     },
     {
       "name": "Arcads 图像广告",
@@ -7705,7 +7705,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1716
+      "hot": 1726
     },
     {
       "name": "技术文档写作",
@@ -7721,7 +7721,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 269
+      "hot": 282
     },
     {
       "name": "社媒图文设计师",
@@ -7737,7 +7737,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4892
+      "hot": 4994
     },
     {
       "name": "Oil UI",
@@ -7753,7 +7753,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4464
+      "hot": 4778
     },
     {
       "name": "花叔动效 Huashu Motion",
@@ -7769,7 +7769,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3547
+      "hot": 3811
     },
     {
       "name": "Motionmaxxing",
@@ -7785,7 +7785,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2040
+      "hot": 2350
     },
     {
       "name": "Cinetic",
@@ -7801,7 +7801,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1737
+      "hot": 9217
     },
     {
       "name": "SeeCode",
@@ -7817,7 +7817,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1085
+      "hot": 1286
     },
     {
       "name": "AI 宣传片制作器",
@@ -7833,7 +7833,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 532
+      "hot": 556
     },
     {
       "name": "中文技术文档写作",
@@ -7849,7 +7849,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 445
+      "hot": 456
     },
     {
       "name": "萝卜 PPT (Luobo PPT)",
@@ -7865,7 +7865,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 550
+      "hot": 566
     },
     {
       "name": "Brag（发布视频生成）",
@@ -7881,7 +7881,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 23780
+      "hot": 24658
     },
     {
       "name": "xilo-opus-video（代码做视频）",
@@ -7897,7 +7897,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 478
+      "hot": 496
     },
     {
       "name": "长篇内容框架（Long-Form Frameworks）",
@@ -7913,7 +7913,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1166
+      "hot": 1201
     },
     {
       "name": "Data Viz Deck（数据可视化成片）",
@@ -7929,7 +7929,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 235
+      "hot": 271
     },
     {
       "name": "Dashboard Creator（仪表盘生成）",
@@ -7945,7 +7945,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 701
+      "hot": 706
     },
     {
       "name": "Dashboard Design（仪表盘设计品味）",
@@ -7961,7 +7961,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1406
+      "hot": 1638
     },
     {
       "name": "Anatomy（技术概念等距插画）",
@@ -7977,7 +7977,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 30858
+      "hot": 32401
     },
     {
       "name": "Ekko Remotion（代码驱动视频）",
@@ -7993,7 +7993,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 11875
+      "hot": 12064
     },
     {
       "name": "SEO 实战（Search Console MCP）",
@@ -8009,7 +8009,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 679
+      "hot": 694
     },
     {
       "name": "Not Ai（溯源保真润色）",
@@ -8025,7 +8025,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 174
+      "hot": 182
     },
     {
       "name": "Work Humanizer（职场写作去 AI 味）",
@@ -8041,7 +8041,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 148
+      "hot": 157
     },
     {
       "name": "Ant Design CLI（官方组件知识）",
@@ -8057,7 +8057,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 145
+      "hot": 146
     },
     {
       "name": "X 长文写作 + 去 AI 味",
@@ -8073,7 +8073,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3928
+      "hot": 3982
     },
     {
       "name": "Awwwards 级网站生成",
@@ -8090,7 +8090,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1867
+      "hot": 2058
     },
     {
       "name": "Hypit 视频导演制作",
@@ -8107,7 +8107,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 32837
+      "hot": 33345
     },
     {
       "name": "手绘讲解视频",
@@ -8124,7 +8124,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1367
+      "hot": 1408
     },
     {
       "name": "Dashi 口播动画",
@@ -8140,7 +8140,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 497
+      "hot": 540
     },
     {
       "name": "Beautiful Article",
@@ -8156,7 +8156,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 16440
+      "hot": 17032
     },
     {
       "name": "Motion Showreel",
@@ -8172,7 +8172,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 16440
+      "hot": 17032
     },
     {
       "name": "GPT Image 2 图像生成",
@@ -8188,7 +8188,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 16440
+      "hot": 17032
     },
     {
       "name": "Banner Creator",
@@ -8204,7 +8204,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1958
+      "hot": 1963
     },
     {
       "name": "Tech-Doc-Style-Chinese",
@@ -8220,7 +8220,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1638
+      "hot": 1875
     },
     {
       "name": "Simplified Technical English",
@@ -8236,7 +8236,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1043
+      "hot": 1053
     },
     {
       "name": "Design Extract",
@@ -8253,7 +8253,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5297
+      "hot": 5377
     },
     {
       "name": "img2threejs",
@@ -8270,7 +8270,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 22893
+      "hot": 23550
     },
     {
       "name": "Onetake",
@@ -8287,7 +8287,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5028
+      "hot": 5302
     },
     {
       "name": "ISO 24495 Plain Language",
@@ -8304,7 +8304,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 168
+      "hot": 171
     },
     {
       "name": "CyberPPT",
@@ -8321,7 +8321,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1982
+      "hot": 1999
     },
     {
       "name": "Motion Video Kit",
@@ -8338,7 +8338,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1505
+      "hot": 1538
     },
     {
       "name": "Diagram Design 编辑级图表",
@@ -8389,7 +8389,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 8896
+      "hot": 9801
     },
     {
       "name": "SEO Autopilot 自动 SEO",
@@ -8406,7 +8406,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2351
+      "hot": 2662
     },
     {
       "name": "ReelBench 逐镜拉片",
@@ -8423,7 +8423,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1278
+      "hot": 1296
     },
     {
       "name": "Remotion Superpowers",
@@ -8440,7 +8440,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 201
+      "hot": 227
     },
     {
       "name": "FFmpeg 视频剪辑工坊",
@@ -8457,7 +8457,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 15205
+      "hot": 18429
     },
     {
       "name": "EasyEdit 影评混剪",
@@ -8473,7 +8473,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 171
+      "hot": 172
     },
     {
       "name": "Product Launch Motion",
@@ -8489,7 +8489,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 594
+      "hot": 635
     },
     {
       "name": "3D 标题序列",
@@ -8505,7 +8505,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 952
+      "hot": 1095
     },
     {
       "name": "Design Taste 反 AI 味设计",
@@ -8521,7 +8521,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 256
+      "hot": 260
     },
     {
       "name": "学术写作工作流",
@@ -8537,7 +8537,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1768
+      "hot": 1803
     },
     {
       "name": "Newsletter 增长策略",
@@ -8553,7 +8553,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 766
+      "hot": 777
     },
     {
       "name": "SVG Diagram",
@@ -8569,7 +8569,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 695
+      "hot": 704
     },
     {
       "name": "RelaDraw",
@@ -8585,7 +8585,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1215
+      "hot": 1219
     },
     {
       "name": "OpenFlowKit",
@@ -8601,7 +8601,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1041
+      "hot": 1066
     },
     {
       "name": "TerraVision 云架构图",
@@ -8618,7 +8618,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1705
+      "hot": 1715
     },
     {
       "name": "B-roll Loop Engineering",
@@ -8650,7 +8650,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1047
+      "hot": 1083
     },
     {
       "name": "Article Writing 长文写作",
@@ -8667,7 +8667,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 319444
+      "hot": 326399
     },
     {
       "name": "Understand Figma 设计解析",
@@ -8683,7 +8683,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 95906
+      "hot": 97313
     },
     {
       "name": "Net-New Video Editor 口播精剪",
@@ -8700,7 +8700,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3928
+      "hot": 3982
     },
     {
       "name": "Architecture Designer 架构设计",
@@ -8716,7 +8716,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 12633
+      "hot": 12763
     },
     {
       "name": "Video Caption Generator 视频字幕",
@@ -8732,7 +8732,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3928
+      "hot": 3982
     },
     {
       "name": "数字人口播 Koubo",
@@ -8748,7 +8748,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2325
+      "hot": 2450
     },
     {
       "name": "Super Video Maker",
@@ -8765,7 +8765,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 367
+      "hot": 380
     },
     {
       "name": "SEO 审计（Corey Haines）",
@@ -8782,7 +8782,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 65212
+      "hot": 67659
     },
     {
       "name": "Better Colors",
@@ -8799,7 +8799,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 13814
+      "hot": 14416
     },
     {
       "name": "Static Visual Design",
@@ -8833,7 +8833,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 17211
+      "hot": 20935
     },
     {
       "name": "cc-design",
@@ -8850,7 +8850,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 830
+      "hot": 829
     },
     {
       "name": "stack-diagram",
@@ -8867,7 +8867,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3165
+      "hot": 3367
     },
     {
       "name": "answer-me-with-html",
@@ -8884,7 +8884,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6882
+      "hot": 7063
     },
     {
       "name": "unslop",
@@ -8901,7 +8901,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 27753
+      "hot": 32698
     },
     {
       "name": "Lemo-Opuscar",
@@ -8917,7 +8917,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 27114
+      "hot": 31740
     },
     {
       "name": "Claude Animated Shorts",
@@ -8933,7 +8933,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 6581
+      "hot": 7451
     },
     {
       "name": "Pixelfx",
@@ -8949,7 +8949,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 11913
+      "hot": 13619
     },
     {
       "name": "Claude Scholar · Nature Writing",
@@ -8965,7 +8965,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6171
+      "hot": 6234
     },
     {
       "name": "OpenScreen Demo",
@@ -8981,7 +8981,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 9105
+      "hot": 9824
     },
     {
       "name": "GPT Image 2 Skill",
@@ -8997,7 +8997,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6312
+      "hot": 6399
     },
     {
       "name": "Hand-Drawn Styles",
@@ -9013,7 +9013,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2782
+      "hot": 2807
     },
     {
       "name": "Instagram Agent Skill",
@@ -9029,7 +9029,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 12694
+      "hot": 14018
     },
     {
       "name": "SimpleEnglish",
@@ -9045,7 +9045,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 4831
+      "hot": 4920
     },
     {
       "name": "躺平公文",
@@ -9061,7 +9061,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2850
+      "hot": 3070
     },
     {
       "name": "Seedance 2.5 Video Director",
@@ -9077,7 +9077,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 934
+      "hot": 974
     },
     {
       "name": "Seedance TVC Director",
@@ -9093,7 +9093,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 371
+      "hot": 386
     },
     {
       "name": "Oil Motion（网页交互动画）",
@@ -9109,7 +9109,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3288
+      "hot": 3393
     },
     {
       "name": "公众号排版引擎（gzh-design）",
@@ -9125,7 +9125,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4596
+      "hot": 4661
     },
     {
       "name": "gbro 纸拼贴 B-roll",
@@ -9141,7 +9141,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2126
+      "hot": 2171
     },
     {
       "name": "PRD 写作（create-prd）",
@@ -9157,7 +9157,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 28629
+      "hot": 28888
     },
     {
       "name": "Seedance 生产流程（seedance-production-workflow）",
@@ -9173,7 +9173,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2801
+      "hot": 2894
     },
     {
       "name": "FableCut 视频编辑（edit-video）",
@@ -9190,7 +9190,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 848
+      "hot": 861
     },
     {
       "name": "DaVinci 视频首剪（edit-video）",
@@ -9207,7 +9207,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 518
+      "hot": 560
     },
     {
       "name": "品牌识别设计（brand-identity）",
@@ -9224,7 +9224,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 565
+      "hot": 611
     },
     {
       "name": "架构图生成（arch-diagram）",
@@ -9241,7 +9241,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 159
+      "hot": 167
     },
     {
       "name": "像素艺术生成（codixel）",
@@ -9257,7 +9257,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 426
+      "hot": 527
     },
     {
       "name": "印尼语去 AI 味（humanizer-indonesia）",
@@ -9273,7 +9273,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 385
+      "hot": 486
     },
     {
       "name": "SimonTalk 调查长片",
@@ -9289,7 +9289,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 579
+      "hot": 603
     },
     {
       "name": "SimonTalk 白板讲解",
@@ -9305,7 +9305,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 579
+      "hot": 603
     },
     {
       "name": "麦肯锡风格 Deck Pipeline",
@@ -9322,7 +9322,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 170
+      "hot": 177
     },
     {
       "name": "Slide 叙事线构建",
@@ -9338,7 +9338,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 170
+      "hot": 177
     },
     {
       "name": "Data Viz 信息图渲染器",
@@ -9355,7 +9355,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4739
+      "hot": 4756
     },
     {
       "name": "花叔艺术动画",
@@ -9371,7 +9371,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 8460
+      "hot": 8979
     },
     {
       "name": "Vibe 知识短片",
@@ -9387,7 +9387,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1874
+      "hot": 2075
     },
     {
       "name": "短剧技能导航",
@@ -9403,7 +9403,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3232
+      "hot": 3651
     },
     {
       "name": "Blender 动画",
@@ -9419,7 +9419,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5265
+      "hot": 7049
     },
     {
       "name": "短视频精剪",
@@ -9435,7 +9435,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 274
+      "hot": 337
     },
     {
       "name": "医学论文统稿",
@@ -9451,7 +9451,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 508
+      "hot": 519
     },
     {
       "name": "反防御性写作",
@@ -9467,7 +9467,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 7940
+      "hot": 8341
     },
     {
       "name": "Motion 动效设计",
@@ -9483,7 +9483,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1128
+      "hot": 1166
     },
     {
       "name": "Motion Design 动效工作流",
@@ -9499,7 +9499,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 937
+      "hot": 980
     },
     {
       "name": "HyperFrames 动态 Reel",
@@ -9515,7 +9515,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 224
+      "hot": 239
     },
     {
       "name": "学术写作与方法论",
@@ -9531,7 +9531,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 475
+      "hot": 491
     },
     {
       "name": "Avoid AI Writing 去 AI 味",
@@ -9547,7 +9547,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6600
+      "hot": 6856
     },
     {
       "name": "Sepia 去 AI 味写作",
@@ -9563,7 +9563,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 4068
+      "hot": 4128
     },
     {
       "name": "说人话 去 AI 味",
@@ -9579,7 +9579,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2994
+      "hot": 3149
     },
     {
       "name": "Frontend UI Engineering",
@@ -9595,7 +9595,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 123543
+      "hot": 126105
     },
     {
       "name": "Director 视频导演",
@@ -9611,7 +9611,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 901
+      "hot": 906
     },
     {
       "name": "Video Director 代码导演",
@@ -9627,7 +9627,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 592
+      "hot": 621
     },
     {
       "name": "McKinsey 风格可视化",
@@ -9643,7 +9643,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 196
+      "hot": 207
     },
     {
       "name": "学术写作 co-researcher",
@@ -9659,7 +9659,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 145
+      "hot": 152
     },
     {
       "name": "Qwen 视频翻译配音",
@@ -9675,7 +9675,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3235
+      "hot": 3253
     },
     {
       "name": "论文科研配图",
@@ -9691,7 +9691,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 12951
+      "hot": 13283
     },
     {
       "name": "Slide Maker 幻灯片",
@@ -9707,7 +9707,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 732
+      "hot": 754
     },
     {
       "name": "Reanimate 动效复刻",
@@ -9723,7 +9723,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3608
+      "hot": 4212
     },
     {
       "name": "Stageshow 仿真产品 UI 演示",
@@ -9739,7 +9739,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4524
+      "hot": 4780
     },
     {
       "name": "Design Doc Mermaid 图表",
@@ -9755,7 +9755,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 195
+      "hot": 198
     },
     {
       "name": "AIEV 视频剪辑流水线",
@@ -9771,7 +9771,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 149
+      "hot": 153
     },
     {
       "name": "Video Autopilot 视频自动驾驶",
@@ -9787,7 +9787,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2406
+      "hot": 2441
     },
     {
       "name": "清晰简洁写作法则",
@@ -9803,7 +9803,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2758
+      "hot": 2802
     },
     {
       "name": "PRD 需求文档撰写",
@@ -9819,7 +9819,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1618
+      "hot": 1651
     },
     {
       "name": "Bang Motion 电影感动效",
@@ -9836,7 +9836,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3613
+      "hot": 3898
     },
     {
       "name": "咨询级 PPT 制作",
@@ -9853,7 +9853,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1689
+      "hot": 1717
     },
     {
       "name": "AI 文案与去味编辑器",
@@ -9870,7 +9870,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1205
+      "hot": 1212
     },
     {
       "name": "SVG 线条动画",
@@ -9887,7 +9887,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1575
+      "hot": 1740
     },
     {
       "name": "活体架构监控面板",
@@ -9904,7 +9904,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 885
+      "hot": 895
     },
     {
       "name": "FigGenie 顶会论文插图",
@@ -9921,7 +9921,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 521
+      "hot": 588
     },
     {
       "name": "短剧编剧审稿",
@@ -9938,7 +9938,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 128
+      "hot": 135
     },
     {
       "name": "Presentation Skill 可编辑 PPTX",
@@ -9955,7 +9955,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 113
+      "hot": 118
     },
     {
       "name": "Designer Data Visualization",
@@ -9972,7 +9972,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3649
+      "hot": 3764
     },
     {
       "name": "即创视频字幕添加",
@@ -9989,7 +9989,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 499
+      "hot": 510
     },
     {
       "name": "Agentic Product Demo",
@@ -10006,7 +10006,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 414
+      "hot": 412
     },
     {
       "name": "Mindrally 技术写作",
@@ -10023,7 +10023,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 327
+      "hot": 338
     },
     {
       "name": "PRP 技术文档撰写",
@@ -10040,7 +10040,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2269
+      "hot": 2279
     },
     {
       "name": "Sprite Gen 游戏素材生成",
@@ -10057,7 +10057,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4571
+      "hot": 4795
     },
     {
       "name": "Superdesign 设计画布",
@@ -10074,7 +10074,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1127
+      "hot": 1185
     },
     {
       "name": "Cinematic Film 代码电影",
@@ -10091,7 +10091,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1583
+      "hot": 2167
     },
     {
       "name": "VVV 可复用视频模板",
@@ -10108,7 +10108,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 586
+      "hot": 595
     },
     {
       "name": "YouTube Captions 字幕导出",
@@ -10125,7 +10125,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 140
+      "hot": 142
     },
     {
       "name": "Open Steps 分步引导",
@@ -10142,7 +10142,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 795
+      "hot": 506
     },
     {
       "name": "Teardown 交互机械拆解",
@@ -10159,7 +10159,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4814
+      "hot": 5371
     },
     {
       "name": "Grafana Dashboarding 仪表盘编排",
@@ -10176,7 +10176,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 332
+      "hot": 343
     },
     {
       "name": "黑板粉笔技术架构图",
@@ -10193,7 +10193,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 199
+      "hot": 201
     },
     {
       "name": "Waza Write 中英润色去味",
@@ -10210,7 +10210,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 7702
+      "hot": 7757
     },
     {
       "name": "人文学科长篇写作伙伴",
@@ -10227,7 +10227,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 522
+      "hot": 547
     },
     {
       "name": "Explainroo 本地配音解说视频",
@@ -10244,7 +10244,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1612
+      "hot": 1714
     },
     {
       "name": "DirectorSKILL 电影级导演分镜",
@@ -10261,7 +10261,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 483
+      "hot": 551
     },
     {
       "name": "Scenario AI 视频生成剪辑",
@@ -10278,7 +10278,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 4920
+      "hot": 5785
     },
     {
       "name": "Design Motion Principles 动效设计三透镜",
@@ -10295,7 +10295,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1724
+      "hot": 1767
     },
     {
       "name": "Anthropic Style Diagram 克劳德风架构图",
@@ -10312,7 +10312,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 941
+      "hot": 940
     },
     {
       "name": "Nano Banana Pro 图像生成手册",
@@ -10329,7 +10329,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 306
+      "hot": 310
     },
     {
       "name": "ASD-STE100 技术文档去 AI 味器",
@@ -10346,7 +10346,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 378
+      "hot": 390
     },
     {
       "name": "Unslop 评测驱动去 AI 味",
@@ -10363,7 +10363,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1313
+      "hot": 1374
     },
     {
       "name": "cinecode 代码拍电影",
@@ -10380,7 +10380,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3407
+      "hot": 3570
     },
     {
       "name": "超级峰的视频设计方法论",
@@ -10397,7 +10397,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 581
+      "hot": 585
     },
     {
       "name": "SeeCut 网感口播精剪",
@@ -10414,7 +10414,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 580
+      "hot": 619
     },
     {
       "name": "Slidev 开发者演讲幻灯片",
@@ -10431,7 +10431,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 49780
+      "hot": 49900
     },
     {
       "name": "Chart Designer 图表设计决策器",
@@ -10448,7 +10448,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 610
+      "hot": 626
     },
     {
       "name": "Qwen-Image-2.1 生图提示词优化器",
@@ -10465,7 +10465,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 217
+      "hot": 222
     },
     {
       "name": "ARA 科研严谨性六维评审",
@@ -10482,7 +10482,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 15107
+      "hot": 15365
     },
     {
       "name": "新闻公稿 AI 写作解毒剂",
@@ -10499,7 +10499,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 475
+      "hot": 491
     },
     {
       "name": "ElevenLabs 官方配音翻译",
@@ -10516,7 +10516,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 614
+      "hot": 642
     },
     {
       "name": "鱼亦乐导演式视频提示词",
@@ -10533,7 +10533,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 362
+      "hot": 368
     },
     {
       "name": "What If 科普动画生成器",
@@ -10550,7 +10550,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 464
+      "hot": 480
     },
     {
       "name": "D3.js 定制可视化",
@@ -10567,7 +10567,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 260
+      "hot": 264
     },
     {
       "name": "Kinema 长篇连载指挥层",
@@ -10584,7 +10584,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 253
+      "hot": 241
     },
     {
       "name": "关键情感时刻",
@@ -10601,7 +10601,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 202
+      "hot": 211
     },
     {
       "name": "华尔街式财经解读短片",
@@ -10618,7 +10618,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1526
+      "hot": 1599
     },
     {
       "name": "原稿校字幕 SRT Enhancer",
@@ -10635,7 +10635,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 230
+      "hot": 232
     },
     {
       "name": "GPT Image 2 交互生图",
@@ -10652,7 +10652,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 420
+      "hot": 424
     },
     {
       "name": "故事脊梁演讲稿",
@@ -10669,7 +10669,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 242
+      "hot": 260
     },
     {
       "name": "转化型落地页文案",
@@ -10686,7 +10686,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1315
+      "hot": 1399
     },
     {
       "name": "萃猫英文 PDF 图书汉化",
@@ -10703,7 +10703,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 487
+      "hot": 488
     },
     {
       "name": "数据驱动 Show HN 写作",
@@ -10720,7 +10720,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 723
+      "hot": 729
     },
     {
       "name": "Remotion 生产级视频专家",
@@ -10737,7 +10737,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 347
+      "hot": 349
     },
     {
       "name": "导演大脑（故事优先）",
@@ -10754,7 +10754,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 306
+      "hot": 310
     },
     {
       "name": "应用商店截图工厂",
@@ -10771,7 +10771,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 8178
+      "hot": 8347
     },
     {
       "name": "Transitions.dev 生产级动效库",
@@ -10788,7 +10788,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6778
+      "hot": 7160
     },
     {
       "name": "Motion Prompt 动效命名库",
@@ -10805,7 +10805,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2850
+      "hot": 3047
     },
     {
       "name": "Apple 风尺寸标注图",
@@ -10822,7 +10822,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2365
+      "hot": 2487
     },
     {
       "name": "证据核验式文案编辑",
@@ -10839,7 +10839,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 231
+      "hot": 246
     },
     {
       "name": "翻译与本地化工作流",
@@ -10856,7 +10856,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1179
+      "hot": 1203
     },
     {
       "name": "VoiceStudio 本地配音",
@@ -10873,7 +10873,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 124628
+      "hot": 133415
     },
     {
       "name": "火柴人视频导演",
@@ -10890,7 +10890,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 10596
+      "hot": 13064
     },
     {
       "name": "视频规格构建器",
@@ -10907,7 +10907,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1094
+      "hot": 1109
     },
     {
       "name": "小红书图文视觉导演",
@@ -10924,7 +10924,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1643
+      "hot": 1677
     },
     {
       "name": "Cook 长时视觉迭代",
@@ -10941,7 +10941,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1125
+      "hot": 1250
     },
     {
       "name": "Snapcn 克制动效审计",
@@ -10958,7 +10958,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 789
+      "hot": 807
     },
     {
       "name": "Anthropic 法律写作教练",
@@ -10975,7 +10975,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 10202
+      "hot": 10297
     },
     {
       "name": "ScienceClaw 基金申请书",
@@ -10992,7 +10992,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1039
+      "hot": 1041
     },
     {
       "name": "引用与幻觉核验闸门",
@@ -11009,7 +11009,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 278
+      "hot": 285
     },
     {
       "name": "OP7418 访谈综艺包装",
@@ -11026,7 +11026,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 348
+      "hot": 354
     },
     {
       "name": "Seedance 病毒式开头大师",
@@ -11043,7 +11043,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1096
+      "hot": 1117
     },
     {
       "name": "Oil 中文字幕全流程",
@@ -11077,7 +11077,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 142927
+      "hot": 145312
     },
     {
       "name": "花叔幻灯片",
@@ -11094,7 +11094,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2410
+      "hot": 2472
     },
     {
       "name": "Nature 科研配图",
@@ -11111,7 +11111,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 56609
+      "hot": 57877
     },
     {
       "name": "Vexjoy 写作工坊",
@@ -11128,7 +11128,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 453
+      "hot": 457
     },
     {
       "name": "OMA 上下文感知翻译",
@@ -11145,7 +11145,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1503
+      "hot": 1535
     },
     {
       "name": "可核验文献综述",
@@ -11162,7 +11162,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 5039
+      "hot": 4116
     },
     {
       "name": "EvoFlow 短视频制片厂",
@@ -11179,7 +11179,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 746
+      "hot": 762
     },
     {
       "name": "竖屏口播短视频套件",
@@ -11196,7 +11196,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 236
+      "hot": 249
     },
     {
       "name": "产品视频 Remotion 工厂",
@@ -11213,7 +11213,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1072
+      "hot": 1075
     },
     {
       "name": "SwiftUI Pro 代码审查",
@@ -11230,7 +11230,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 6726
+      "hot": 6813
     },
     {
       "name": "数据可视化判断层",
@@ -11247,7 +11247,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1566
+      "hot": 1576
     },
     {
       "name": "GPT-Image-2 提示词工程",
@@ -11264,7 +11264,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 10301
+      "hot": 10654
     },
     {
       "name": "网站设计系统构建",
@@ -11281,7 +11281,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 51143
+      "hot": 53592
     },
     {
       "name": "Wayne 写作与审校",
@@ -11298,7 +11298,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 409
+      "hot": 411
     },
     {
       "name": "Vercel 技术文档写作",
@@ -11315,7 +11315,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 8698
+      "hot": 8766
     },
     {
       "name": "Substack 代笔与增长",
@@ -11332,7 +11332,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 378
+      "hot": 390
     },
     {
       "name": "Remotion 视频代理工作流",
@@ -11349,7 +11349,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 345
+      "hot": 367
     },
     {
       "name": "Auto-Editor 智能剪辑",
@@ -11366,7 +11366,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 6367
+      "hot": 6544
     },
     {
       "name": "Auto-Editor 转录剪辑",
@@ -11383,7 +11383,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 6367
+      "hot": 6544
     },
     {
       "name": "AntV 信息图创作者",
@@ -11400,7 +11400,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 7234
+      "hot": 7276
     },
     {
       "name": "Open Slide 幻灯片创作",
@@ -11417,7 +11417,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 10331
+      "hot": 10413
     },
     {
       "name": "反均值创意海报",
@@ -11434,7 +11434,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1312
+      "hot": 2102
     },
     {
       "name": "数据可核长文写作",
@@ -11451,7 +11451,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1011
+      "hot": 1112
     },
     {
       "name": "短剧工业化编剧",
@@ -11468,7 +11468,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 774
+      "hot": 857
     },
     {
       "name": "SciWrite 稿件评审",
@@ -11485,7 +11485,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1213
+      "hot": 1255
     },
     {
       "name": "Seedance 2.0 电影全流程",
@@ -11502,7 +11502,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 8559
+      "hot": 8682
     },
     {
       "name": "卡卡字幕助手",
@@ -11519,7 +11519,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 16732
+      "hot": 16842
     },
     {
       "name": "Remotion 发布视频",
@@ -11536,7 +11536,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 789
+      "hot": 807
     },
     {
       "name": "Papermorph 纸偶动画书",
@@ -11551,7 +11551,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2854
+      "hot": 3356
     },
     {
       "name": "Kurzgesagt 风格太空解说动画",
@@ -11566,7 +11566,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2267
+      "hot": 3503
     },
     {
       "name": "3Dviz Pro Max",
@@ -11581,7 +11581,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1691
+      "hot": 1825
     },
     {
       "name": "UX Pilot 界面设计",
@@ -11596,7 +11596,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 211
+      "hot": 213
     },
     {
       "name": "Show Me 可视化决策",
@@ -11626,7 +11626,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 7672
+      "hot": 7696
     },
     {
       "name": "Deliver PRD 规格文档",
@@ -11641,7 +11641,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 858
+      "hot": 887
     },
     {
       "name": "Clarity 清晰写作",
@@ -11656,7 +11656,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 390
+      "hot": 474
     },
     {
       "name": "情绪表演导演",
@@ -11671,7 +11671,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 349
+      "hot": 401
     },
     {
       "name": "剪贴纸解说",
@@ -11686,7 +11686,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 302
+      "hot": 327
     },
     {
       "name": "动效视频制作流水线",
@@ -11701,7 +11701,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 179
+      "hot": 192
     },
     {
       "name": "Sonilo 一键配音",
@@ -11732,7 +11732,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3448
+      "hot": 3524
     },
     {
       "name": "迪士尼动画法则·数据可视化",
@@ -11748,7 +11748,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 768
+      "hot": 806
     },
     {
       "name": "代码动画风格库",
@@ -11764,7 +11764,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1824
+      "hot": 2155
     },
     {
       "name": "Unslop UI 去味",
@@ -11780,7 +11780,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1118
+      "hot": 1266
     },
     {
       "name": "LinguaGacha 工程翻译",
@@ -11796,7 +11796,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2957
+      "hot": 3329
     },
     {
       "name": "Sentry 工程博客写作",
@@ -11812,7 +11812,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1238
+      "hot": 1267
     },
     {
       "name": "Ghostwriter 代笔",
@@ -11828,7 +11828,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 242
+      "hot": 260
     },
     {
       "name": "3D 卡通竖屏短片",
@@ -11844,7 +11844,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 624
+      "hot": 1019
     },
     {
       "name": "Motlab 代码化视频",
@@ -11860,7 +11860,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 703
+      "hot": 822
     },
     {
       "name": "SciPilot 科研配图",
@@ -11876,7 +11876,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3002
+      "hot": 3165
     },
     {
       "name": "OpenChart 可视化规格",
@@ -11892,7 +11892,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 160
+      "hot": 163
     },
     {
       "name": "Sleek 移动 App 设计",
@@ -11908,7 +11908,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 604
+      "hot": 609
     },
     {
       "name": "新闻稿写作",
@@ -11924,7 +11924,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1654
+      "hot": 1715
     },
     {
       "name": "Vercel 技术文档写作",
@@ -11940,7 +11940,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2142
+      "hot": 2163
     },
     {
       "name": "AI Vibe 学术写作",
@@ -11956,7 +11956,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 503
+      "hot": 506
     },
     {
       "name": "Motion Video 品牌短片",
@@ -11988,7 +11988,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 629
+      "hot": 652
     },
     {
       "name": "Kami 出版级文档排版",
@@ -12004,7 +12004,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 12772
+      "hot": 12875
     },
     {
       "name": "Refero 研究驱动 UI 设计",
@@ -12020,7 +12020,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 388
+      "hot": 404
     },
     {
       "name": "Refactoring UI 设计法则",
@@ -12036,7 +12036,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 719
+      "hot": 732
     },
     {
       "name": "中国专利交底书",
@@ -12052,7 +12052,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 14161
+      "hot": 14487
     },
     {
       "name": "Ralph PRD 生成器",
@@ -12068,7 +12068,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 22434
+      "hot": 22504
     },
     {
       "name": "0715 短剧编剧",
@@ -12084,7 +12084,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 468
+      "hot": 521
     },
     {
       "name": "ClipForge 短视频全链路",
@@ -12100,7 +12100,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1604
+      "hot": 1731
     },
     {
       "name": "OpenShorts 长视频切片",
@@ -12116,7 +12116,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 10369
+      "hot": 10758
     },
     {
       "name": "分镜与预演导演",
@@ -12132,7 +12132,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 272
+      "hot": 290
     },
     {
       "name": "可编辑 HTML 演示稿",
@@ -12148,7 +12148,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 576
+      "hot": 587
     },
     {
       "name": "Slides Grab 幻灯片创作",
@@ -12164,7 +12164,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1243
+      "hot": 1245
     },
     {
       "name": "PPT Agent 工作流",
@@ -12180,7 +12180,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 661
+      "hot": 662
     },
     {
       "name": "WeWrite 公众号一条龙",
@@ -12196,7 +12196,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3819
+      "hot": 3923
     },
     {
       "name": "一稿多用 NotebookLM 工作流",
@@ -12212,7 +12212,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6653
+      "hot": 6715
     },
     {
       "name": "H3 打戏提示词导演",
@@ -12228,7 +12228,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 220
+      "hot": 246
     },
     {
       "name": "Klik Anim 动效工艺",
@@ -12244,7 +12244,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 110
+      "hot": 114
     },
     {
       "name": "ContentSkills 一句提示词剪视频",
@@ -12260,7 +12260,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 553
+      "hot": 1000
     },
     {
       "name": "Sprite Stacking 伪 3D 像素艺术",
@@ -12276,7 +12276,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1975
+      "hot": 3002
     },
     {
       "name": "Draw Icons 定制图标库",
@@ -12292,7 +12292,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 424
+      "hot": 432
     },
     {
       "name": "山音超级导演大师",
@@ -12308,7 +12308,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 667
+      "hot": 683
     },
     {
       "name": "OnlyShot 短剧一站式",
@@ -12324,7 +12324,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 449
+      "hot": 467
     },
     {
       "name": "Muse Video 六角色协作制片",
@@ -12340,7 +12340,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 379
+      "hot": 552
     },
     {
       "name": "叙事转影视改编读本",
@@ -12356,7 +12356,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 145
+      "hot": 147
     },
     {
       "name": "参考图转可编辑 PPTX",
@@ -12372,7 +12372,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 781
+      "hot": 976
     },
     {
       "name": "VisActor 图表叙事",
@@ -12388,7 +12388,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 493
+      "hot": 499
     },
     {
       "name": "SciPilot 论文写作与润色",
@@ -12404,7 +12404,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 253
+      "hot": 256
     },
     {
       "name": "技术长文写作流水线",
@@ -12420,7 +12420,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 378
+      "hot": 390
     },
     {
       "name": "Remotion 成片组装",
@@ -12436,7 +12436,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 272
+      "hot": 290
     },
     {
       "name": "一句话生成短视频全链路",
@@ -12452,7 +12452,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5283
+      "hot": 5525
     },
     {
       "name": "Papercraft 立体纸艺动画",
@@ -12468,7 +12468,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4000
+      "hot": 5093
     },
     {
       "name": "Artideck 可视协作页",
@@ -12484,7 +12484,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1200
+      "hot": 1284
     },
     {
       "name": "Visualize 交互式语音图解",
@@ -12500,7 +12500,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1485
+      "hot": 2501
     },
     {
       "name": "Open Diagram 架构图",
@@ -12516,7 +12516,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 478
+      "hot": 489
     },
     {
       "name": "顶会最佳论文写作",
@@ -12532,7 +12532,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1600
+      "hot": 1884
     },
     {
       "name": "Redaktura 俄语专业编辑",
@@ -12548,7 +12548,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 332
+      "hot": 350
     },
     {
       "name": "Tsuzuri 日文逐句写作",
@@ -12564,7 +12564,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 190
+      "hot": 228
     },
     {
       "name": "Ghost Editor 口播出片",
@@ -12580,7 +12580,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1235
+      "hot": 1483
     },
     {
       "name": "Muse 视频提示词工作流",
@@ -12596,7 +12596,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 704
+      "hot": 1011
     },
     {
       "name": "多语言本地化配音",
@@ -12612,7 +12612,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 178
+      "hot": 198
     },
     {
       "name": "The Design Project 演示文稿",
@@ -12628,7 +12628,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 113
+      "hot": 124
     },
     {
       "name": "OpenMontage SVG 角色动画",
@@ -12644,7 +12644,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 86840
+      "hot": 90263
     },
     {
       "name": "信息图与可视化讲解",
@@ -12660,7 +12660,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 212
+      "hot": 248
     },
     {
       "name": "中文科研论文写作与润色",
@@ -12676,7 +12676,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 6629
+      "hot": 6841
     },
     {
       "name": "英文 LaTeX 论文助手",
@@ -12692,7 +12692,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 595
+      "hot": 618
     },
     {
       "name": "DBS AI 味检测",
@@ -12708,7 +12708,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 11718
+      "hot": 11797
     },
     {
       "name": "小红书短视频全链路剪辑",
@@ -12724,7 +12724,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 222
+      "hot": 226
     },
     {
       "name": "电影化 AI 视频提示词工程师",
@@ -12740,7 +12740,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 161
+      "hot": 165
     },
     {
       "name": "Graph 数字增长动画",
@@ -12756,7 +12756,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2501
+      "hot": 3503
     },
     {
       "name": "手绘故事书动画",
@@ -12772,7 +12772,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 147
+      "hot": 152
     },
     {
       "name": "GSAP 官方时间轴技能",
@@ -12788,7 +12788,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 19835
+      "hot": 20285
     },
     {
       "name": "nihongo 日语写作护栏",
@@ -12804,7 +12804,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 355
+      "hot": 365
     },
     {
       "name": "英译汉翻译润色",
@@ -12820,7 +12820,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 116
+      "hot": 117
     },
     {
       "name": "博客 SEO 多语翻译",
@@ -12836,7 +12836,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3072
+      "hot": 3177
     },
     {
       "name": "整片视频产线",
@@ -12852,7 +12852,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5356
+      "hot": 5525
     },
     {
       "name": "人后大字竖屏包装",
@@ -12868,7 +12868,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 504
+      "hot": 597
     },
     {
       "name": "graphify",
@@ -20933,7 +20933,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5598
+      "hot": 5616
     },
     {
       "name": "Make a Logo",
@@ -20949,7 +20949,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 676
+      "hot": 719
     },
     {
       "name": "Make Motion",
@@ -20965,7 +20965,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 676
+      "hot": 719
     },
     {
       "name": "配图出图",
@@ -20982,7 +20982,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 798
+      "hot": 801
     },
     {
       "name": "漫画小课堂",
@@ -20999,7 +20999,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 798
+      "hot": 801
     },
     {
       "name": "Gentle Design",
@@ -21016,7 +21016,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3402
+      "hot": 3524
     },
     {
       "name": "Design Director",
@@ -21033,7 +21033,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 760
+      "hot": 796
     },
     {
       "name": "Three.js Animation",
@@ -21050,7 +21050,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5169
+      "hot": 5512
     },
     {
       "name": "Feima Poster",
@@ -21067,7 +21067,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1258
+      "hot": 1283
     },
     {
       "name": "Clio 创意总监",
@@ -21084,7 +21084,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 56585
+      "hot": 57154
     },
     {
       "name": "网文工坊·大纲",
@@ -21101,7 +21101,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 186
+      "hot": 200
     },
     {
       "name": "影视创作·故事五元素",
@@ -21118,7 +21118,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 548
+      "hot": 564
     },
     {
       "name": "社区发布文案",
@@ -21135,7 +21135,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3257
+      "hot": 3297
     },
     {
       "name": "Make the Film",
@@ -21152,7 +21152,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 800
+      "hot": 975
     },
     {
       "name": "Subtle 动态字幕",
@@ -21169,7 +21169,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 182
+      "hot": 190
     },
     {
       "name": "AI Voiceover 配音",
@@ -21186,7 +21186,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 569
+      "hot": 647
     },
     {
       "name": "Runway 开发者技能",
@@ -21203,7 +21203,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 80
+      "hot": 84
     },
     {
       "name": "ElevenLabs 语音转文字",
@@ -21220,7 +21220,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 621
+      "hot": 642
     },
     {
       "name": "ElevenLabs 文字转语音",
@@ -21237,7 +21237,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 621
+      "hot": 642
     },
     {
       "name": "Baoyu Diagram",
@@ -21254,7 +21254,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28401
+      "hot": 28616
     },
     {
       "name": "Three.js 视觉任务路由",
@@ -21271,7 +21271,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1110
+      "hot": 1150
     },
     {
       "name": "视觉绘图提示词",
@@ -21288,7 +21288,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 908
+      "hot": 977
     },
     {
       "name": "Glassmorphism 玻璃拟态",
@@ -21305,7 +21305,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 665
+      "hot": 673
     },
     {
       "name": "信息图与数据可视化",
@@ -21322,7 +21322,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 576
+      "hot": 647
     },
     {
       "name": "Storytelling with Data 数据叙事",
@@ -21356,7 +21356,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 100
+      "hot": 102
     },
     {
       "name": "社区文案生成器",
@@ -21373,7 +21373,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 162
+      "hot": 171
     },
     {
       "name": "俄语去 AI 味与事实核对",
@@ -21390,7 +21390,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 181
+      "hot": 188
     },
     {
       "name": "Humaniseur FR 法语去 AI 味",
@@ -21407,7 +21407,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 386
+      "hot": 390
     },
     {
       "name": "Remotion Geist 视频",
@@ -21441,7 +21441,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 143
+      "hot": 157
     },
     {
       "name": "AI 分镜导演",
@@ -21458,7 +21458,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 187
+      "hot": 266
     },
     {
       "name": "AI 短剧制片合同",
@@ -21475,7 +21475,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 187
+      "hot": 266
     },
     {
       "name": "Seedance 2.0 中文提示词",
@@ -21492,7 +21492,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 857
+      "hot": 859
     },
     {
       "name": "短剧视频与配乐提示词",
@@ -21509,7 +21509,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5719
+      "hot": 6096
     },
     {
       "name": "短剧分镜与场面调度",
@@ -21526,7 +21526,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5719
+      "hot": 6096
     },
     {
       "name": "HeyGen 数字人视频制片",
@@ -21543,7 +21543,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 604
+      "hot": 618
     },
     {
       "name": "HeyGen 视频翻译配音",
@@ -21560,7 +21560,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 604
+      "hot": 618
     },
     {
       "name": "宝玉文章封面图",
@@ -21577,7 +21577,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28420
+      "hot": 28616
     },
     {
       "name": "宝玉信息图",
@@ -21594,7 +21594,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28420
+      "hot": 28616
     },
     {
       "name": "宝玉知识漫画",
@@ -21611,7 +21611,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28420
+      "hot": 28616
     },
     {
       "name": "宝玉小红书图文卡片",
@@ -21628,7 +21628,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28420
+      "hot": 28616
     },
     {
       "name": "宝玉幻灯片图",
@@ -21645,7 +21645,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 28420
+      "hot": 28616
     },
     {
       "name": "Scenario 通用生图",
@@ -21662,7 +21662,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5083
+      "hot": 5782
     },
     {
       "name": "Scenario 品牌 VI 套件",
@@ -21679,7 +21679,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5083
+      "hot": 5782
     },
     {
       "name": "Scenario 电商产品图",
@@ -21696,7 +21696,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5083
+      "hot": 5782
     },
     {
       "name": "Scenario 精准文字海报",
@@ -21713,7 +21713,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5083
+      "hot": 5782
     },
     {
       "name": "图表诊断 Roast my chart",
@@ -21730,7 +21730,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 250
+      "hot": 262
     },
     {
       "name": "D3 React 图表构建",
@@ -21747,7 +21747,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 250
+      "hot": 262
     },
     {
       "name": "微软白板转信息图",
@@ -21764,7 +21764,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 129
+      "hot": 131
     },
     {
       "name": "编剧故事结构",
@@ -21781,7 +21781,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2345
+      "hot": 2394
     },
     {
       "name": "编剧场景写作",
@@ -21798,7 +21798,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2345
+      "hot": 2394
     },
     {
       "name": "编剧对白写作",
@@ -21815,7 +21815,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2345
+      "hot": 2394
     },
     {
       "name": "编剧格式与改编",
@@ -21832,7 +21832,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2345
+      "hot": 2394
     },
     {
       "name": "契诃夫戏剧法",
@@ -21849,7 +21849,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2345
+      "hot": 2394
     },
     {
       "name": "继承之战群像剧写法",
@@ -21866,7 +21866,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 2345
+      "hot": 2394
     },
     {
       "name": "学术论文去 AI 味",
@@ -21883,7 +21883,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 456
+      "hot": 461
     },
     {
       "name": "国自然申请书撰写自检",
@@ -21900,7 +21900,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1103
+      "hot": 1114
     },
     {
       "name": "韩语写作去 AI 味",
@@ -21917,7 +21917,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 321
+      "hot": 325
     },
     {
       "name": "押韵绘本故事创作",
@@ -21934,7 +21934,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 237
+      "hot": 238
     },
     {
       "name": "中文内部技术写作",
@@ -21951,7 +21951,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 227
+      "hot": 228
     },
     {
       "name": "Remotion 解说短片",
@@ -21968,7 +21968,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1820
+      "hot": 1902
     },
     {
       "name": "56 种口播视频特效",
@@ -21985,7 +21985,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1545
+      "hot": 1626
     },
     {
       "name": "视频转写断句校对字幕",
@@ -22002,7 +22002,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 2109
+      "hot": 2126
     },
     {
       "name": "Premiere Pro MCP 剪辑",
@@ -22019,7 +22019,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1049
+      "hot": 1102
     },
     {
       "name": "CartCut 时间线剪辑",
@@ -22053,7 +22053,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 580
+      "hot": 603
     },
     {
       "name": "Capsule Cinema 短视频 recipe",
@@ -22070,7 +22070,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 465
+      "hot": 504
     },
     {
       "name": "多元素动效编排",
@@ -22087,7 +22087,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "动画性能与帧预算",
@@ -22104,7 +22104,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "动效术语反查词典",
@@ -22121,7 +22121,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "动效机会挖掘",
@@ -22138,7 +22138,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "Emil 设计工程学",
@@ -22155,7 +22155,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "UI 极端数据压力测试",
@@ -22172,7 +22172,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "设计审美规则沉淀",
@@ -22189,7 +22189,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66122
+      "hot": 67247
     },
     {
       "name": "UIZZE 真实案例 UI 设计",
@@ -22206,7 +22206,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 414
+      "hot": 426
     },
     {
       "name": "截图 1:1 还原为 UI",
@@ -22223,7 +22223,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 414
+      "hot": 426
     },
     {
       "name": "UIZZE 案例雷达",
@@ -22240,7 +22240,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 414
+      "hot": 426
     },
     {
       "name": "Excalidraw 实时画布制图",
@@ -22274,7 +22274,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 346
+      "hot": 351
     },
     {
       "name": "面向 Agent 的文档写作",
@@ -22291,7 +22291,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 349826
+      "hot": 354791
     },
     {
       "name": "论文复现细节考据",
@@ -22308,7 +22308,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 470
+      "hot": 471
     },
     {
       "name": "AI 视频制片人剧组",
@@ -22325,7 +22325,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 51626
+      "hot": 53592
     },
     {
       "name": "Edge TTS 神经语音合成",
@@ -22359,7 +22359,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 545
+      "hot": 546
     },
     {
       "name": "Inkworks 机械原理交互图纸",
@@ -22376,7 +22376,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1056
+      "hot": 1138
     },
     {
       "name": "Blender Anything 真实场景重建",
@@ -22393,7 +22393,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 840
+      "hot": 1874
     },
     {
       "name": "NB3 像素角色精灵表",
@@ -22410,7 +22410,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1170
+      "hot": 1370
     },
     {
       "name": "Generate Icons 原创图标库",
@@ -22427,7 +22427,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 333
+      "hot": 368
     },
     {
       "name": "Text to CAD 参数化建模",
@@ -22444,7 +22444,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 29028
+      "hot": 29204
     },
     {
       "name": "Kubai Icons 动效图标",
@@ -22461,7 +22461,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2189
+      "hot": 2271
     },
     {
       "name": "House Plan Designer 户型设计器",
@@ -22478,7 +22478,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1212
+      "hot": 1253
     },
     {
       "name": "卖点信息图设计",
@@ -22495,7 +22495,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 241
+      "hot": 246
     },
     {
       "name": "法律图表大师",
@@ -22512,7 +22512,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 193
+      "hot": 202
     },
     {
       "name": "Motion2Code 动效还原",
@@ -22529,7 +22529,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 382
+      "hot": 384
     },
     {
       "name": "JSON Canvas 白板脑图",
@@ -22546,7 +22546,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 59242
+      "hot": 59546
     },
     {
       "name": "Hairline Create 等轴测线描",
@@ -22563,7 +22563,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 5100
+      "hot": 5225
     },
     {
       "name": "Hands-on Deck PPTX 精修",
@@ -22597,7 +22597,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4588
+      "hot": 4601
     },
     {
       "name": "Email Drafter 商务邮件起草",
@@ -22614,7 +22614,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 15352
+      "hot": 15629
     },
     {
       "name": "电商视觉文案",
@@ -22631,7 +22631,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1805
+      "hot": 1829
     },
     {
       "name": "Promo Writer 音乐宣发文案",
@@ -22648,7 +22648,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 779
+      "hot": 790
     },
     {
       "name": "英文学术写作",
@@ -22665,7 +22665,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 782
+      "hot": 815
     },
     {
       "name": "Paper Review 审稿意见",
@@ -22682,7 +22682,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 782
+      "hot": 815
     },
     {
       "name": "Writing Clearly and Concisely",
@@ -22716,7 +22716,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 67046
+      "hot": 67659
     },
     {
       "name": "Reader Panel 读者试读",
@@ -22733,7 +22733,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 550
+      "hot": 571
     },
     {
       "name": "Novel Studio Create 网文章节创作",
@@ -22767,7 +22767,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 146
+      "hot": 148
     },
     {
       "name": "Produce Long-form Novel 长篇小说",
@@ -22784,7 +22784,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 135
+      "hot": 138
     },
     {
       "name": "Humanizer-zh-next 中文去 AI 腔",
@@ -22801,7 +22801,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 284
+      "hot": 286
     },
     {
       "name": "Humanize Text Skill 双语去 AI 味",
@@ -22835,7 +22835,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 170
+      "hot": 171
     },
     {
       "name": "Anti-vibe Writing 终稿去模板腔",
@@ -22869,7 +22869,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 956
+      "hot": 977
     },
     {
       "name": "精确视频描述",
@@ -22886,7 +22886,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 287
+      "hot": 290
     },
     {
       "name": "Seedance 2.0 提示词设计",
@@ -22903,7 +22903,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 843
+      "hot": 845
     },
     {
       "name": "Sync Labs 口型同步",
@@ -22920,7 +22920,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 287
+      "hot": 290
     },
     {
       "name": "剪辑与蒙太奇导演",
@@ -22937,7 +22937,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 287
+      "hot": 290
     },
     {
       "name": "微短剧剧本创作全流程",
@@ -22954,7 +22954,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1769
+      "hot": 1774
     },
     {
       "name": "短剧剪辑成片",
@@ -22971,7 +22971,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 5969
+      "hot": 6096
     },
     {
       "name": "AI Video Generation 多模型生成",
@@ -22988,7 +22988,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 845
+      "hot": 848
     },
     {
       "name": "Video Shortform 短视频单镜头",
@@ -23005,7 +23005,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1273
+      "hot": 1283
     },
     {
       "name": "Stickman Video Director 火柴人白板动画导演",
@@ -23022,7 +23022,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 12700
+      "hot": 13062
     },
     {
       "name": "Cinematic Poster 电影级海报构图",
@@ -23039,7 +23039,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2556
+      "hot": 2586
     },
     {
       "name": "Unslop Anything UI 去味审查",
@@ -23056,7 +23056,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4631
+      "hot": 5005
     },
     {
       "name": "Antislop Human 去 AI 腔文案",
@@ -23073,7 +23073,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 11643
+      "hot": 11734
     },
     {
       "name": "STE80 Humanizer 简化英语去 AI 味",
@@ -23090,7 +23090,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1424
+      "hot": 1438
     },
     {
       "name": "WeWrite 公众号内容流水线",
@@ -23107,7 +23107,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3894
+      "hot": 3923
     },
     {
       "name": "公文起草 Gongwen Draft",
@@ -23124,7 +23124,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1071
+      "hot": 1083
     },
     {
       "name": "公文起草与规范化",
@@ -23141,7 +23141,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 166
+      "hot": 167
     },
     {
       "name": "Explainer Video 爆款动画复刻",
@@ -23158,7 +23158,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 3879
+      "hot": 5119
     },
     {
       "name": "Audio to Subtitles 真实时间戳字幕",
@@ -23175,7 +23175,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1810
+      "hot": 1812
     },
     {
       "name": "Video Short 成品短视频",
@@ -23209,7 +23209,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1777
+      "hot": 1849
     },
     {
       "name": "Design With Images 参考图迭代设计",
@@ -23226,7 +23226,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1547
+      "hot": 1549
     },
     {
       "name": "Craft Diorama 微缩场景提示词",
@@ -23277,7 +23277,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 66794
+      "hot": 67247
     },
     {
       "name": "Imagegen 前端网页生成",
@@ -23294,7 +23294,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 112803
+      "hot": 113052
     },
     {
       "name": "Writing Assistant 中文写作流水线",
@@ -23311,7 +23311,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 799
+      "hot": 801
     },
     {
       "name": "Cinematic three.js Scenes 电影感三维场景",
@@ -23328,7 +23328,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 395
+      "hot": 403
     },
     {
       "name": "Scrolltide AI Studio 滚动动效网页",
@@ -23345,7 +23345,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1684
+      "hot": 1757
     },
     {
       "name": "Guizang Material Illustration 质感标注插画",
@@ -23362,7 +23362,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1333
+      "hot": 1336
     },
     {
       "name": "Infographic Generator 品牌信息图规格",
@@ -23379,7 +23379,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 862
+      "hot": 869
     },
     {
       "name": "Data Visualization Expert 科研数据绘图",
@@ -23413,7 +23413,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 4431
+      "hot": 4436
     },
     {
       "name": "Mobile App UI Design 移动应用界面设计",
@@ -23430,7 +23430,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 750
+      "hot": 755
     },
     {
       "name": "Logo Designer 标志设计",
@@ -23481,7 +23481,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1572
+      "hot": 1573
     },
     {
       "name": "Aceternity UI 组件实现",
@@ -23515,7 +23515,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 245
+      "hot": 246
     },
     {
       "name": "RW Peer Review 同行评审",
@@ -23532,7 +23532,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 245
+      "hot": 246
     },
     {
       "name": "OMA Academic Writing 出版级学术英文",
@@ -23549,7 +23549,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 1526
+      "hot": 1535
     },
     {
       "name": "Scientific Writing 科研论文写作",
@@ -23583,7 +23583,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1221
+      "hot": 1272
     },
     {
       "name": "Wrap Anything 年度回顾视频",
@@ -23651,7 +23651,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 275
+      "hot": 276
     },
     {
       "name": "AntV AVA 数据可视化分析",
@@ -23668,7 +23668,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1745
+      "hot": 1746
     },
     {
       "name": "Visualise 图表与可视化生成",
@@ -23719,7 +23719,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 535
+      "hot": 538
     },
     {
       "name": "Icon Design 图标体系设计",
@@ -23736,7 +23736,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1068
+      "hot": 1073
     },
     {
       "name": "Hire Your Mck 咨询级 PPT",
@@ -23753,7 +23753,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2073
+      "hot": 2098
     },
     {
       "name": "Beautify GitHub README 主页美化",
@@ -23770,7 +23770,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2114
+      "hot": 2115
     },
     {
       "name": "Banana3 2.5D 视差动画",
@@ -23787,7 +23787,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 1381
+      "hot": 1386
     },
     {
       "name": "Live2D Forge 立绘转交互",
@@ -23804,7 +23804,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 663
+      "hot": 671
     },
     {
       "name": "PixelCore 像素风场景生成",
@@ -23821,7 +23821,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 3365
+      "hot": 3405
     },
     {
       "name": "Figma Generate Design 设计生成",
@@ -23838,7 +23838,7 @@
       "icon": "",
       "bg": "",
       "tool": "visual",
-      "hot": 2649
+      "hot": 2651
     },
     {
       "name": "Penguin Harness Writing 证据优先写作",
@@ -23855,7 +23855,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 4091
+      "hot": 4109
     },
     {
       "name": "OMD Humanize 多语种本地化润色",
@@ -23906,7 +23906,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 313
+      "hot": 314
     },
     {
       "name": "Solo Founder Humanize 创始人叙事",
@@ -24008,7 +24008,7 @@
       "icon": "",
       "bg": "",
       "tool": "writing",
-      "hot": 3862
+      "hot": 3863
     },
     {
       "name": "AI 漫剧全流程导演",
@@ -24025,7 +24025,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 1183
+      "hot": 1186
     },
     {
       "name": "BB Video 纯代码视频创作",
@@ -24042,7 +24042,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 307
+      "hot": 311
     },
     {
       "name": "Fal AI 分镜到短片",
@@ -24110,7 +24110,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 11040
+      "hot": 11055
     },
     {
       "name": "Popost 爆款视频翻拍",
@@ -24127,7 +24127,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 7955
+      "hot": 8187
     },
     {
       "name": "Raea 万物渲染引擎",
@@ -24144,7 +24144,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 6489
+      "hot": 6498
     },
     {
       "name": "Motion Graphics Director 动态图形导演",
@@ -24178,7 +24178,7 @@
       "icon": "",
       "bg": "",
       "tool": "video",
-      "hot": 383
+      "hot": 388
     }
   ],
   "categories": [
