@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:37:21.543Z",
+  "updatedAt": "2026-12-23T10:01:05.051Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -24179,6 +24179,1043 @@
       "bg": "",
       "tool": "video",
       "hot": 388
+    },
+    {
+      "name": "Web Data Visualization 官方可视化路由",
+      "desc": "OpenAI 官方 Web 可视化总路由：按任务派发最简真实图表专家，兼顾移动端与可访问性",
+      "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-data-visualization/skills/data-visualization",
+      "category": "dataviz",
+      "tags": [
+        "OpenAI官方",
+        "数据可视化",
+        "图表选型",
+        "可访问性",
+        "路由"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 12762
+    },
+    {
+      "name": "Figma Generate Diagram 图表生成规范",
+      "desc": "OpenAI 官方 FigJam 图表前置规范：流程图、架构图、时序图、ERD 的类型路由与语法约束",
+      "url": "https://github.com/openai/plugins/tree/main/plugins/figma/skills/figma-generate-diagram",
+      "category": "diagram",
+      "tags": [
+        "OpenAI官方",
+        "Figma",
+        "流程图",
+        "架构图",
+        "时序图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 12762
+    },
+    {
+      "name": "Scroll World 滚动穿越 3D 落地页",
+      "desc": "用 Higgsfield 生成连贯场景与运镜，搭建滚动驱动的「穿越世界」无剪辑 3D 落地页",
+      "url": "https://github.com/oso95/scroll-world/tree/main/skills/scroll-world",
+      "category": "design",
+      "tags": [
+        "3D落地页",
+        "滚动叙事",
+        "运镜",
+        "Higgsfield",
+        "前端设计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 11976
+    },
+    {
+      "name": "Make Interfaces Feel Better 界面质感打磨",
+      "desc": "针对「说不上哪里怪」的界面做细节打磨：层次、排版、图标、状态反馈与微动效",
+      "url": "https://github.com/jakubkrehel/make-interfaces-feel-better/tree/main/skills/make-interfaces-feel-better",
+      "category": "design",
+      "tags": [
+        "界面打磨",
+        "视觉层次",
+        "微动效",
+        "设计评审",
+        "最小改动"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 4695
+    },
+    {
+      "name": "NB3 Live2D Studio 零 SDK 角色工作台",
+      "desc": "从角色设定图端到端生成零 SDK WebGL2 Live2D 角色与 52 点面捕交互工作台",
+      "url": "https://github.com/Misakago/langcore-live2d-studio/tree/main/.agents/skills/nb3-live2d-studio",
+      "category": "animation",
+      "tags": [
+        "Live2D",
+        "WebGL2",
+        "面捕",
+        "角色动画",
+        "零SDK"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3894
+    },
+    {
+      "name": "Datavis 数据可视化工具包",
+      "desc": "基于 D3.js / Chart.js / SVG 的可视化工具包：色板比例尺、感知准确图表、力导向网络",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills/tree/main/bundled/skills/datavis",
+      "category": "dataviz",
+      "tags": [
+        "D3.js",
+        "Chart.js",
+        "SVG",
+        "数据可视化",
+        "色板"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3885
+    },
+    {
+      "name": "MotionSites Web Builder 电影感落地页",
+      "desc": "从 MotionSites 成品设计与素材出发构建电影感落地页并截图自检，亦可输出 v0/Bolt 提示词",
+      "url": "https://github.com/Motionsites-AI/claude-skill/tree/main/plugins/motionsites-web-builder/skills/motionsites-web-builder",
+      "category": "design",
+      "tags": [
+        "电影感",
+        "落地页",
+        "Hero",
+        "截图自检",
+        "提示词"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 3835
+    },
+    {
+      "name": "Excalidraw Skill 实时画布工具箱",
+      "desc": "Excalidraw 元素级 CRUD、截图自审迭代、PNG/SVG 导入导出与 Mermaid 转换",
+      "url": "https://github.com/yctimlin/mcp_excalidraw/tree/main/skills/excalidraw-skill",
+      "category": "excalidraw",
+      "tags": [
+        "Excalidraw",
+        "MCP",
+        "画布编辑",
+        "Mermaid",
+        "截图自审"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2776
+    },
+    {
+      "name": "Nimbalyst Excalidraw 一次成型绘图",
+      "desc": "生成流程图/架构图/系统图的 .excalidraw 文件，核心约束是一次成型、禁止无谓重画",
+      "url": "https://github.com/nimbalyst/nimbalyst/tree/main/packages/extensions/excalidraw/claude-plugin/skills/excalidraw",
+      "category": "excalidraw",
+      "tags": [
+        "Excalidraw",
+        "架构图",
+        "一次成型",
+        "流程图",
+        "系统图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2223
+    },
+    {
+      "name": "Nimbalyst Animation 技术原理动画",
+      "desc": "编写 .anim.json 分步骤状态文件，把静态架构图变成可播放的技术原理动画",
+      "url": "https://github.com/nimbalyst/nimbalyst/tree/main/packages/extensions/animation/claude-plugin/skills/animation",
+      "category": "animation",
+      "tags": [
+        ".anim.json",
+        "技术动画",
+        "状态分步",
+        "架构图",
+        "请求流转"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2223
+    },
+    {
+      "name": "Paper Deck 论文转 AIGC 幻灯片",
+      "desc": "论文/技术文章转高质感幻灯片：先做叙事与逐页视觉导演，再逐页生图合成 PPTX/PDF",
+      "url": "https://github.com/zsyggg/paper-craft-skills/tree/main/skills/paper-deck",
+      "category": "ppt",
+      "tags": [
+        "论文转PPT",
+        "视觉导演",
+        "AIGC",
+        "PPTX",
+        "可返修"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1889
+    },
+    {
+      "name": "Paper Comic 论文机制一张图",
+      "desc": "抽取论文核心机制，按封面/概述/细节图组合生成「一张图讲透一个机制」的图解",
+      "url": "https://github.com/zsyggg/paper-craft-skills/tree/main/skills/paper-comic",
+      "category": "diagram",
+      "tags": [
+        "论文图解",
+        "机制拆解",
+        "示意图",
+        "AIGC",
+        "科研"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1889
+    },
+    {
+      "name": "External Diagram Mermaid Generate",
+      "desc": "Salesforce 官方 Mermaid 架构图技能：OAuth 流程、ERD、集成时序与 Agentforce 结构图",
+      "url": "https://github.com/forcedotcom/sf-skills/tree/main/skills/external-diagram-mermaid-generate",
+      "category": "diagram",
+      "tags": [
+        "Salesforce官方",
+        "Mermaid",
+        "OAuth",
+        "ERD",
+        "ASCII回退"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1791
+    },
+    {
+      "name": "GPT Image 2 PPT 模板仿制",
+      "desc": "用 gpt-image-2 逐页直出高清 PNG 并打包 PPTX，内置 10 套风格且支持仿制用户 .pptx 模板",
+      "url": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
+      "category": "ppt",
+      "tags": [
+        "gpt-image-2",
+        "PPTX",
+        "模板仿制",
+        "风格集",
+        "高清出图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1562
+    },
+    {
+      "name": "Shader Art Coding 着色器艺术",
+      "desc": "面向 Shadertoy/WebGL2 的程序化 GLSL 片元着色器创作与调试：SDF、体积云、反馈",
+      "url": "https://github.com/gokayfem/shader-skills/tree/main/skills/shader-art-coding",
+      "category": "design",
+      "tags": [
+        "GLSL",
+        "WebGL2",
+        "Shadertoy",
+        "SDF",
+        "程序纹理"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1505
+    },
+    {
+      "name": "Norman Figure 科研多面板配图",
+      "desc": "参照 Nature/Science 已发表范例设计、复刻与质检科研多面板配图，产出可复现 Python/R 图表",
+      "url": "https://github.com/N-tongxue/norman-skill/tree/main/norman-figure",
+      "category": "dataviz",
+      "tags": [
+        "科研配图",
+        "Nature",
+        "Science",
+        "多面板",
+        "可复现"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1232
+    },
+    {
+      "name": "Norman Fig2PPT 科研图转可编辑 PPT",
+      "desc": "把科研图、机制图、流程图与截图重建为原生可编辑 PowerPoint 对象，含快速与高级两档",
+      "url": "https://github.com/N-tongxue/norman-skill/tree/main/norman-fig2ppt",
+      "category": "ppt",
+      "tags": [
+        "科研图",
+        "可编辑PPT",
+        "图示重建",
+        "PowerPoint",
+        "两档流程"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1232
+    },
+    {
+      "name": "Beautiful Feishu Whiteboard 飞书白板",
+      "desc": "内置 35 套配色与飞书 SVG 硬规则，从 SVG 生成可编辑飞书白板并返回文档链接与渲染图",
+      "url": "https://github.com/zarazhangrui/beautiful-feishu-whiteboard",
+      "category": "diagram",
+      "tags": [
+        "飞书白板",
+        "SVG",
+        "35套配色",
+        "可编辑",
+        "信息图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 820
+    },
+    {
+      "name": "Data Visualization Python 出版级图表",
+      "desc": "用 matplotlib/seaborn 完成分布、关系、对比类图表，含配色、标注、图例与汇报样式",
+      "url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/data-visualization",
+      "category": "dataviz",
+      "tags": [
+        "matplotlib",
+        "seaborn",
+        "Python",
+        "出版级",
+        "业务汇报"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 415
+    },
+    {
+      "name": "Data Visualization 可复现数据工作流",
+      "desc": "在可复现本地数据工作流中实施图表：版本感知 API、显式假设声明与验收校验",
+      "url": "https://github.com/sandbaseai/sandbase-skills/tree/main/marketing/data-visualization",
+      "category": "dataviz",
+      "tags": [
+        "可复现",
+        "数据工作流",
+        "API版本",
+        "假设声明",
+        "验收"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 214
+    },
+    {
+      "name": "Unslop 官方编号化去 AI 腔",
+      "desc": "Cursor 官方插件：编号化 AI 腔清单（破折号、强行三分、模糊归因等），保留原意逐条删改",
+      "url": "https://github.com/cursor/plugins/tree/main/pstack/skills/unslop",
+      "category": "humanizer",
+      "tags": [
+        "Cursor官方",
+        "去AI味",
+        "编号规则",
+        "语气保全",
+        "文本编辑"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 27135
+    },
+    {
+      "name": "CCF 论文正文写作",
+      "desc": "CCF/计算机顶会论文正文起草与压缩，含 prose 质量门禁、协作契约与人工交接控制",
+      "url": "https://github.com/mikubaka88/CCFA-Skills/tree/main/ccf-paper-writer",
+      "category": "methodology",
+      "tags": [
+        "CCF",
+        "顶会论文",
+        "正文起草",
+        "质量门禁",
+        "协作契约"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 5526
+    },
+    {
+      "name": "CCF 学术去 AI 味",
+      "desc": "面向计算机论文的去 AI 化预检策略与语言规范，作为正文类子技能的强制前置门",
+      "url": "https://github.com/mikubaka88/CCFA-Skills/tree/main/ccf-humanization",
+      "category": "humanizer",
+      "tags": [
+        "CCF",
+        "学术写作",
+        "去AI味",
+        "预检",
+        "语言规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 5526
+    },
+    {
+      "name": "Structured Peer Review 结构化同行评审",
+      "desc": "按 CONSORT/STROBE/PRISMA 等报告规范系统评审稿件与基金申请，产出建设性意见",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills/tree/main/bundled/skills/peer-review",
+      "category": "methodology",
+      "tags": [
+        "同行评审",
+        "CONSORT",
+        "STROBE",
+        "PRISMA",
+        "基金申请"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 3885
+    },
+    {
+      "name": "SlopMonster 双模型交叉去 slop",
+      "desc": "先按目标读者与体裁检查 AI 痕迹并改写，再让不同模型家族交叉复审，适合 README/落地页/邮件",
+      "url": "https://github.com/ItsssssJack/SlopMonster",
+      "category": "humanizer",
+      "tags": [
+        "去AI味",
+        "双模型复审",
+        "体裁适配",
+        "README",
+        "交叉审计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1447
+    },
+    {
+      "name": "Book Publishing 电子书出版流水线",
+      "desc": "五角色 Agent 团队协同完成书稿结构编辑、校对、封面、元数据与发行设置",
+      "url": "https://github.com/revfactory/harness-100/tree/main/en/11-book-publishing/.claude/skills/book-publishing",
+      "category": "methodology",
+      "tags": [
+        "电子书",
+        "出版流程",
+        "多角色协作",
+        "校对",
+        "元数据"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1338
+    },
+    {
+      "name": "Writing Principles 小说读者奖励原理",
+      "desc": "拆解小说读者奖励通道与 LLM 训练对散文的损伤，用于起草与诊断平铺直叙段落",
+      "url": "https://github.com/haowjy/creative-writing-skills/tree/main/skills/writing-principles",
+      "category": "methodology",
+      "tags": [
+        "小说原理",
+        "读者奖励",
+        "散文诊断",
+        "LLM写作",
+        "叙事"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 666
+    },
+    {
+      "name": "Creative Writing Craft 虚构创作技法",
+      "desc": "覆盖小说生产模式、散文技法、场景机制、风格分析与类型写作工艺",
+      "url": "https://github.com/haowjy/creative-writing-skills/tree/main/skills/creative-writing-craft",
+      "category": "longform",
+      "tags": [
+        "虚构创作",
+        "场景工艺",
+        "风格分析",
+        "类型写作",
+        "小说"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 666
+    },
+    {
+      "name": "Research Writing 30 场景论文 Prompt 库",
+      "desc": "30 个按需加载的科研写作 Prompt，覆盖文献调研→大纲→初稿→润色→图表→回复审稿人",
+      "url": "https://github.com/alfonso0512/research-writing-skill",
+      "category": "methodology",
+      "tags": [
+        "科研写作",
+        "Prompt库",
+        "论文润色",
+        "审稿回复",
+        "基金申请"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 615
+    },
+    {
+      "name": "Kosmos Peer Review 科学稿件评审",
+      "desc": "系统评估方法学、统计、可复现性、伦理与图表规范，输出分阶段同行评审报告",
+      "url": "https://github.com/jimmc414/Kosmos/tree/master/kosmos-claude-scientific-skills/scientific-skills/peer-review",
+      "category": "methodology",
+      "tags": [
+        "同行评审",
+        "统计学",
+        "可复现性",
+        "科研伦理",
+        "图表规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 607
+    },
+    {
+      "name": "Novel Evaluator 小说文本初筛评估",
+      "desc": "仅依据提供文本从市场潜力、创新属性等维度为匿名样章与稿件打分，不引入外部热度",
+      "url": "https://github.com/VanGong1999/screen-creative-skills/tree/master/category/novel-screening/novel-evaluator",
+      "category": "methodology",
+      "tags": [
+        "小说评估",
+        "匿名初筛",
+        "市场潜力",
+        "创新属性",
+        "文本打分"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 565
+    },
+    {
+      "name": "Copywriting Prose Creator 文案散文创作",
+      "desc": "21KB 文案正文创作规范，覆盖核心主张、语气与句式质感",
+      "url": "https://github.com/samber/cc-skills/tree/main/skills/copywriting-prose-creator",
+      "category": "methodology",
+      "tags": [
+        "文案创作",
+        "散文",
+        "主张",
+        "语气",
+        "句式"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 390
+    },
+    {
+      "name": "Press Release Writer 新闻稿写作",
+      "desc": "按媒体通稿结构撰写标题、导语、引语与 boilerplate，专攻对外发布文本",
+      "url": "https://github.com/samber/cc-skills/tree/main/skills/press-release-writer",
+      "category": "methodology",
+      "tags": [
+        "新闻稿",
+        "媒体通稿",
+        "导语",
+        "引语",
+        "对外发布"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 390
+    },
+    {
+      "name": "LinkedIn Ghostwriting 职业长帖代笔",
+      "desc": "为个人品牌撰写 LinkedIn 长帖，匹配作者声音与职业叙事",
+      "url": "https://github.com/samber/cc-skills/tree/main/skills/linkedin-ghostwriting",
+      "category": "longform",
+      "tags": [
+        "LinkedIn",
+        "代笔",
+        "个人品牌",
+        "职业叙事",
+        "长帖"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 390
+    },
+    {
+      "name": "Axu Novel 阿序长篇小说工作流",
+      "desc": "纯 Markdown 档案驱动的长篇网文连载系统：五步开书、作者确认门禁、逐章改稿",
+      "url": "https://github.com/asass-11/axu-novel/tree/main/axu-novel",
+      "category": "longform",
+      "tags": [
+        "长篇小说",
+        "网文连载",
+        "Markdown档案",
+        "确认门禁",
+        "逐章改稿"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 149
+    },
+    {
+      "name": "Fanqie Novel Skill 番茄长篇写作系统",
+      "desc": "面向番茄平台的 120 万字级长篇网文工作流，内置状态文件、去 AI 专项与 8 项商业审查",
+      "url": "https://github.com/304769384-png/fanqie-novel-skill",
+      "category": "longform",
+      "tags": [
+        "番茄小说",
+        "长篇网文",
+        "状态文件",
+        "8项审查",
+        "商业写作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 116
+    },
+    {
+      "name": "Seedance 分镜生成器",
+      "desc": "把小说/文章/大纲拆成 Seedance 2.0 多集剧本、角色资产提示词与分镜脚本",
+      "url": "https://github.com/liangdabiao/Seedance2-Storyboard-Generator/tree/main/.claude/skills/seedance-storyboard-generator",
+      "category": "prompting",
+      "tags": [
+        "Seedance2.0",
+        "分镜",
+        "剧本",
+        "角色资产",
+        "文资视剪"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 3118
+    },
+    {
+      "name": "B 站视频转录",
+      "desc": "B 站 BV 号/链接字幕优先抓取，缺失时下载音频用 SenseVoice-Small 转录并输出 Markdown",
+      "url": "https://github.com/chubbyguan/chubbyskills/tree/main/bilibili-transcribe",
+      "category": "subtitle",
+      "tags": [
+        "B站",
+        "字幕抓取",
+        "SenseVoice",
+        "语音转录",
+        "Markdown"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1388
+    },
+    {
+      "name": "Shorts 逐词字幕绿幕",
+      "desc": "按人声逐词同步生成 2-3 词一屏的绿幕字幕片段（含 ProRes 4444 alpha），适配 Shorts 安全区",
+      "url": "https://github.com/fahniazz/shorts-studio-skills/tree/main/skills/captions",
+      "category": "subtitle",
+      "tags": [
+        "逐词字幕",
+        "绿幕",
+        "ProRes4444",
+        "Shorts",
+        "AE抠像"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 1037
+    },
+    {
+      "name": "FredTalk Remotion 出片",
+      "desc": "口播音频/逐字稿/字幕与组件库匹配，关键帧确认后输出完整 Remotion 视频与局部返修",
+      "url": "https://github.com/njrhts2kvv-star/FredTalk/tree/main/skills/fred-remotion-output",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "口播",
+        "逐字稿",
+        "关键帧",
+        "局部返修"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 629
+    },
+    {
+      "name": "Tesseract 本地剪辑",
+      "desc": "用本地 Tesseract 引擎剪辑素材：保留对白、声音设计、混音与原生动效叠加",
+      "url": "https://github.com/mirage-hq/Tesseract/tree/main/skills/tesseract-video",
+      "category": "fullstack",
+      "tags": [
+        "本地剪辑",
+        "声音设计",
+        "混音",
+        "动效叠加",
+        "可编辑工程"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 455
+    },
+    {
+      "name": "Sentry Demo Video 产品演示片",
+      "desc": "基于浏览器实拍用 Remotion 制作产品演示、旁白讲解与发布短片，含配乐/字幕/渲染验收",
+      "url": "https://github.com/getsentry/junior/tree/main/packages/junior-agent-browser/skills/demo-video",
+      "category": "remotion",
+      "tags": [
+        "Sentry",
+        "Remotion",
+        "产品演示",
+        "浏览器实拍",
+        "渲染验收"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 446
+    },
+    {
+      "name": "637 动效选型图鉴",
+      "desc": "637 个动效卡、128 段样片与 11 套配方，按场景意图选效果、参数与提示词并渲染 HTML 示例",
+      "url": "https://github.com/gongnyang/awesome-ai-motion",
+      "category": "prompting",
+      "tags": [
+        "动效图鉴",
+        "637动效卡",
+        "提示词",
+        "配方",
+        "HTML示例"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 417
+    },
+    {
+      "name": "Reav 视频反向拆解",
+      "desc": "带时间码拆解参考视频的钩子、剪辑、运镜、画面与声音，产出可执行的原创复刻配方",
+      "url": "https://github.com/kunchenguid/reav/tree/main/skills/reav",
+      "category": "prompting",
+      "tags": [
+        "视频拆解",
+        "时间码",
+        "钩子",
+        "运镜",
+        "复刻配方"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 390
+    },
+    {
+      "name": "Muse 动画短片流水线",
+      "desc": "Muse AI 上从角色设定、剧本/关键帧、分镜生视频到配音与 ffmpeg 合成 MP4 的端到端流程",
+      "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film",
+      "category": "fullstack",
+      "tags": [
+        "Muse",
+        "动画短片",
+        "角色设定",
+        "分镜",
+        "ffmpeg"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 388
+    },
+    {
+      "name": "Explainer Board Brief 讲解板简报",
+      "desc": "逐行读 YouTube 口播稿，找出需视觉化信息并写成「一图一观点」的讲解板设计简报",
+      "url": "https://github.com/sirioberati/YouTube-AI-Motion-Graphics/tree/main/skills/explainer-board-brief",
+      "category": "prompting",
+      "tags": [
+        "讲解板",
+        "口播稿",
+        "一图一观点",
+        "视觉化",
+        "YouTube"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 309
+    },
+    {
+      "name": "Seedance 2.5 可控生成",
+      "desc": "用 Seedream 5.0 Pro 分镜 + Seedance 2.0/2.5 做人物/商品一致性、首尾帧与参考生视频",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/tree/main/skills/seedance-2-5-skill",
+      "category": "prompting",
+      "tags": [
+        "Seedance2.5",
+        "Seedream",
+        "一致性",
+        "首尾帧",
+        "参考生视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 302
+    },
+    {
+      "name": "文章转竖屏 Remotion 视频",
+      "desc": "把文章 URL/txt/剧本做成 50-60 秒 9:16 Remotion 竖屏视频，含 TTS 与音效模板",
+      "url": "https://github.com/Cuongyd196/remotion-cuongit-template/tree/main/.agents/skills/content-to-video",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "竖屏",
+        "文章转视频",
+        "TTS",
+        "音效"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 278
+    },
+    {
+      "name": "MotionCool 讲解动画",
+      "desc": "3 套全画布讲解动画风格（纸蓝手绘/OS 波普/像素 RPG），静帧确认、确定性校验与渲染质检",
+      "url": "https://github.com/Jackywxsz/motioncool",
+      "category": "fullstack",
+      "tags": [
+        "讲解动画",
+        "3套风格",
+        "静帧确认",
+        "确定性校验",
+        "渲染质检"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 258
+    },
+    {
+      "name": "Zack D 风格科普短片",
+      "desc": "单一好奇选题自动生成 3D 科普短片：钩子脚本、角色表、3D 关键帧、动效、克隆配音与字幕",
+      "url": "https://github.com/Anil-matcha/zack-d-films-ai-video-generator",
+      "category": "fullstack",
+      "tags": [
+        "科普短片",
+        "3D关键帧",
+        "钩子脚本",
+        "克隆配音",
+        "字幕"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 207
+    },
+    {
+      "name": "Audio Driven Motion 音频驱动全身表演",
+      "desc": "用 ComfyUI 开源权重（LTX-2/Wan 2.2 S2V/InfiniteTalk）让音频驱动人物全身动作与音乐节奏",
+      "url": "https://github.com/mojomast/open-higgsfield-skills/tree/main/skills/audio-driven-motion",
+      "category": "ai-video",
+      "tags": [
+        "ComfyUI",
+        "LTX-2",
+        "Wan2.2",
+        "音频驱动",
+        "全身表演"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 206
+    },
+    {
+      "name": "Qisi Video Remix 视频创意改编",
+      "desc": "参考视频 → 新故事剧本、人物造型、分镜表与分段视频提示词的创意改编策划",
+      "url": "https://github.com/wyuzhi/qisi-video-remix",
+      "category": "prompting",
+      "tags": [
+        "视频改编",
+        "剧本",
+        "人物造型",
+        "分镜表",
+        "提示词"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 206
+    },
+    {
+      "name": "True Story Video 纪实短片制作",
+      "desc": "基于一手资料制作可核查的事实短片，含开场悬念、证据核验、时间化处理与本地审片",
+      "url": "https://github.com/EH-bitcoin/true-story-video/tree/main/skills/true-story-video",
+      "category": "fullstack",
+      "tags": [
+        "纪实短片",
+        "一手资料",
+        "证据核验",
+        "时间线",
+        "本地审片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 198
+    },
+    {
+      "name": "Muse 真人感 UGC 视频",
+      "desc": "7 步带做真人感 UGC 视频：台词脚本、角色反推、定妆母图、分镜提示词、Muse 生视频与剪辑",
+      "url": "https://github.com/Frio99/muse-ugc-skills/tree/main/skills/muse-ugc-video",
+      "category": "ai-video",
+      "tags": [
+        "UGC视频",
+        "真人感",
+        "定妆母图",
+        "分镜提示词",
+        "Muse"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 179
+    },
+    {
+      "name": "高斯泼溅漫游视频",
+      "desc": "把 3DGS/.ply 扫描做成 Remotion/HyperFrames/PlayCanvas 漫游视频，含洞口/色偏/配音字幕诊断",
+      "url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "category": "fullstack",
+      "tags": [
+        "3DGS",
+        "高斯泼溅",
+        "漫游视频",
+        "Remotion",
+        "诊断"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 178
+    },
+    {
+      "name": "Motion Educator 教学动效视频",
+      "desc": "16 种视觉模板先画分镜再逐帧渲染教学讲解片，含 ElevenLabs 一镜配音、字幕与音效",
+      "url": "https://github.com/zeative/motion-educator",
+      "category": "fullstack",
+      "tags": [
+        "教学视频",
+        "16种模板",
+        "分镜",
+        "ElevenLabs",
+        "逐帧渲染"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 167
+    },
+    {
+      "name": "Jianying Create 剪映 MCP 剪辑",
+      "desc": "通过剪映 MCP 管理草稿、多轨剪辑、口播去水词、智能包装、字幕改误与批量切片导出",
+      "url": "https://github.com/aahl/skills/tree/main/skills/jianying-create",
+      "category": "fullstack",
+      "tags": [
+        "剪映",
+        "MCP",
+        "多轨剪辑",
+        "去水词",
+        "批量切片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 165
+    },
+    {
+      "name": "Muse Video Replica 视频 1:1 复刻",
+      "desc": "ffprobe/ffmpeg 量数并拆解参考短视频为 Meta Muse Video 复刻提示词包，含跑偏定向返工",
+      "url": "https://github.com/Jasper1277/muse-video-replica",
+      "category": "prompting",
+      "tags": [
+        "Muse Video",
+        "ffprobe",
+        "视频复刻",
+        "提示词包",
+        "定向返工"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 156
+    },
+    {
+      "name": "UI 倾斜镜头发布片",
+      "desc": "抓取真实运行界面 DOM，用 3D 相机+景深逐帧渲染发布视频与 5-8 张静帧",
+      "url": "https://github.com/pritamux/ui-perspective-shots/tree/main/skills/ui-perspective-shots",
+      "category": "fullstack",
+      "tags": [
+        "UI演示",
+        "3D相机",
+        "景深",
+        "逐帧渲染",
+        "发布素材"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 138
+    },
+    {
+      "name": "金尘马 AI 视频剪辑",
+      "desc": "中文口播原片按审定逐字稿剪辑，产出纯字幕/黑金/暗黑科技风成片与封面",
+      "url": "https://github.com/jinchenma94/jinchenma-ai-video-editing",
+      "category": "subtitle",
+      "tags": [
+        "中文口播",
+        "逐字稿剪辑",
+        "字幕",
+        "封面",
+        "风格化"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 134
+    },
+    {
+      "name": "Heditor 创意剪辑",
+      "desc": "把口播/播客录屏用 HyperFrames+GSAP 剪成竖屏或长视频，含逐词字幕、命名风格、音效与钩子测试",
+      "url": "https://github.com/pycodebr/heditor/tree/main/skills/heditor",
+      "category": "fullstack",
+      "tags": [
+        "HyperFrames",
+        "GSAP",
+        "逐词字幕",
+        "钩子测试",
+        "创意剪辑"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 127
     }
   ],
   "categories": [
