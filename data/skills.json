@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:01:05.051Z",
+  "updatedAt": "2026-12-24T10:01:45.116Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -25216,6 +25216,575 @@
       "bg": "",
       "tool": "video",
       "hot": 127
+    },
+    {
+      "name": "Iris 科研绘图",
+      "desc": "17 个 Python/R 科研出版级绘图技能",
+      "url": "https://github.com/JLSteenwyk/iris",
+      "category": "dataviz",
+      "tags": [
+        "科研绘图",
+        "Python",
+        "R",
+        "色盲友好",
+        "论文图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 265
+    },
+    {
+      "name": "Tufte 数据可视化",
+      "desc": "以数据墨迹比为准则审查与重绘图表",
+      "url": "https://github.com/caylent/tufte-data-viz/tree/main/skills/tufte-data-viz",
+      "category": "dataviz",
+      "tags": [
+        "Tufte",
+        "数据可视化",
+        "图表审查",
+        "极简"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 254
+    },
+    {
+      "name": "瑞士风格图表镜头",
+      "desc": "瑞士国际主义排版+图表驱动的逐镜演示动画",
+      "url": "https://github.com/Unclecheng-li/AI_Animation/tree/master/skills/swiss-shot-demos",
+      "category": "animation",
+      "tags": [
+        "瑞士风格",
+        "图表动画",
+        "分镜",
+        "HTML",
+        "演示视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1987
+    },
+    {
+      "name": "微软演示与媒体制作",
+      "desc": "HTML 幻灯片、录屏、配音与 MP4 统一制作路由",
+      "url": "https://github.com/microsoft/hve-core/blob/main/plugins/planning/skills/presentation-media-production/SKILL.md",
+      "category": "ppt",
+      "tags": [
+        "微软官方",
+        "reveal.js",
+        "幻灯片",
+        "录屏",
+        "MP4"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1706
+    },
+    {
+      "name": "Marp 演示文稿",
+      "desc": "7 套主题生成专业 Marp 幻灯片",
+      "url": "https://github.com/softaworks/agent-toolkit/tree/main/skills/marp-slide",
+      "category": "ppt",
+      "tags": [
+        "Marp",
+        "Markdown",
+        "幻灯片",
+        "PDF"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2803
+    },
+    {
+      "name": "表情包工厂",
+      "desc": "基于 memegen.link 批量生成社媒梗图",
+      "url": "https://github.com/softaworks/agent-toolkit/tree/main/skills/meme-factory",
+      "category": "image-gen",
+      "tags": [
+        "梗图",
+        "表情包",
+        "社媒",
+        "memegen"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2803
+    },
+    {
+      "name": "视觉设计基础",
+      "desc": "字体、配色、间距与图标的系统化设计令牌",
+      "url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/visual-design-foundations/SKILL.md",
+      "category": "design",
+      "tags": [
+        "设计令牌",
+        "排版",
+        "配色",
+        "无障碍",
+        "图标"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 44061
+    },
+    {
+      "name": "Open Artifacts 创作台",
+      "desc": "生成可编辑的幻灯片、画板与仪表盘等本地文件",
+      "url": "https://github.com/openartifactsai/open-artifacts/tree/main/skills/open-artifacts",
+      "category": "design",
+      "tags": [
+        "开放格式",
+        "幻灯片",
+        "白板",
+        "仪表盘",
+        "本地文件"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 2065
+    },
+    {
+      "name": "图表灵感检索",
+      "desc": "动笔前检索 3-5 个已发表图表借鉴结构",
+      "url": "https://github.com/holtzy/dataviz-skills/tree/main/inspiration",
+      "category": "dataviz",
+      "tags": [
+        "图表灵感",
+        "Data to Viz",
+        "案例检索",
+        "配色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 262
+    },
+    {
+      "name": "出版级 Matplotlib 图表",
+      "desc": "用 Matplotlib 与 Seaborn 产出可发表的统计图",
+      "url": "https://github.com/holtzy/dataviz-skills/tree/main/matplotlib",
+      "category": "dataviz",
+      "tags": [
+        "Matplotlib",
+        "Seaborn",
+        "Python",
+        "出版级图表"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 262
+    },
+    {
+      "name": "出版级 ggplot2 图表",
+      "desc": "用 R 语言 ggplot2 生成发表级统计图",
+      "url": "https://github.com/holtzy/dataviz-skills/tree/main/ggplot2",
+      "category": "dataviz",
+      "tags": [
+        "ggplot2",
+        "R",
+        "出版级图表",
+        "统计绘图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 262
+    },
+    {
+      "name": "设计完成度量化评分",
+      "desc": "把渲染产物中的精致度拆成可测的技术指标",
+      "url": "https://github.com/epoko77-ai/design-diversity/tree/main/.claude/skills/craft-scoring",
+      "category": "design",
+      "tags": [
+        "设计评分",
+        "量化审计",
+        "PPTX",
+        "DOM",
+        "质量把关"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 389
+    },
+    {
+      "name": "PPT 视觉惯用语",
+      "desc": "系统整理演示文稿专属的视觉表达法",
+      "url": "https://github.com/epoko77-ai/design-diversity/tree/main/.claude/skills/ppt-design-idioms",
+      "category": "ppt",
+      "tags": [
+        "PPT",
+        "版式",
+        "视觉惯用语",
+        "演示设计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 389
+    },
+    {
+      "name": "新粗野主义演示文稿",
+      "desc": "Anime.js 驱动的交互式 HTML 演示页",
+      "url": "https://github.com/glebis/claude-skills/tree/main/presentation-generator",
+      "category": "ppt",
+      "tags": [
+        "新粗野主义",
+        "HTML",
+        "Anime.js",
+        "交互式演示"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 425
+    },
+    {
+      "name": "Tufte 风格数据报告",
+      "desc": "生成独立 HTML 的 Tufte 信息图与仪表盘",
+      "url": "https://github.com/glebis/claude-skills/tree/main/tufte-report",
+      "category": "dataviz",
+      "tags": [
+        "Tufte",
+        "信息图",
+        "仪表盘",
+        "HTML 报告"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 425
+    },
+    {
+      "name": "人类主笔 AI 编辑",
+      "desc": "严肃长文的独立子代理审稿工作流",
+      "url": "https://github.com/tjxj/z-skills/tree/main/z-writing-editor",
+      "category": "methodology",
+      "tags": [
+        "长文编辑",
+        "独立审稿",
+        "子代理",
+        "写作工作流"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 772
+    },
+    {
+      "name": "简中学术写作",
+      "desc": "证据锁定与逐段衔接的中文论文写作",
+      "url": "https://github.com/WenyuChiou/academic-writing-skills/tree/main/skills/academic-writing-skills-zh-cn",
+      "category": "methodology",
+      "tags": [
+        "学术写作",
+        "简体中文",
+        "证据对齐",
+        "Word 修订"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 837
+    },
+    {
+      "name": "公文去 AI 味",
+      "desc": "事实冻结、表达放开的公文改写与机检",
+      "url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen-humanize",
+      "category": "humanizer",
+      "tags": [
+        "公文",
+        "去 AI 味",
+        "Word 修订",
+        "机检"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1091
+    },
+    {
+      "name": "Compound 写作 AI 痕迹清理",
+      "desc": "扫描并清理 13 类 AI 写作残留",
+      "url": "https://github.com/EveryInc/compound-writing/tree/main/skills/cw-ai-check",
+      "category": "humanizer",
+      "tags": [
+        "AI 痕迹",
+        "文本清理",
+        "源材料保真",
+        "写作质检"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 464
+    },
+    {
+      "name": "四步精译润色",
+      "desc": "中英日互译的分析、初译、审校与终稿",
+      "url": "https://github.com/rookie-ricardo/erduo-skills/tree/main/skills/translate-polisher",
+      "category": "methodology",
+      "tags": [
+        "翻译",
+        "中英日",
+        "术语表",
+        "精校"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 940
+    },
+    {
+      "name": "科学论文逻辑诊断",
+      "desc": "修复论文手稿的可读性与论证逻辑",
+      "url": "https://github.com/Boom5426/Nature-Paper-Skills/tree/main/skills/core/write-scientific-manuscript",
+      "category": "methodology",
+      "tags": [
+        "科学论文",
+        "逻辑诊断",
+        "可读性",
+        "断言校准"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 744
+    },
+    {
+      "name": "学术论文三步翻译",
+      "desc": "公式与引用零损伤的双栏对照学术翻译",
+      "url": "https://github.com/infometa/workbuddyskills/tree/main/skills/academic-translation",
+      "category": "methodology",
+      "tags": [
+        "学术翻译",
+        "公式保护",
+        "双栏对照",
+        "HTML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 500
+    },
+    {
+      "name": "网文去 AI 味改稿",
+      "desc": "网文表达、场景用笔与因果断层三层精修",
+      "url": "https://github.com/zenstory-ai/oh-story/tree/main/skills/story-deslop",
+      "category": "humanizer",
+      "tags": [
+        "网文",
+        "去 AI 味",
+        "因果断层",
+        "精修"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 9741
+    },
+    {
+      "name": "Remotion 技术讲解视频工厂",
+      "desc": "图解动画与 AI 配音成片，时长由 TTS 实测驱动",
+      "url": "https://github.com/wwwzhouhui/skills_collection/tree/main/remotion-video-factory",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "技术讲解",
+        "TTS",
+        "图解动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 303
+    },
+    {
+      "name": "商汤代码驱动视频",
+      "desc": "用 Canvas/SVG/Three.js/Remotion 以代码生成视频",
+      "url": "https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video/tree/main/skills/code-video",
+      "category": "remotion",
+      "tags": [
+        "商汤",
+        "代码视频",
+        "Canvas",
+        "Three.js",
+        "Remotion"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 875
+    },
+    {
+      "name": "拼贴解说视频",
+      "desc": "把素材拼贴成 60-90 秒 HyperFrames 解说片",
+      "url": "https://github.com/heygen-com/hyperframes-community-skills/tree/master/skills/vox-explainer",
+      "category": "ai-video",
+      "tags": [
+        "HeyGen",
+        "HyperFrames",
+        "拼贴解说",
+        "社区精选"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 358
+    },
+    {
+      "name": "3D 空间字幕",
+      "desc": "围绕说话人做 3D 空间排布的字幕效果",
+      "url": "https://github.com/heygen-com/hyperframes-community-skills/tree/master/skills/camera-3d-captions",
+      "category": "subtitle",
+      "tags": [
+        "3D 字幕",
+        "HyperFrames",
+        "口播",
+        "镜头运动"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 358
+    },
+    {
+      "name": "字节视频后期编辑",
+      "desc": "拼接、混音、SRT 生成与字幕烧录五模式",
+      "url": "https://github.com/bytedance/agentkit-samples/tree/main/skills/byted-util-video-editor",
+      "category": "subtitle",
+      "tags": [
+        "字节官方",
+        "FFmpeg",
+        "SRT",
+        "混音",
+        "字幕烧录"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 511
+    },
+    {
+      "name": "带货字幕与花字",
+      "desc": "ASS/SRT 字幕、花字与竖屏安全区规范",
+      "url": "https://github.com/xianyu110/ecommerce-video-skills/tree/main/skills/subtitles-and-text-effects",
+      "category": "subtitle",
+      "tags": [
+        "电商视频",
+        "ASS",
+        "花字",
+        "竖屏安全区"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 202
+    },
+    {
+      "name": "免费电商口播配音",
+      "desc": "基于 edge-tts 的逐句配音，无需 API Key",
+      "url": "https://github.com/xianyu110/ecommerce-video-skills/tree/main/skills/ai-voiceover-edge-tts",
+      "category": "dubbing",
+      "tags": [
+        "edge-tts",
+        "口播配音",
+        "电商视频",
+        "零密钥"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 202
+    },
+    {
+      "name": "成片反解为可编辑工程",
+      "desc": "把任意视频反建为逐帧可编辑的 HyperFrames 工程",
+      "url": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",
+      "category": "fullstack",
+      "tags": [
+        "HeyGen",
+        "HyperFrames",
+        "视频反解",
+        "二次编辑"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 112742
+    },
+    {
+      "name": "视频媒体层制作",
+      "desc": "TTS 配音、BGM、SFX、转写与混音一体化",
+      "url": "https://github.com/heygen-com/hyperframes/tree/main/skills/media-use",
+      "category": "dubbing",
+      "tags": [
+        "HeyGen",
+        "TTS",
+        "BGM",
+        "SFX",
+        "混音"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 112742
+    },
+    {
+      "name": "演示文稿转动画视频",
+      "desc": "把幻灯片重构为旁白驱动的运动图形视频",
+      "url": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/presentation-video",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "演示视频",
+        "运动图形",
+        "旁白"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 54640
+    },
+    {
+      "name": "Remotion 动画字幕",
+      "desc": "TikTok/卡拉OK/YouTube 与极简字幕四套预设",
+      "url": "https://github.com/DojoCodingLabs/remotion-superpowers/tree/main/skills/add-captions",
+      "category": "subtitle",
+      "tags": [
+        "Remotion",
+        "动画字幕",
+        "卡拉OK",
+        "TikTok"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 228
+    },
+    {
+      "name": "播客音频波形视频",
+      "desc": "播客音频转多说话人波形与逐词字幕社媒视频",
+      "url": "https://github.com/glebis/claude-skills/tree/main/audiogram",
+      "category": "dubbing",
+      "tags": [
+        "播客",
+        "波形视频",
+        "逐词字幕",
+        "9:16"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 425
     }
   ],
   "categories": [
