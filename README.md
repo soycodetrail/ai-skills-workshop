@@ -1,7 +1,7 @@
 # AI 技能工坊
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-1841-2563eb)](https://soycodetrail.github.io/ai-skills-workshop/)
+[![Items](https://img.shields.io/badge/items-1939-2563eb)](https://soycodetrail.github.io/ai-skills-workshop/)
 [![Categories](https://img.shields.io/badge/categories-20-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/ai-skills-workshop/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-27 16:03:45 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
+> 最近同步：`2026-12-28 16:01:19 UTC`（由脚本自动同步自 豆码涌现（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现（BeanCode Emergence） · 更多精选内容）
 
@@ -25,26 +25,26 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（1841 个精选条目 / 20 个分类）
+## 内容导航（1939 个精选条目 / 20 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/ai-skills-workshop/)中按关键字与标签即时筛选。
 
-- [PPT 制作](#cat-ppt-制作)（84）
-- [动画 3D](#cat-动画-3d)（102）
-- [图像生成](#cat-图像生成)（119）
+- [PPT 制作](#cat-ppt-制作)（88）
+- [动画 3D](#cat-动画-3d)（111）
+- [图像生成](#cat-图像生成)（129）
 - [手绘图表](#cat-手绘图表)（33）
-- [架构图表](#cat-架构图表)（93）
-- [数据可视化](#cat-数据可视化)（56）
-- [设计 UI](#cat-设计-ui)（167）
-- [Remotion](#cat-remotion)（87）
-- [提示词/导演](#cat-提示词-导演)（80）
-- [全链路](#cat-全链路)（112）
+- [架构图表](#cat-架构图表)（96）
+- [数据可视化](#cat-数据可视化)（58）
+- [设计 UI](#cat-设计-ui)（174）
+- [Remotion](#cat-remotion)（91）
+- [提示词/导演](#cat-提示词-导演)（84）
+- [全链路](#cat-全链路)（124）
 - [配音翻译](#cat-配音翻译)（32）
-- [字幕/配音](#cat-字幕-配音)（90）
-- [AI 视频](#cat-ai-视频)（139）
-- [长篇创作](#cat-长篇创作)（129）
-- [去 AI 味](#cat-去-ai-味)（69）
-- [方法论](#cat-方法论)（333）
+- [字幕/配音](#cat-字幕-配音)（91）
+- [AI 视频](#cat-ai-视频)（152）
+- [长篇创作](#cat-长篇创作)（137）
+- [去 AI 味](#cat-去-ai-味)（71）
+- [方法论](#cat-方法论)（352）
 - [resume-build](#cat-resume-build)（44）
 - [resume-optimize](#cat-resume-optimize)（7）
 - [job-hunt](#cat-job-hunt)（14）
@@ -54,7 +54,7 @@
 
 <a id="cat-ppt-制作" name="cat-ppt-制作"></a>
 
-### PPT 制作（84）
+### PPT 制作（88）
 
 - [PPTX (官方)](https://github.com/anthropics/skills/tree/main/pptx) — 自然语言生成 PowerPoint：版式、图表、演讲备注一键产出  
   标签：PPT / PPTX / 演示 / 办公
@@ -154,6 +154,10 @@
   标签：PPT / 幻灯片 / 可编辑 / 演讲
 - [doca](https://github.com/workhold/doca) — Doca｜开源文档管理与知识库，支持多人协同编辑、在线文档、Markdown、表格、幻灯片、画布和 AI 助手。  
   标签：TypeScript / ai-assistant / canvas / collaborative-editing
+- [可探索 Beamer 幻灯片](https://github.com/claesbackman/AI-research-feedback/tree/main/Skills/explorable-beamer) — 论文转 LaTeX Beamer 演示稿，用 TikZ 分阶段推演并逐页校验  
+  标签：Beamer / LaTeX / 学术演讲 / PDF
+- [可探索论文演讲 Deck](https://github.com/claesbackman/AI-research-feedback/tree/main/Skills/explorable-deck) — 论文转 Quarto reveal.js 演讲稿，一页一观点并配可交互分步图表  
+  标签：reveal.js / Quarto / 学术演讲 / HTML
 - [PPT Agent 工作流](https://github.com/mucsbr/ppt-agent-workflow-san) — 生成 HTML/PNG 幻灯片预览并把 HTML 转成原生可编辑 PowerPoint 的 Agent 工作流  
   标签：PPT / PPTX / HTML 转 PPTX / Agent 工作流
 - [McKinsey PPTX](https://github.com/seulee26/mckinsey-pptx) — 麦肯锡风格 PPTX：40 个咨询模板 + 会「为选择辩护」的 subagent  
@@ -184,6 +188,10 @@
   标签：Python / agent-skills / ai-design / ai-presentation
 - [论文可编辑概览图](https://github.com/yzhao062/anywhere-agents/tree/main/packages/pypi/anywhere_agents/composer/skills/editable-figure) — 论文与 proposal 的可编辑 PowerPoint 概览图设计与校验  
   标签：PPT 制作 / 论文可编辑概览图
+- [科研汇报 PPT](https://github.com/dminghao12-dotcom/bluewhite-ppt-skills/tree/main/research-ppt-skill) — 论文与实验数据转可编辑科研 PPT，含学者红/学术蓝模板与主图精读  
+  标签：科研PPT / PPTX / 组会 / 答辩
+- [蓝色看板汇报 PPT](https://github.com/dminghao12-dotcom/bluewhite-ppt-skills/tree/main/blue-report-ppt) — 36 页蓝色数据看板模板库拼装中文述职/季度汇报 PPT，原生图表可编辑  
+  标签：PPTX / 工作汇报 / 模板库 / 原生图表
 - [PPT Agent Skill 咨询级演示文稿](https://github.com/Akxan/ppt-agent-skill) — 六步流水线生成 PPT，26 种风格 + 18 种图表，导出 HTML 与可编辑 PPTX  
   标签：PPT / 演示文稿 / 图表 / 可编辑PPTX / 六步流水线
 - [故事脊梁演讲稿](https://github.com/mblode/agent-skills) — 先立故事脊梁与结尾再做视觉系统，按场合调信息密度、附口语化演讲备注，一份大纲产出完整可编辑演示稿  
@@ -227,7 +235,7 @@
 
 <a id="cat-动画-3d" name="cat-动画-3d"></a>
 
-### 动画 3D（102）
+### 动画 3D（111）
 
 - [Slack GIF Creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) — Anthropic 官方：生成 Slack 优化的动画 GIF  
   标签：GIF / Animation / Slack / Anthropic
@@ -357,8 +365,16 @@
   标签：Three.js / 3D / 程序化 / WebGL
 - [3D 标题序列](https://github.com/charlie947/motion-graphics-skills) — 493 发布级动态图形技能库中的 3D 标题序列：代码驱动的电影感片头，含 13 个场景技能  
   标签：动态图形 / 3D / 片头 / Motion
+- [SVG 角色动效](https://github.com/rossark0/rossark-motion-skill/tree/main/SKILL.md) — 把任意 SVG 图形转成 60fps 可信动效，含眨眼、呼吸与全身表演  
+  标签：SVG 动画 / 60fps / 角色动效
+- [交互机械仿真](https://github.com/AirsupHQ/machine-skill/tree/main/SKILL.md) — 一句话生成照片级物理机械交互 3D 单页仿真，并附 20–30 秒展示片  
+  标签：3D 仿真 / 交互网页 / 机械 / 动画
 - [Spine Animation Ai](https://github.com/GenielabsOpenSource/spine-animation-ai) — Spine 骨骼动画 AI 生成（自动生成的技能文件）  
   标签：动画
+- [3D 渲染过程短片](https://github.com/Moh4696/open-3d-skills/tree/main/skills/render-reel) — 用 three.js 让模型切换多种渲染质感，产出「制作过程」产品动效短片  
+  标签：three.js / 3D 短片 / 渲染质感
+- [滚动逐帧影片](https://github.com/Moh4696/open-3d-skills/tree/main/skills/scroll-film) — 滚动驱动逐帧播放预渲染运镜与产品旋转，构建滚动叙事网页段落  
+  标签：滚动叙事 / 逐帧 / Web 动效
 - [Snapcn 克制动效审计](https://github.com/shadcn-labs/snapcn) — 以克制为原则扫描 UI 值得加动效处，输出精确 easing/时长方案并强制列出应拒绝项  
   标签：动效审计 / 微交互 / 克制设计 / easing / UI
 - [漫画小课堂](https://github.com/yunshu0909/yunshu_skillshub) — 固定 IP 老师讲概念，产出 3:4 竖版 6-9 页教程漫画  
@@ -389,12 +405,22 @@
   标签：动效还原 / GSAP / SVG / 逐帧比对 / 无缝循环
 - [Astra 风格 3D 产品片](https://github.com/systoai-design/astra-animation) — 电影感 3D 产品片：连续机位、节拍锁定与成片核验  
   标签：动画 3D
+- [插画转 Live2D 模型](https://github.com/shino369/live2d-from-image/tree/main/SKILL.md) — 单张立绘或拆件图转可绑定 Live2D Cubism v5 模型，附 WebGL 预览与展示片  
+  标签：Live2D / 角色绑定 / WebGL
 - [Blender 程序化短片导演](https://github.com/remi-kailli/blender-procedural-animation-skill/tree/main/skills/procedural-blender-animation) — Blender Python 程序化 3D 短片导演、动画、评审与交付全流程  
   标签：动画 3D
 - [Cc Blender Skill](https://github.com/RobLe3/cc-blender-skill) — A Claude Code skill plugin that lets Claude use Blender like  
   标签：动画
 - [Motion Dev Animations Skill](https://github.com/199-biotechnologies/motion-dev-animations-skill) — Motion.dev 官方动效技能（月下载 1000 万+，Framer Motion 继任者）  
   标签：动画
+- [电影感产品镜头](https://github.com/1weiho/skills/tree/main/skills/cinematic-shot) — 以斜俯特写、浅景深与缓慢运镜拍摄软件 UI 发布短片及同款静帧  
+  标签：产品短片 / 镜头语言 / UI 影像
+- [手绘 2D 动画](https://github.com/buildwithhanif/claude-animation-skill/tree/main/plugins/claude-animation/skills/claude-animation) — 纯 JavaScript 制作纸纹、排线质感的手绘短篇 2D 逐帧动画  
+  标签：手绘动画 / 2D / JavaScript
+- [UI 线框揭幕短片](https://github.com/willdphan/willphan-skills/tree/main/skills/ui-wireframe-reveal) — 把单个 UI 组件包装成 8 秒倾斜线框自绘揭幕动画，用于发布与作品集  
+  标签：UI 动效 / 线框 / 揭幕片
+- [代码动画动作音效](https://github.com/Shouzhuo03/Shouzhuo-SFX-skill/tree/main/shouzhuo-sfx) — 读取 HTML/GSAP/Three.js 时间轴与缓动曲线，程序化合成并对齐动作音效  
+  标签：动效音效 / GSAP / 程序化音频 / WAV
 - [维多利亚蓝图机制动画](https://github.com/intincrab/blueprint) — 以专利图纸与蓝图纸风格逐件搭建机械原理动画并带编号引线讲解  
   标签：机制动画 / 蓝图纸 / 原理讲解 / 分件演示
 - [Pixel Art Studio](https://github.com/Gamezxz/pixel-art-studio) — Pillow 逐像素画像素画（不依赖扩散模型）  
@@ -436,7 +462,7 @@
 
 <a id="cat-图像生成" name="cat-图像生成"></a>
 
-### 图像生成（119）
+### 图像生成（129）
 
 - [Algorithmic Art (官方)](https://github.com/anthropics/skills/tree/main/algorithmic-art) — 用 p5.js 生成分形、几何与算法艺术：从一句话创意到可运行作品  
   标签：算法艺术 / p5.js / 生成艺术 / 创意视觉
@@ -482,6 +508,12 @@
   标签：Lua / computer-graphics / computer-vision / dcgan
 - [GPT-Image-2 提示词工程](https://github.com/anbeime/skill) — Prompt as Code 原子化 Schema + 20 多个工业 JSON 模板，批量产出可控商业出图提示词  
   标签：GPT-Image-2 / 提示词工程 / 电商主图 / 海报 / JSON 模板
+- [极简海报提示词](https://github.com/yang0/handraw-style/tree/master/skills/poster-prompt-generator) — 按主题、受众、内容密度与主题色输出结构化 AI 海报提示词  
+  标签：海报 / 提示词 / 排版 / 配色
+- [手绘风格提示词库](https://github.com/yang0/handraw-style/tree/master/skills/handdraw-style-prompter) — 内置 300+ 画风与主题色，批量产出封面、插图、海报、信息图与组图提示词  
+  标签：手绘风 / 提示词 / 封面 / 信息图
+- [文章视频封面设计](https://github.com/yang0/handraw-style/tree/master/skills/article-cover-designer) — 提炼摘要与受众，按公众号/小红书/视频平台画幅生成封面设计方案  
+  标签：封面设计 / 公众号 / 多画幅
 - [VAR](https://github.com/FoundationVision/VAR) — [NeurIPS 2024 Best Paper Award][GPT beats diffusion] [sc  
   标签：Jupyter Notebook / auto-regressive-model / autoregressive-models / diffusion-models
 - [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) — Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H  
@@ -596,8 +628,16 @@
   标签：AI绘画
 - [Gemini Drawing Skill](https://github.com/WJZ-P/gemini-skill) — Gemini 绘图操作规范：优先级与安全约束前置的生图技能  
   标签：AI绘画
+- [创作者封面工坊](https://github.com/kangarooking/kangarooking-skills/tree/main/cover-skill) — 结合标题、真人肖像与 IP 元素制作短视频/公众号平台封面与缩略图  
+  标签：封面 / 缩略图 / IP 视觉
 - [配图出图](https://github.com/yunshu0909/yunshu_skillshub) — 28 种带样张风格库，为文章批量配图并生成统一对比页  
   标签：配图 / 图像生成 / 风格库 / 中文 / 公众号
+- [拾景纸刊视觉](https://github.com/kangarooking/kangarooking-skills/tree/main/shijing-paper-zine) — 把日常照片转为克制的纸质刊物版式与图文排版视觉  
+  标签：纸刊风 / 照片排版 / 视觉风格
+- [代码程序化绘画](https://github.com/cloveric/claude-drawing-skill/tree/main/SKILL.md) — 不调用生图模型，用代码逐笔绘出 83 种画风（水墨、浮世绘、厚涂等）  
+  标签：程序化绘画 / 83 种画风 / 插画 / 代码艺术
+- [3D 全息闪卡](https://github.com/HRuiCcc/RuiC-card-skill/tree/main/SKILL.md) — 一句话或参考图生成可拖转、带流光与景深层次的 3D 收藏卡网页  
+  标签：3D 闪卡 / Three.js / Blender / 视觉设计
 - [文章转中文视觉内容](https://github.com/threerocks/article2media/tree/main/skills/article2media) — 文章/视频一键转手机长图、X 长图与手写知识卡片  
   标签：长图 / 知识卡片 / 中文排版 / 视觉内容
 - [Charles 海报与印章设计](https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-create-graphics) — 植物、日式瑞士、动态模糊等 11 种风格的海报与印章  
@@ -632,6 +672,8 @@
   标签：AI绘画
 - [等距像素场景精修](https://github.com/cayden970207/nb3-pixel-scene-craft) — NB3 2:1 等距像素场景五倍精修流水线，零接缝拼块与局部修补  
   标签：图像生成 / 等距像素场景精修
+- [参考图造字体](https://github.com/qianyushen/fonter-skill/tree/main/SKILL.md) — 由单张字标参考图提炼字形并产出可安装的 TTF/OTF 字体文件  
+  标签：字体设计 / 字标 / TTF / OTF
 - [Nano Banana Pro 图像生成手册](https://github.com/hoodini/ai-agents-skills) — 面向 Google gemini-3-pro-image-preview 的完整调用手册：Python/TypeScript/cURL 三套示例、搜索 grounding、多轮迭代编辑与角色一致性  
   标签：图像生成 / Gemini / Nano Banana / Search Grounding / Next.js
 - [Static Visual Design](https://github.com/xorbitsai/xagent) — 把广告/海报/横幅/社媒图一次渲染成 PNG/JPEG：版式、标题与品牌化排版内嵌  
@@ -640,6 +682,10 @@
   标签：AI绘画
 - [fal 电商产品摄影](https://github.com/fal-ai-community/skills/tree/main/skills/ecommerce-product-photography) — 基于真实 SKU 参考生成一致的主图、细节图与场景图  
   标签：电商摄影 / SKU / 产品主图 / fal.ai
+- [图片风格蒸馏](https://github.com/liangdabiao/glm-image-skills/tree/main/image-style-distill) — 从 1–3 张参考图蒸馏可复用中文提示词清单，并输出 3:2 风格蒸馏板  
+  标签：风格蒸馏 / 提示词 / 视觉分析
+- [照片视觉身份证](https://github.com/liangdabiao/glm-image-skills/tree/main/photo-visual-id) — 拆解任意照片的构图、光影、色彩，产出 16:9 可视化分析板与反推提示词  
+  标签：视觉分析 / 构图 / 配色 / 提示词
 - [纯代码可编辑插画海报](https://github.com/Correr-Zhou/code2image-master) — 纯代码绘制可编辑插画与海报，含构思、起稿与迭代修订流程  
   标签：图像生成 / 纯代码可编辑插画海报
 - [Book Illustrator 童书插画](https://github.com/jamesrochabrun/skills) — 专家级童书插画指南，按年龄段/色彩/角色设计产出风格一致的章节插画  
@@ -750,7 +796,7 @@
 
 <a id="cat-架构图表" name="cat-架构图表"></a>
 
-### 架构图表（93）
+### 架构图表（96）
 
 - [graphify](https://github.com/Graphify-Labs/graphify) — Turn any codebase, with its docs, SQL schemas, configs,  
   标签：Python / ai-agents / antigravity / ast
@@ -796,6 +842,8 @@
   标签：TypeScript / diagrams / mermaid / 精选Skill
 - [yn](https://github.com/purocean/yn) — A highly extensible Markdown editor featuring version co  
   标签：TypeScript / agent / chatgpt / deepseek
+- [Draw.io 图表技能](https://github.com/jgraph/drawio-mcp/tree/main/plugins/claude-code/skills/drawio) — 用 Mermaid 或原生 XML 生成可编辑 .drawio 图表并导出 PNG/SVG/PDF  
+  标签：draw.io / Mermaid / 流程图 / 架构图
 - [mermaid-cli](https://github.com/mermaid-js/mermaid-cli) — Command line tool for the Mermaid library  
   标签：JavaScript / cli / diagrams / mermaid
 - [pele](https://github.com/obsidianmd/pele) — Renders Mermaid diagrams faster than you'd run from a vo  
@@ -832,6 +880,8 @@
   标签：Mermaid / 图表 / SVG
 - [flux-markdown](https://github.com/xykong/flux-markdown) — Markdown Preview Enhanced for macOS QuickLook  
   标签：Swift / developer-tools / gfm / katex
+- [科研架构图](https://github.com/yjz211/vivid-illustration-skill/tree/main/channels/vivid-architecture-diagram-skill) — 系统/模型架构图 SVG 资产，支持 A/B 候选与可编辑 PPTX/SVG/PDF 交付  
+  标签：架构图 / SVG / PPTX / 科研绘图
 - [vscode-markdown-pdf](https://github.com/yzane/vscode-markdown-pdf) — Markdown converter for Visual Studio Code  
   标签：HTML / markdown / mermaid / pdf
 - [SeeCode](https://github.com/Aryanutkarsh/SeeCode) — 用紧凑 JSON 规范生成 45 类可动画、可探索的编辑级图表（架构/流程/时序/状态机…）  
@@ -908,6 +958,8 @@
   标签：等距图 / 架构可视化 / 交互 HTML / 系统文档
 - [研究风 draw.io 图示构建](https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder) — 面向论文与研究图示的可编辑 draw.io 构建与截图迭代精修流程  
   标签：科研配图 / draw.io / 可编辑图示 / 迭代精修
+- [交互式等距机械图解](https://github.com/MrBongoC/ai-iso-skill/tree/main/skills/iso-figure) — 单文件 HTML/SVG 绘制黑白等距线稿机械图，部件可点击并带实时读数  
+  标签：等距线稿 / 技术插画 / HTML / SVG
 - [SVG Diagram 本地模板库](https://github.com/tonyzedginidze/svgdiagram/tree/main/skills/svgdiagram) — 1073 套出版级 SVG 图表模板，JSON 填数本地渲染  
   标签：SVG / 模板库 / 出版级图表 / 离线渲染
 - [52 类编辑风 draw.io 图](https://github.com/MitchStares/drawio-design/tree/main/skills/drawio-design) — 生成 52 种编辑风格的原生 draw.io 图，含品牌配置与内置检查器  
@@ -941,7 +993,7 @@
 
 <a id="cat-数据可视化" name="cat-数据可视化"></a>
 
-### 数据可视化（56）
+### 数据可视化（58）
 
 - [DeerFlow 图表可视化](https://github.com/bytedance/deer-flow) — 字节 DeerFlow 出品：用代码生成高质量数据图表，支持柱状/折线/饼/散点等多种类型  
   标签：图表 / 数据可视化 / DataViz / DeerFlow
@@ -981,6 +1033,8 @@
   标签：AntV / 数据可视化 / 交互图表 / 数据分析 / 官方
 - [数据可视化判断层](https://github.com/daymade/claude-code-skills) — 画任何图表前的 SSOT 判断层：先决定该不该这么画，再决定怎么画  
   标签：数据可视化 / 图表决策 / 配色规范 / Dashboard / SSOT
+- [科研数据图](https://github.com/yjz211/vivid-illustration-skill/tree/main/channels/vivid-figure-skill) — 145 个配方与 3 套模板生成统计/建模数据图，兼顾语义与配色  
+  标签：数据图 / 科研绘图 / 模板 / 配色
 - [Norman Figure 科研多面板配图](https://github.com/N-tongxue/norman-skill/tree/main/norman-figure) — 参照 Nature/Science 已发表范例设计、复刻与质检科研多面板配图，产出可复现 Python/R 图表  
   标签：科研配图 / Nature / Science / 多面板 / 可复现
 - [科研数据绘图与排版审计](https://github.com/Light0305/Light-Science/tree/master/light-chart/skills/light-chart) — Python/R 真实数据科研绘图、多面板排版与参考图适配审计  
@@ -1041,6 +1095,8 @@
   标签：Tufte / 数据可视化 / 图表审查 / 极简
 - [卖点信息图设计](https://github.com/xianyu110/ecommerce-image-skills/tree/main/skills/selling-point-infographic) — 把已核实的产品卖点做成手机端可读的电商信息图  
   标签：信息图 / 电商 / 卖点提炼 / 手机可读 / 文案先行
+- [CNS 顶刊论文配图](https://github.com/daydayup-xq/cns-skills/tree/main/skills/cns-figure-skill) — 面向 Cell/Nature/Science 的主图与结果图统一配色工程与校验  
+  标签：科研配图 / CNS / 主图 / 配色
 - [Data Visualization 可复现数据工作流](https://github.com/sandbaseai/sandbase-skills/tree/main/marketing/data-visualization) — 在可复现本地数据工作流中实施图表：版本感知 API、显式假设声明与验收校验  
   标签：可复现 / 数据工作流 / API版本 / 假设声明 / 验收
 - [McKinsey 风格可视化](https://github.com/kgraph57/mckinsey-style-visualization-skill) — 麦肯锡咨询级图表技能：22 种图表类型的 SVG 渲染器，输出干净的商务数据可视化  
@@ -1058,7 +1114,7 @@
 
 <a id="cat-设计-ui" name="cat-设计-ui"></a>
 
-### 设计 UI（167）
+### 设计 UI（174）
 
 - [Anthropic 官方 Skills](https://github.com/anthropics/skills) — Anthropic 官方 17 skill（algorithmic-art/gif/canvas）  
   标签：官方 / 创意 / GIF / Canvas / 合集
@@ -1280,18 +1336,26 @@
   标签：TypeScript / frappe / ui-components / vue
 - [Inkworks 机械原理交互图纸](https://github.com/Moh4696/inkworks-skill/tree/main/skills/inkworks) — 把机械原理做成可步进、可拖动、可录制的交互式 3D 工程图纸页面  
   标签：机械原理 / 交互图纸 / 3D 教学 / 运动学 / 工程可视化
+- [StyleSeed 设计记忆](https://github.com/bitjaru/styleseed/tree/main/skills/styleseed) — 构建并保留项目 UI 设计 DNA，串联令牌、布局、渲染核验与设计评审  
+  标签：设计系统 / 设计令牌 / UI 评审
 - [Icon Design 图标体系设计](https://github.com/Jaksenc/icon-design/tree/main/skills/icon-design) — 匹配现有图标体系或绘制整套自定义图标，含 SVG 描摹与对齐校验  
   标签：图标 / SVG / 设计系统 / 描摹 / UI
 - [Canvas 2D 生成艺术](https://github.com/AThevon/genjutsu/tree/main/skills/_jutsu/canvas-generative) — 粒子、流场、噪声、分形与 L-System 生成式视觉  
   标签：设计 UI
 - [UI 设计 Wiki](https://github.com/raphaelsalaja/userinterface-wiki) — 119 条 UI 设计规则与 11 大类知识库：动画、UX 定律、排版、音频等，一站式设计参考  
   标签：UI / 设计规则 / UX / 参考
+- [纯代码 3D 网页场景](https://github.com/Moh4696/open-3d-skills/tree/main/skills/threejs-scene) — 不依赖模型文件，用程序化几何在 three.js 中构建建筑、载具与产品场景  
+  标签：three.js / 3D 网页 / 程序化建模
 - [agnosticui](https://github.com/AgnosticUI/agnosticui) — AgnosticUI Local (v2) is a CLI-based UI component librar  
   标签：TypeScript / accessibility / agent-skills / ai-agents
 - [cc-design](https://github.com/ZeroZ-lab/cc-design) — 高保真 HTML 设计与原型：落地页、PPT 级视觉稿、动效与可交付前端  
   标签：高保真设计 / HTML原型 / PPT视觉 / 动效 / 前端交付
+- [实体店铺品牌系统](https://github.com/kangarooking/kangarooking-skills/tree/main/storefront-to-brand-system) — 从真实店铺照片提炼几何标志、门店轻改造、包装物料与社媒视觉系统  
+  标签：品牌视觉 / 标志设计 / 包装 / 实体店
 - [Design Director](https://github.com/dragonked2/alphacode) — 只做创意方向与设计包（含批判与验收标准），不写实现  
   标签：设计指导 / art-direction / 品牌 / 评审 / 设计包
+- [去 AI 味界面](https://github.com/gwevans/skills/tree/main/skills/deslop-ui) — 清除界面与图表文案中的 AI 套路样式，建立克制、一致的视觉语言  
+  标签：UI 去 AI 味 / 界面审查 / 视觉规范
 - [Mobile App UI Design 移动应用界面设计](https://github.com/ceorkm/mobile-app-ui-design) — 面向移动应用的界面设计技能，覆盖布局、组件与视觉规范  
   标签：移动应用 / 界面设计 / UI 规范 / 布局 / 组件
 - [设计方向证据门禁](https://github.com/mocasus/unprompted/tree/main/skills/unprompted) — 67 项证据门禁的设计方向协议，消除 AI 味界面并留存校验依据  
@@ -1304,6 +1368,8 @@
   标签：Logo / 品牌设计 / SVG / moodboard
 - [色彩科学专家](https://github.com/meodai/skill.color-expert) — 色彩空间、对比度与调色板生成的系统知识库技能  
   标签：色彩科学 / 调色板 / 无障碍 / 设计系统
+- [论文静态主页](https://github.com/claesbackman/AI-research-feedback/tree/main/Skills/paper-website) — 从 LaTeX 源码生成分节论文网页，保留编号、交叉引用与检索  
+  标签：论文主页 / 静态网站 / 学术排版
 - [claude-directory](https://github.com/pulkitxm/claude-directory) — 450+ open source UI experiments built with AI: hero sect  
   标签：CSS / asset-provenance / design-experiments / design-system
 - [Glassmorphism 玻璃拟态](https://github.com/pedronauck/skills) — 构建可访问的毛玻璃与 Liquid Glass 界面，锁定光源与实体回退  
@@ -1350,6 +1416,8 @@
   标签：设计 UI / SIT / TRIZ 创意总监
 - [Generate Icons 原创图标库](https://github.com/sergiobanhos/generate-icons) — 从项目设计 token 推导并手绘一整套风格统一的原创 SVG 图标库  
   标签：SVG 图标 / 设计 token / 图标库 / 组件导出 / 手绘
+- [沉浸式走入式网页](https://github.com/Motionsites-AI/walk-in-skill/tree/main/plugins/walk-in/skills/walk-in) — 让首屏通过滚动或拖拽把访客「走」进真实店铺、展厅等空间场景  
+  标签：沉浸式网页 / 空间叙事 / 交互设计
 - [3D 滚动沉浸式首屏](https://github.com/DanteboIz420/immersive-section-skill/tree/main/skills/immersive-section) — 参考图与想法生成 3D 滚动驱动的沉浸式网页首屏与展示区  
   标签：设计 UI / 3D 滚动沉浸式首屏
 - [fal 网站设计升级](https://github.com/fal-ai-community/skills/tree/main/skills/fal-redesign) — 截图→视觉重设计参考→Token 与构建规范的网页改版流程  
@@ -1364,6 +1432,8 @@
   标签：反AI味 / UI设计 / 落地页 / 设计系统
 - [Apple Bento Grid](https://github.com/hubeiqiao/apple-bento-grid) — 一句话生成 Apple 风 bento 网格卡片，用于项目数据 / 时间线 / 成果一览  
   标签：设计 / Bento / 卡片 / Apple风
+- [精致 UI 舞台截图](https://github.com/1weiho/skills/tree/main/skills/clean-ui-shot) — 把真实网页 UI 裁切或置于带圆角阴影的舞台，产出干净宣传截图  
+  标签：UI 截图 / 产品视觉 / 舞台布光
 - [Material 3 Expressive 设计](https://github.com/asimawdah/material-expressive-skill) — Material 3 Expressive 界面设计、现代化改造与规范审查  
   标签：设计 UI
 - [Claude Design 专家](https://github.com/jiji262/claude-design-skill) — 把 Claude 变成专家级 HTML 设计器，一键产出落地页/幻灯片/原型/动画/海报  
@@ -1397,7 +1467,7 @@
 
 <a id="cat-remotion" name="cat-remotion"></a>
 
-### Remotion（87）
+### Remotion（91）
 
 - [remotion](https://github.com/remotion-dev/remotion) — Make videos programmatically with React  
   标签：TypeScript / javascript / react / video
@@ -1547,6 +1617,8 @@
   标签：Remotion / 公众号 / 图文视频 / 短视频
 - [口播视频 Remotion](https://github.com/liangdabiao/video-skills-toolkit) — 可复用口播视频工程模板：PIP、同步字幕、章节进度、Studio 主题，脚本素材秒变上片  
   标签：Remotion / 口播 / 短视频 / 模板
+- [RuiC 动效宣传片](https://github.com/HRuiCcc/RuiC-motion-reel/tree/main/SKILL.md) — 一句话 brief 推导色板/字体/运动语法，按 BPM 小节生成 Remotion 动效宣传片  
+  标签：Remotion / 动效 / BPM
 - [Remotion 动效图形预检](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/tree/main/skills/motion-graphics) — 官方素材与产品资料预检缓存后再授权构建 Remotion 动效  
   标签：Remotion / 动效 / 素材预检 / 产品视频
 - [Remotion Skills - Remotion 最佳实践技能库](https://github.com/buainoai/remotion-skills) — 这是一个为 AI 代理提供的 Remotion 最佳实践技能库,包含了使用 Remotion 进行视频创作的详细指南和代  
@@ -1559,12 +1631,18 @@
   标签：品牌短片 / 原声解说 / Remotion / 镜头继承
 - [Motion Video 品牌短片](https://github.com/derek-zhuolin/motion-skill) — 文案/录音驱动的无出镜视频：Remotion 编排 + 运镜证据 + 审片回路  
   标签：Remotion / 品牌短片 / 口播视频 / 运镜
+- [Remotion 营销大片](https://github.com/sub-level/marketing-videos/tree/main/.claude/skills/remotion-marketing-video) — 用 Remotion 组合式代码制作品牌发布片，含帧级时间轴、动态字幕与双画幅输出  
+  标签：Remotion / 双画幅 / 动效字幕
 - [Video Explainer（Remotion 带闸门）](https://github.com/runesleo/claude-video-kit) — brief/脚本 → 审查回执 → 渲染 → 本地校验的 9:16 解说视频 Remotion 流水线  
   标签：Remotion / 解说视频 / 9:16 / 本地渲染
 - [Klik Anim 动效工艺](https://github.com/t3knobox/klik-anim-skill-creation) — Remotion 动效工艺层：缓动、节奏、确定性与编排的硬性法则，让代码视频看起来像设计出来的  
   标签：Remotion / 动效工艺 / 缓动节奏 / 确定性渲染
 - [Remotion 链接转广告片](https://github.com/leosssvip-dot/remotion-ad-video-skill/tree/main/skills/remotion-ad-video) — 产品链接/落地页一键生成 Remotion 广告视频工程  
   标签：Remotion / 广告片 / 落地页 / 营销
+- [Remotion 竖屏 Shorts](https://github.com/gitroomhq/postiz-content-skills/tree/main/skills/remotion-shorts) — 用内置 Remotion 模板把素材批量渲染为 1080×1920 竖屏短视频  
+  标签：Remotion / Shorts / 9:16
+- [SaaS 产品演示片](https://github.com/noamdorr/saas-product-demo-video/tree/main/skills/saas-product-demo-video) — 在 Remotion 中构建 20–45 秒 SaaS 产品演示短片，适配节拍与品牌换肤  
+  标签：Remotion / SaaS / 产品演示
 - [Roblox 风纯代码短片](https://github.com/playlikemen/roblox-reels-skill/tree/main/skills/roblox-reels) — three.js 与 Remotion 纯代码 Roblox 风 9:16 旁白故事短片  
   标签：Remotion
 - [Remotion Custom Transitions](https://github.com/Ashad001/remotion-transitions) — This skill teaches you how to build **production-grade, high  
@@ -1576,7 +1654,7 @@
 
 <a id="cat-提示词-导演" name="cat-提示词-导演"></a>
 
-### 提示词/导演（80）
+### 提示词/导演（84）
 
 - [HyperFrames 动效总纲](https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/motion-doctrine) — 多场景节奏与运动法则的入口门禁  
   标签：提示词导演
@@ -1700,6 +1778,10 @@
   标签：视频描述 / 时序语言 / 证据分级 / 提示词交接 / CHAI
 - [视频剪辑风格复刻](https://github.com/jasonc00person/claude-copy-style/tree/main/.claude/skills/copy-video-style) — 粘贴视频生成风格卡并渲染原创示例  
   标签：提示词导演 / 视频剪辑风格复刻
+- [3D 工程原理短视频](https://github.com/davidalfasunarna/3d-engineering-video-claude-skills/tree/main/skills/3d-engineering-video) — 策划并渲染 60–75 秒竖屏 3D 机械/工程原理讲解视频，含分镜与镜头脚本  
+  标签：3D / 工程科普 / 分镜
+- [古人说唱 Battle 导演](https://github.com/10291124jcjc-dotcom/ancient-rap-battle/tree/main/SKILL.md) — 一句话生成历史人物说唱对决视频：写词、配乐、分镜与对口型全流程  
+  标签：说唱 / 分镜 / AI 生视频
 - [AI 分镜导演](https://github.com/62656456/ai-film-skills) — 按剧本设计观看顺序、调度与电影摄影，产出分镜和视频提示词  
   标签：分镜 / 电影摄影 / 场面调度 / 视频提示词 / 导演
 - [H3 打戏提示词导演](https://github.com/huangserva/h3-fight) — 面向 MiniMax H3 的打戏提示词方法：镜头块、连续性写法与 Python 检查，把动作戏拍得住  
@@ -1716,6 +1798,8 @@
   标签：Muse Video / ffprobe / 视频复刻 / 提示词包 / 定向返工
 - [AI 电影广告导演方案](https://github.com/LearnPrompt/carl-design/tree/main/skills/ai-film-director) — 美术、分镜、表演、摄影与声音完整导演方案  
   标签：提示词导演
+- [86 种讲解视频视觉风格](https://github.com/GODGOD126/opus-5-5-86-styles-in-motion/tree/main/SKILL.md) — 内置 86 种 Futurepedia 视觉风格与口播扩展，先预览 20 秒样片再生成讲解视频  
+  标签：视觉风格 / 讲解视频 / 风格库
 - [视频反推提示词与分镜](https://github.com/LunarXuan/video-prompt-reverse) — 参考视频反推逐镜规格、证据帧与中英双语音视频提示词  
   标签：提示词反推 / 分镜 / 关键帧 / 多模型
 - [角色与道具一致性护照](https://github.com/varghq/skills/tree/main/character-passport) — 开拍前锁定每个可见细节  
@@ -1730,6 +1814,8 @@
   标签：提示词导演
 - [本地零 Key 视频风格逆向](https://github.com/kelano86/reverse-video) — 脚本、剪辑、字幕、调色与音效全解  
   标签：提示词导演
+- [Opus 动效提示词复刻](https://github.com/8533502-dev/deepseek-opus-motion-skill/tree/main/motion-design-prompt-generator) — 把模糊需求转成 Opus 级设计决策与 Remotion 时间线提示词，对齐动效质量  
+  标签：提示词 / Remotion / 模型对齐
 - [单帧衍生 AI 机位提示词](https://github.com/subclip-app/community-video-editing-skills/tree/main/skills/ai-camera-shots) — 俯拍、微距、镜中、框中框等 20 种机位提示词  
   标签：提示词导演
 - [Fpv Video Prompting Skill](https://github.com/zhouwei713/fpv-immersive-video-prompting) — FPV 沉浸式视频提示词工程：穿越机视角运镜方案  
@@ -1741,7 +1827,7 @@
 
 <a id="cat-全链路" name="cat-全链路"></a>
 
-### 全链路（112）
+### 全链路（124）
 
 - [周更日志转品牌片](https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/changelog-video) — Markdown changelog 直出 45 至 60 秒带配音动效视频  
   标签：全链路 / 周更日志转品牌片
@@ -1865,6 +1951,8 @@
   标签：DaVinci / 视频剪辑 / 字幕 / B-roll / 工作流
 - [Muse Video 六角色协作制片](https://github.com/LuoJiangYong/muse-video-skill) — 导演、编剧、摄影、美术、特效、声音六角色分工协作，把创意策划成脚本与分镜的完整视频制片流程  
   标签：多角色协作 / 视频策划 / 分镜 / 脚本
+- [Nikola 中文手绘讲解视频](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola/tree/main/SKILL.md) — 主题或 SRT 转中文手绘知识讲解视频，交付配音、字幕、时间轴与可编辑工程  
+  标签：手绘 / 中文讲解 / 配音
 - [Capsule Cinema 短视频 recipe](https://github.com/JuneYaooo/capsule-cinema) — 短视频分镜→生成→剪辑→字幕一体化 recipe  
   标签：短视频 / 分镜 / recipe / 字幕 / 全链路
 - [OnlyShot 短剧一站式](https://github.com/A-cat-with-carrots/OnlyShot) — 从剧本、分镜、分镜图到视频与剪辑一条龙：AI 短剧从创意到成片的完整流水线技能  
@@ -1875,6 +1963,8 @@
   标签：本地剪辑 / 声音设计 / 混音 / 动效叠加 / 可编辑工程
 - [Blender 写实电影短片](https://github.com/mromidev/claude-blender-skills/tree/main/skills/blender-film) — 分镜、物理轨迹与追拍镜头全脚本  
   标签：全链路
+- [Agent 分镜台](https://github.com/Yuuhann1999/agent-storyboard/tree/main/plugins/agent-storyboard/skills/manage-storyboard-projects) — 本地优先分镜工作台，让 Agent 写分镜、生成图/视频素材与配音并回填表格  
+  标签：分镜 / 工作台 / 配音
 - [口播视频图形包装](https://github.com/coco-research/coco) — 给口播/访谈/播客视频叠加定时设计的图形卡（动态标题、下三分之一、数据 callout、画中画），导出 MP4  
   标签：口播 / 图形叠加 / 视频包装 / 后期
 - [乔木智能视频导演](https://github.com/joeseesun/qiaomu-cut-skill) — 向阳乔木出品：把一句话需求转成可溯源、可验收的视频工程（剪辑/字幕/配音/质检）  
@@ -1895,6 +1985,8 @@
   标签：短视频 / 口播精剪 / 字幕 / 离线渲染
 - [Wrapped 年度盘点视频](https://github.com/iart-ai/explainer-video-skills/tree/main/skills/wrapped-video) — 一套模板按数据表批量生成个性化 9:16 视频  
   标签：全链路
+- [9:16 动画短视频引擎](https://github.com/nocodehack/animation-engine/tree/main/.agents/skills/animation-engine) — Python + ModernGL 生成竖屏动画 Shorts，覆盖故事、配音、字幕与导出  
+  标签：ModernGL / Shorts / 配音
 - [Fal AI 分镜到短片](https://github.com/fal-ai-community/skills/tree/main/skills/storyboard-to-short-film) — 分镜到短片全流程：连续性锚定、逐镜生成、音画装配与 QA 交付  
   标签：fal.ai / 分镜 / 短片 / 连续性 / 官方社区
 - [剪辑与蒙太奇导演](https://github.com/calesthio/generative-media-skills/tree/main/skills/production/post-production/editing-montage) — Provider 独立的剪辑与蒙太奇导演决策技能  
@@ -1907,6 +1999,8 @@
   标签：讲解动画 / 3套风格 / 静帧确认 / 确定性校验 / 渲染质检
 - [竖屏口播短视频套件](https://github.com/howznguyen/shorts-kit) — 10 个技能串联全流水线，内置 20 叙事套路、160 运镜与事实账本  
   标签：竖屏短视频 / 口播 / 叙事套路 / 运镜 / 事实核查
+- [短视频广告剪辑流水线](https://github.com/mrpaidsocial/mrpaidsocial-video-editor-agent/tree/main/.claude/skills/arcads-video-edit) — 从原始素材到风格克隆、声音设计与逐帧 QA 的端到端广告剪辑技能包  
+  标签：广告 / 风格克隆 / 音效
 - [Andrewframes 文本驱动动效渲染](https://github.com/Bndrwe/andrewframes/tree/main/skills/andrewframes) — 用 .af 文本文件编写、预览并渲染动效与剪辑视频  
   标签：动效渲染 / 文本场景 / 剪辑 / af
 - [Remotion Superpowers](https://github.com/DojoCodingLabs/remotion-superpowers) — 145 把 Remotion 变成完整视频制片厂：配音/配乐/音效/素材/AI 生成/字幕/转场/AI 审片  
@@ -1917,10 +2011,14 @@
   标签：全链路 / 电商分镜一键成片
 - [Video Edit Reels 精剪](https://github.com/tenfoldmarc/video-edit-skill) — 原始口播素材到精品 Reel：多机位择优、4K punch-in、去背景文字与逐点校验  
   标签：剪辑 / Reels / 多机位 / punch-in / 逐点校验
+- [长直播高光切片](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills/tree/main/skills/3-editing/clip-stream) — 把长直播/VOD/游戏录屏剪成竖屏高光片段，含节奏、字幕与平台导出  
+  标签：直播切片 / 高光 / 竖屏
 - [AI 自动剪辑 Vlog](https://github.com/znyupup/ai-video-editing-skill) — 从原始旅行素材到成品 Vlog 的 7 阶段自动剪辑工作流  
   标签：视频剪辑 / Vlog / ffmpeg / 自动化
 - [Zack D 风格科普短片](https://github.com/Anil-matcha/zack-d-films-ai-video-generator) — 单一好奇选题自动生成 3D 科普短片：钩子脚本、角色表、3D 关键帧、动效、克隆配音与字幕  
   标签：科普短片 / 3D关键帧 / 钩子脚本 / 克隆配音 / 字幕
+- [精酿 BrewReel 宣传片](https://github.com/Finderchangchang/promo-video-skill/tree/main/SKILL.md) — 产品简报自动选镜头、写文案并校验广告法，一条命令出竖版宣传短片  
+  标签：宣传片 / 竖版 / 广告法
 - [True Story Video 纪实短片制作](https://github.com/EH-bitcoin/true-story-video/tree/main/skills/true-story-video) — 基于一手资料制作可核查的事实短片，含开场悬念、证据核验、时间化处理与本地审片  
   标签：纪实短片 / 一手资料 / 证据核验 / 时间线 / 本地审片
 - [3D 环绕人物卡 Reels](https://github.com/artemnovitckii/claude-editing-skills/tree/main/skills/orbit-reel) — 人像卡片绕说话人公转并穿前后景  
@@ -1929,6 +2027,10 @@
   标签：全链路 / 产品演示自动重演
 - [动效视频制作流水线](https://github.com/unclejobs-ai/motion-video-skill) — OpenCV 定量拆解参考视频加七阶段门禁，Remotion 与 HyperFrames 双引擎产出成片  
   标签：参考分析 / 阶段门禁 / 角色一致性
+- [方鑫口播白板动效](https://github.com/Fangx-AI/fangxin-cut-skill/tree/main/SKILL.md) — 口播与录屏素材切分、选条，并生成 16:9/9:16 白板 + 真实素材动效成片  
+  标签：口播 / 白板动效 / 录屏
+- [可汗学院黑板讲解视频](https://github.com/haiderfarooq3/khan-explainer/tree/main/skills/khan-explainer) — 笔刷边画边讲的黑板/白板讲解视频，本地免费配音，无需 API Key  
+  标签：黑板 / 讲解 / 本地配音
 - [高斯泼溅漫游视频](https://github.com/michaelrubloff/splat-walkthrough) — 把 3DGS/.ply 扫描做成 Remotion/HyperFrames/PlayCanvas 漫游视频，含洞口/色偏/配音字幕诊断  
   标签：3DGS / 高斯泼溅 / 漫游视频 / Remotion / 诊断
 - [火柴人电影感短片](https://github.com/krishnagoswami52/stickman-skill/tree/main/skills/stickman) — 纯代码出 MP4 且自带免费配音  
@@ -1941,6 +2043,8 @@
   标签：剪映 / MCP / 多轨剪辑 / 去水词 / 批量切片
 - [AI 短剧全流水线](https://github.com/xixihhhh/ai-short-drama-skill) — 文字转可发布 AI 短剧：编剧、分镜、多模型生成、配音与剪辑  
   标签：短剧 / 全链路 / 分镜 / 配音 / 质检
+- [一键产品录屏演示片](https://github.com/gmpetrov/agent-screenplay/tree/main/skills/screenplay) — Agent 探索网站或桌面应用后自动编写并录制带特写的演示视频  
+  标签：录屏 / 产品演示 / 自动运镜
 - [AIEV 视频剪辑流水线](https://github.com/notivn/AIEVv2) — Claude 当导演的全自动 AI 剪辑：卡拉OK字幕、动态排版、节拍缩放、配音翻译，一条提示词出 MP4  
   标签：AI 剪辑 / HyperFrames / Remotion / 字幕
 - [文章转视频](https://github.com/jianshuo/claude-skills/tree/main/wjs-converting-text-to-video) — 王建硕：文章转视频全流程 skill（搜索→文案→分镜→配音→字幕→BGM）  
@@ -1953,6 +2057,8 @@
   标签：全流程 / 工作流 / 自动化
 - [UI 倾斜镜头发布片](https://github.com/pritamux/ui-perspective-shots/tree/main/skills/ui-perspective-shots) — 抓取真实运行界面 DOM，用 3D 相机+景深逐帧渲染发布视频与 5-8 张静帧  
   标签：UI演示 / 3D相机 / 景深 / 逐帧渲染 / 发布素材
+- [长文转解说教程视频](https://github.com/bmz404/Cash-Article-2-Video/tree/main/SKILL.md) — 将 X 长文/推文串拆成选题、口播与动效教程视频，含 9 套配色与审看  
+  标签：长文转视频 / 教程 / 配音
 - [竖屏短视频 FFmpeg 手册](https://github.com/vargHQ/skills/tree/main/short-form-ffmpeg-cookbook) — 9:16 Reels/Shorts 烧字幕、拼接与闪避混音的本地命令集  
   标签：FFmpeg / 9:16 竖屏 / 烧字幕 / 混音
 - [Heditor 创意剪辑](https://github.com/pycodebr/heditor/tree/main/skills/heditor) — 把口播/播客录屏用 HyperFrames+GSAP 剪成竖屏或长视频，含逐词字幕、命名风格、音效与钩子测试  
@@ -1961,6 +2067,10 @@
   标签：全链路 / 中文口播全链路
 - [水墨风逐帧叙事短片](https://github.com/beyondtahir/beyondsumi/tree/main/skills/sumi) — 编剧、导演、画师与音效小工作室协作  
   标签：全链路 / 水墨风逐帧叙事短片
+- [新闻纪实代码视频](https://github.com/SerenaMugua/news-documentary-video-skill/tree/main/skills/news-documentary-video) — 新闻选题调研→6 幕倒叙分镜→剪纸/图表代码渲染→配乐与旁白的端到端技能  
+  标签：新闻纪实 / 分镜 / 代码渲染
+- [书评短视频工厂](https://github.com/jaxxchen003/book-video-factory/tree/main/skills/book-video-factory) — 可审计、版权友好的中文书评短视频生产流水线，含脚本与发布包  
+  标签：书评 / 短视频 / 版权
 - [口播视频精剪](https://github.com/linyqh/speclip-skills) — 以 transcript 为核心的口播/talking-head 精剪：删停顿、去废话、jump cut  
   标签：视频剪辑 / 口播 / 字幕 / Jump Cut
 - [代码渲染 showreel 动效](https://github.com/mort1d/motion-graphics-skills/tree/main/skills/motion-graphics) — 代码渲染 showreel 级动效并配原创音轨  
@@ -2039,7 +2149,7 @@
 
 <a id="cat-字幕-配音" name="cat-字幕-配音"></a>
 
-### 字幕/配音（90）
+### 字幕/配音（91）
 
 - [HyperFrames 字幕叠加法则](https://github.com/heygen-com/hyperframes/tree/main/.agents/skills/captions-overlay) — drop、rail、embed 三类字幕模型与覆盖层规范  
   标签：字幕
@@ -2191,6 +2301,8 @@
   标签：字幕 / 口播 / 包装 / 人物蒙版
 - [金尘马 AI 视频剪辑](https://github.com/jinchenma94/jinchenma-ai-video-editing) — 中文口播原片按审定逐字稿剪辑，产出纯字幕/黑金/暗黑科技风成片与封面  
   标签：中文口播 / 逐字稿剪辑 / 字幕 / 封面 / 风格化
+- [长视频口误精剪](https://github.com/louisedesadeleer/cut-video/tree/main/SKILL.md) — Whisper + 强制对齐精确定位静音与口误并收紧长录屏  
+  标签：口误剪辑 / 强制对齐 / 长视频
 - [finesub](https://github.com/caca2331/finesub) — Long-form audio/video to accurate subtitles on your own  
   标签：Python / asr / chinese / danmaku
 - [17 类动态字幕样式](https://github.com/vargHQ/skills/tree/main/caption-styles) — 17 种动态字幕风格与 52 组预设，支持逐词高亮与卡拉 OK，本地无 key  
@@ -2224,7 +2336,7 @@
 
 <a id="cat-ai-视频" name="cat-ai-视频"></a>
 
-### AI 视频（139）
+### AI 视频（152）
 
 - [Hyperframes](https://github.com/heygen-com/hyperframes) — HeyGen HyperFrames 官方仓库：动效视频框架与示例  
   标签：视频
@@ -2402,6 +2514,8 @@
   标签：数字人 / 口播视频 / AI 视频 / TTS
 - [What If 科普动画生成器](https://github.com/kelano86/what-if-animation) — 一行主题进去、15-25 秒成片出来：What If 火柴人科普动画全套——七拍剧本、ElevenLabs 配音、逐帧 SVG 代码动画、音效母带  
   标签：What If / 科普动画 / Remotion / SVG / 火柴人风格
+- [蓝图式前后对比动画](https://github.com/moguzbulbul/blueprint-animation/tree/main/SKILL.md) — 用连续蓝图动画逐步讲解 UX 改版决策，把 Before/After 拆成可读动画叙事  
+  标签：UX / 蓝图动画 / 前后对比
 - [Agnes Ai Generation Skill](https://github.com/Yacey/agnes-ai-generation-skill) — Use this skill to call Agnes text, image, and video generati  
   标签：视频
 - [剪纸拼贴广告片](https://github.com/Jane-xiaoer/paper-collage-ad-codex) — 剪纸分镜+本地 IndexTTS-2 克隆配音的完整广告成片  
@@ -2414,6 +2528,8 @@
   标签：数字人 / 阿里云 / wan2.2 / 口播 / 演讲
 - [Seedance TVC Director](https://github.com/nutllwhy/seedance-tvc-director) — Seedance 2.5 广告导演技能：15/30 秒商片分镜与 VO 路由  
   标签：Seedance / 广告 / TVC / 分镜
+- [孔版信息 B-roll](https://github.com/YIAN6557/eian-riso-broll/tree/main/SKILL.md) — 从口播逐字稿/SRT 挑出可视图段落，套用 10 种孔版双色模板生成信息动画  
+  标签：Riso / B-roll / 口播
 - [MathLens 数学讲解视频](https://github.com/shuyicc/mathlens) — 数学题→HTML 可视化→分镜→TTS→Manim 动画视频  
   标签：Manim / 教学视频 / TTS / 可视化
 - [SaaS 动效宣传片](https://github.com/tugrawork-creator/saas-motion-kit/tree/main/skills/saas-motion-video) — HyperFrames + 7 阶段流程、24 转场图谱与 110 分镜主题  
@@ -2422,6 +2538,12 @@
   标签：HeyGen / HyperFrames / 拼贴解说 / 社区精选
 - [真实感视频提示词](https://github.com/zhouwei713/seedance-prompt) — 为 Seedance/Kling/Sora 等撰写去 AI 感的真实纪录片质感视频提示词  
   标签：视频提示词 / Seedance / 去AI感 / AI视频
+- [Vox 拼贴解说 B-roll](https://github.com/MegaTroll222/VOX-COLLAGE-BROLL/tree/main/SKILL.md) — 把一句口播或抽象概念转成纸片拼贴风格的 Vox 式解说动画  
+  标签：拼贴 / Vox / 解说
+- [程序化孔版动画电影](https://github.com/sevenevesai/riso-windowseat/tree/main/.claude/skills/riso-film) — 以单文件 Canvas 2D + Web Audio 生成孔版质感动画短片与配乐，含渲染脚本  
+  标签：孔版 / Canvas / 程序动画
+- [手绘水彩墨线动画](https://github.com/Joker-chichi/claude-mv-skill/tree/main/skills/painted-animation) — 用 p5.js + p5.brush 逐帧绘制水彩墨线卡通动画并合成 MP4  
+  标签：手绘 / 水彩 / p5.js
 - [手绘白板解说动画](https://github.com/iart-ai/explainer-video-skills/tree/main/skills/whiteboard-animation) — 逐笔绘制与旁白节奏对齐  
   标签：AI 视频 / 手绘白板解说动画
 - [图解动画渐进揭示](https://github.com/iart-ai/explainer-video-skills/tree/main/skills/diagram-animation) — 流程图、架构图与数据图按时间轴渐进揭示  
@@ -2448,16 +2570,22 @@
   标签：agent-skills / ai-video / claude-code / Skill
 - [Muse 真人感 UGC 视频](https://github.com/Frio99/muse-ugc-skills/tree/main/skills/muse-ugc-video) — 7 步带做真人感 UGC 视频：台词脚本、角色反推、定妆母图、分镜提示词、Muse 生视频与剪辑  
   标签：UGC视频 / 真人感 / 定妆母图 / 分镜提示词 / Muse
+- [创作者 3D 潮玩自我介绍片](https://github.com/ChrisHKAI/ChrisHKAI-Video/tree/main/skills/creator-toy-intro) — 把 X 主页头像与帖子转成 3D 黑胶潮玩主角，生成 30 秒自我介绍短片  
+  标签：3D / 潮玩 / 自我介绍
 - [lazy-frames](https://github.com/cosmicstack-labs/lazy-frames) — Lazy Frames — agentic video generation. Feed the skill U  
   标签：TypeScript / Skill
 - [Vibe Creating Skill](https://github.com/Alisa0808/vibe-creating-skill) — Vibe 创作 skill：一句话主题到氛围感短片  
   标签：视频
+- [唱片折纸微缩动画](https://github.com/Rain-dust/paper-vinyl/tree/main/skills/paper-vinyl) — 用纯 Three.js 制作带音乐的旋转唱片折纸微缩动画短片  
+  标签：Three.js / 纸艺 / 音乐短片
 - [Lovart](https://github.com/lovartai/lovart-skill) — Lovart 设计 Agent 技能：海报/品牌/创意一站式  
   标签：视频
 - [Videodb Skills](https://github.com/video-db/skills) — VideoDB 官方技能：视频库检索/剪辑/发布  
   标签：视频 / 视频
 - [万物入画·中国工艺微距短片](https://github.com/andyhuo520/ink-in-motion/tree/main/skills/ink-in-motion) — 水墨与器物纹样苏醒的 45 秒中国工艺短片制作  
   标签：水墨 / 中国工艺 / 微距短片 / 文旅
+- [HBG 模拟人生叙事短片](https://github.com/Mr-funny/hbg-life-simulation/tree/main/SKILL.md) — 用统一漫画 IP 制作中文「人生副本」叙事视频，含开场钩子与多世设定  
+  标签：模拟人生 / 漫画 IP / 叙事
 - [画中画视频](https://github.com/jianshuo/claude-skills) — 王建硕：画中画视频 skill（主画面+小窗叠加+FFmpeg）  
   标签：画中画 / FFmpeg / 叠加
 - [屏幕录制](https://github.com/jianshuo/claude-skills) — 王建硕：屏幕录制 skill（macOS 原生+FFmpeg 压缩）  
@@ -2472,14 +2600,24 @@
   标签：AI 视频 / 生成 / 短视频
 - [Wjs Segmenting Video](https://github.com/jianshuo/claude-skills) — Use when the user has a long-form video (interview / lecture / podcast / conversation) and a transcript SRT, and wants to extract 3–6 stand-alone t...  
   标签：AI 视频 / 生成 / 短视频
+- [蛋头角色 3D 故事短片](https://github.com/kodlaciz/yumurta-stili/tree/main/SKILL.md) — three.js + Canvas 2D 逐帧渲染「蛋头人」风格竖屏故事短片，无 Remotion 依赖  
+  标签：three.js / 角色动画 / 竖屏
 - [Web Animation Skills](https://github.com/iart-ai/web-animation-skills) — Web 动画技能集：GSAP/SVG/Lottie  
   标签：视频
+- [HeyGen 数字人混剪](https://github.com/Upload-Post/avatar-mix/tree/main/.claude/skills/avatar-mix) — 把 URL/脚本做成 HeyGen 数字人出镜片，叠加 HyperFrames 动效背景、字幕与音效  
+  标签：HeyGen / 数字人 / HyperFrames
 - [MiniMax H3 首尾帧生视频](https://github.com/killkli/minimax-h3-colab-skill) — 经 Google Colab CLI 用本地图片做 MiniMax H3 首尾帧或参考图生视频  
   标签：MiniMax H3 / 首尾帧 / Colab / 图生视频
 - [专业 3D 美术与动画](https://github.com/matinsizen/ai-3d-animator-skill) — 面向 Agent 的 3D 模型、Three.js/WebGL 场景、Blender 渲染与声音设计系统  
   标签：3D 场景 / Three.js / Blender / 声音设计
 - [Robonuggets Seedance Skill](https://github.com/robonuggets/seedance-skill) — Generate cinematic motion graphics videos using ByteDance's  
   标签：视频
+- [3D 歌词排版与参考片复刻](https://github.com/enraidev/lyricsenrai/tree/main/skills/lyricsenrai) — 3D OLED 风格代码动态歌词排版与参考视频复刻技能  
+  标签：歌词排版 / 3D / 复刻
+- [大头拼贴人物短片](https://github.com/HeyChengC/bighead-collage/tree/main/SKILL.md) — 给选题和文案，自动产出 9:16 大头剪纸人物故事短片与 15 节风格卡  
+  标签：拼贴 / 人物故事 / 9:16
+- [Roblox 角色动画](https://github.com/dillydog580/animate-roblox-characters/tree/main/animate-roblox-characters) — 基于真实 Blender 骨架为 Roblox R6/R15 角色制作、检查并导出风格化动画  
+  标签：Blender / Roblox / 角色动画
 - [Runway 开发者技能](https://github.com/runwayml/skills) — Runway 官方技能：用最新 API 契约与官方 SDK 生成视频  
   标签：Runway / AI视频 / 官方SDK / API / 媒体处理
 - [知识讲解视频生成器](https://github.com/xuliang2024/video_skills) — 面向科普/讲解的自动视频流水线：调研→撰稿→PPT截图→TTS→逐段合成→整片输出。用户给主题/要求/关键词即可生成 1080p 知识讲解视频。 --- # 知识讲解视频生成器 生成 1080p（1920×1080）知识讲解/科普视频的 **Agent 引导流程**。 你（Agent）是导演，...  
@@ -2507,7 +2645,7 @@
 
 <a id="cat-长篇创作" name="cat-长篇创作"></a>
 
-### 长篇创作（129）
+### 长篇创作（137）
 
 - [素材碎片（Writing Fragments）](https://github.com/mattpocock/skills/tree/main/skills/in-progress/writing-fragments) — 在搭结构之前，先把脑子里的高质量写作素材快速「倒」出来：捕捉原始片段，留给后续塑形/节拍消费  
   标签：素材 / 写作 / 方法论 / mattpocock
@@ -2531,6 +2669,8 @@
   标签：学术写作 / Nature / 论文 / 科研
 - [SEO/AEO 博客写作](https://github.com/sickn33/agentic-awesome-skills) — 写既符合 Google 排名又能被 AI 引擎（Perplexity/ChatGPT/Claude）引用的长文：TL;DR 直答块 + 对比表 + 5 问 FAQ  
   标签：SEO / AEO / 博客 / 长文 / 内容营销
+- [大师课长篇讲解稿](https://github.com/thu-maic/openmaic/tree/main/skills/agent-runtime/lecture-style) — 以连续论证贯穿课件的长篇讲授稿写法与页面节奏设计  
+  标签：讲解稿 / 课程 / 长篇论证 / 教育
 - [无责事故复盘报告](https://github.com/wshobson/agents/tree/main/plugins/incident-response/skills/postmortem-writing) — 含根因分析、时间线与行动项的无责事故复盘写作  
   标签：长篇创作 / 无责事故复盘报告
 - [代码转技术博客](https://github.com/github/awesome-copilot/tree/main/skills/make-blog-post) — 以作者本人声口把会话代码写成聚焦技术教程  
@@ -2667,6 +2807,14 @@
   标签：创意写作 / 长篇 / 灵感 / 小说
 - [SCI 学术翻译润色](https://github.com/ECNU-ICALK/AutoSkill/tree/main/SkillBank/ConvSkill/chinese_gpt4_8/sci_academic_translation_polishing) — 物理、工程、材料领域按期刊标准保真翻译  
   标签：长篇创作 / SCI 学术翻译润色
+- [创意非虚构写作](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/creative-nonfiction) — 以文学技法写真实事件，覆盖个人随笔、文学纪实与叙事非虚构  
+  标签：创意非虚构 / 随笔 / 文学纪实 / 叙事
+- [非虚构图书论证架构师](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills/book-nonfiction-architect) — 以可追溯论证地图与事实登记册规划并起草非虚构书稿  
+  标签：非虚构 / 图书 / 论证地图 / 长篇
+- [回忆录叙事写作](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/memoir-writer) — 从原始记忆到结构化回忆录，处理真实与叙事、情感距离与伦理  
+  标签：回忆录 / 个人叙事 / 写作伦理 / 结构
+- [Substack 长篇专栏写作](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/marketing-sales/substack-writer) — 面向订阅制通讯的长篇选题、论证展开与读者留存写法  
+  标签：Newsletter / 专栏 / 长文 / 订阅内容
 - [Chapter Writing](https://github.com/danjdewhurst/story-skills) — 大纲优先的小说章节写作：跨角色/世界观/剧情保持一致性  
   标签：小说写作 / 章节 / 大纲优先 / 一致性 / 故事工程
 - [Reader Panel 读者试读](https://github.com/danjdewhurst/story-skills/tree/main/skills/reader-panel) — 用多个模拟读者子代理对书稿做 beta 试读反馈  
@@ -2701,6 +2849,10 @@
   标签：LinkedIn / 代笔 / 个人品牌 / 职业叙事 / 长帖
 - [Substack 代笔与增长](https://github.com/samber/cc-skills) — 为 Substack 写通讯与长文：声音匹配、平台算法、Notes 策略与付费转化  
   标签：Substack / 代笔 / Newsletter / 声音匹配 / 内容增长
+- [实验报告写作](https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/lab-report-writer) — 跨学科实验与课程报告的结构、润色与模板适配  
+  标签：实验报告 / 学术 / 课程 / 结构化
+- [理解优先长篇研究报告](https://github.com/shareai-lab/shareai-skills/tree/main/research-analysis/understanding-first-report) — 将多轮调研、架构评审与决策过程重组为可读的长篇报告  
+  标签：研究报告 / 调研 / 结构化叙事 / 长文
 - [Official Document Writing Skill](https://github.com/KaguraNanaga/official-document-writing-skill) — 本技能提供党政机关公文写作的完整指南，涵盖格式规范、常用模板、写作技巧和质量检查，确保公文格式正确、语言规范、结构清晰。  
   标签：写作
 - [Liurun Bookwriter Skills](https://github.com/liangdabiao/liurun-bookwriter-skills) — 刘润风格书写作技能：两种风格写出作家味长文  
@@ -2717,6 +2869,8 @@
   标签：写作
 - [SciPilot 论文写作与润色](https://github.com/haojae/scipilot-writing-skill) — SCI 论文翻译润色 + 机器自检写作质量，附可运行 lint 脚本的证据链  
   标签：学术写作 / SCI论文 / 翻译润色 / 写作质检
+- [3D/CG 顶会论文写作](https://github.com/jaccen/Awesome-Gaussian-Skills/tree/main/skills/cg-paper-writing) — 面向 NeRF/3DGS/SLAM/CAD 等计算机图形学论文的学术写作方法论  
+  标签：学术论文 / 计算机图形学 / 3DGS / 顶会
 - [RW PhD Write 论文写作投稿入口](https://github.com/ozrwayne/rw-research-skill/tree/main/skills/rw-phd-write) — 按研究材料与可核验来源组织科研文本，先判断必要性与位置再处理证据与表达  
   标签：学术写作 / 论文投稿 / 证据核验 / 科研文本 / 写作流程
 - [Kinema 长篇连载指挥层](https://github.com/chillzhuang/Kinema) — 把「AI 写长篇必崩」五个根因逐一钉死：卷纲+伏笔账本+人设卡全部落盘，十章一批、七门复核，Agent 写作、引擎做确定性体检  
@@ -2770,7 +2924,7 @@
 
 <a id="cat-去-ai-味" name="cat-去-ai-味"></a>
 
-### 去 AI 味（69）
+### 去 AI 味（71）
 
 - [Humanizer](https://github.com/blader/humanizer) — 英文去 AI 写作痕迹标杆 skill（Wikipedia 33 模式）  
   标签：去AI味 / 英文 / Wikipedia
@@ -2858,6 +3012,10 @@
   标签：AI 痕迹 / 文本清理 / 源材料保真 / 写作质检
 - [学术论文去 AI 味](https://github.com/stephenturner/skill-deslop) — 科研语体去 AI 味，保留学术严谨  
   标签：学术写作 / 去AI味 / 科研语体 / 论文 / Stephen Turner
+- [Sloptrim 去 AI 味精修](https://github.com/seyedehsanhadi/sloptrim/tree/main/SKILL.md) — 71 种 AI 腔模式 + 本地检测器，分模式清理并重建自然人声  
+  标签：去AI味 / AI腔检测 / 文风重建 / 保真
+- [结构层去 AI 味二遍修](https://github.com/JensHeitmann/humanizer-stack/tree/main/skills/structural-humanizer) — 针对叙事结构与话语层 AI 痕迹的第二遍深度去味，基于 StoryScope 研究  
+  标签：去AI味 / 结构编辑 / 叙事 / 话语分析
 - [Humanizer-ZH-Academic：中文学术写作去AI味指南](https://github.com/redbaronyyyyy-eng/humanizer-zh-academic) — 你是一名中文学术写作编辑，专门识别并消除学术文本中的AI生成痕迹，使文章读起来更自然、更具人类学者的思维纹理。  
   标签：去AI味
 - [ASD-STE100 技术文档去 AI 味器](https://github.com/samber/cc-skills) — 把英文技术文档改写为航空级 ASD-STE100 简化技术英语并剥离 AI 腔，是唯一以国际标准（Issue 9，53 条规则）为骨架的 humanizer  
@@ -2913,7 +3071,7 @@
 
 <a id="cat-方法论" name="cat-方法论"></a>
 
-### 方法论（333）
+### 方法论（352）
 
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anyt  
   标签：TypeScript / agent-skills / ai / android
@@ -2985,6 +3143,8 @@
   标签：Python / agent / agent-development / ai-agent
 - [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Guides, papers, lessons, notebooks and resources for pro  
   标签：MDX / agent / agents / ai-agents
+- [OpenSpec 产品文档文风规范](https://github.com/fission-ai/openspec/tree/main/.agents/skills/write-openspec-docs) — 行动优先、可扫描、无废话的产品文档起草与改写规范  
+  标签：技术文档 / 文风指南 / 信息架构 / 可扫描
 - [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job applica  
   标签：Python / ai / ai-agents / career
 - [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — Leaked system prompts of ChatGPT, Claude, Gemini and mor  
@@ -3029,6 +3189,10 @@
   标签：agent-skills / awesome / awesome-list / Skill
 - [CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) — LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK,  
   标签：agents / ai / chatgpt / 精选Skill
+- [课程稿件专业编辑](https://github.com/thu-maic/openmaic/tree/main/skills/agent-runtime/pro-editing) — 对已有课程进行结构重组、修订与润色的专业编辑流程  
+  标签：课程编辑 / 结构重组 / 润色 / 审校
+- [内容事实核查](https://github.com/thu-maic/openmaic/tree/main/skills/agent-runtime/fact-check) — 在创作与评审阶段核验事实、降低幻觉并标注不确定处  
+  标签：事实核查 / 准确性 / 抗幻觉 / 审校
 - [LibreChat](https://github.com/LibreChat-AI/LibreChat) — The open-source, self-hosted AI platform. Unified access  
   标签：TypeScript / agentic-ai / ai / ai-agents
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) — Reverse Engineering / Authorized Penetration Testing / S  
@@ -3319,6 +3483,8 @@
   标签：去 AI 味 / 评测驱动 / 事实保全 / 声音复刻 / CI 门禁
 - [swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) — Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern  
   标签：Python / accessibility / agent-skills / ai-coding
+- [零基础教程包编写法](https://github.com/yaojingang/yao-open-skills/tree/main/skills/yao-tutorial-skill) — 从主题或资料生成自适应调研、课程式大纲与分章教程包  
+  标签：教程 / 课程设计 / 分章写作 / 方法论
 - [Book Publishing 电子书出版流水线](https://github.com/revfactory/harness-100/tree/main/en/11-book-publishing/.claude/skills/book-publishing) — 五角色 Agent 团队协同完成书稿结构编辑、校对、封面、元数据与发行设置  
   标签：电子书 / 出版流程 / 多角色协作 / 校对 / 元数据
 - [ai-setup](https://github.com/caliber-ai-org/ai-setup) — Continuously sync your AI setups with one command. Codeb  
@@ -3403,6 +3569,16 @@
   标签：风格的要素 / 简洁写作 / UI 文案 / 报错信息 / 写作基本功
 - [oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill) — 向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法  
   标签：Python / academic-writing / claude-code / codex-skills
+- [出版前终校勘误](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/proofreading) — 逐项检查拼写、语法、标点与排版错误并给出标注修改说明  
+  标签：终校 / 校对 / 标点 / 勘误
+- [技术写作代理](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/agents/engineering/technical-writer) — 面向工程受众的技术说明、规范与操作文档写作方法  
+  标签：技术写作 / 说明书 / 工程文档 / 清晰度
+- [教育内容创作方法论](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/education/educational-content-creator) — 面向教学场景设计解释结构、示例梯度与练习衔接的内容创作  
+  标签：AI教育 / 内容创作 / 教学设计 / 解释
+- [学术论文同行评审反馈](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/academic-paper-review) — 从方法严谨性、论证结构与证据质量输出可执行评审意见  
+  标签：同行评审 / 方法学 / 论证 / 反馈
+- [学术写作全指南](https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/academic-writer) — 覆盖学位论文结构、IMRaD、文献综述、引文管理与学术声线  
+  标签：学术写作 / IMRaD / 文献综述 / 引文
 - [英文 LaTeX 论文助手](https://github.com/bahayonghang/academic-writing-skills) — 英文 .tex 论文的编译修复、期刊格式、引用核查与去 AI 润色  
   标签：LaTeX / 论文投稿 / 引用核查 / 去AI味
 - [Research Writing 30 场景论文 Prompt 库](https://github.com/alfonso0512/research-writing-skill) — 30 个按需加载的科研写作 Prompt，覆盖文献调研→大纲→初稿→润色→图表→回复审稿人  
@@ -3485,6 +3661,14 @@
   标签：Python / ai / claude-code / claude-code-skills
 - [minimax-h3-prompt-skill-T8](https://github.com/T8mars/minimax-h3-prompt-skill-T8) — Creative DNA video prompt cases and installable Skills f  
   标签：JavaScript / ai-video / codex-skills / creative-dna
+- [分级概念讲解法](https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/concept-explainer) — 按 ELI5 到研究生四级难度，用类比与多例解释复杂概念  
+  标签：概念讲解 / 分级 / 类比 / AI教育
+- [教研与教学文书写作](https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/teaching-document-writing-skill) — 撰写并润色说课稿、教学设计、教研材料等正式教学文书  
+  标签：教学文书 / 说课稿 / 教研 / 中文
+- [申论精细批改与改写](https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/civil-service-essay-grader) — 按采分点批改申论小题与大作文并支持多轮改写  
+  标签：申论 / 批改 / 采分点 / 公文写作
+- [有据可查研究简报](https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/research-brief-skill) — 轻量资料综合与来源核验，产出带证据链的研究简报  
+  标签：研究简报 / 来源核验 / 综合 / 证据链
 - [cursor-security-rules](https://github.com/matank001/cursor-security-rules) — This repository contains Cursor Security Rules designed  
   标签：agent-security / agents / ai / Skill
 - [spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills) — Production-grade Claude Code and Codex skills for Spring  
@@ -3503,6 +3687,8 @@
   标签：技术写作 / 教程 / 开发者文档 / 代码例 / 方法论
 - [俄语文本质检](https://github.com/talkstream/ru-text/tree/main/skills/ru-text) — 排版与机器腔修正，每条改动附规则出处  
   标签：方法论 / 俄语文本质检
+- [平台原生内容改写](https://github.com/shareai-lab/shareai-skills/tree/main/content-publishing/media-writer) — 按微信、HN、Reddit、X 等社区语境改写技术内容  
+  标签：平台适配 / 技术传播 / 内容改写 / 社区调性
 - [Sci Polish 学术英语两阶段润色](https://github.com/ShZhao27208/Aut_Sci_Write/tree/main/skills/sci-polish) — 学术英语去 AI 痕迹 + 八维质量提升，严格保护 LaTeX 公式与引用  
   标签：学术写作 / 英语润色 / LaTeX / 评测脚本 / SCI
 - [中英文自然表达规范](https://github.com/oil-oil/oil-tone/tree/main/skills/oil-tone) — 附标准库 tone_lint.py 自查脚本的中英文自然表达规范  
@@ -3517,6 +3703,8 @@
   标签：个人文风 / 风格学习 / 写作模板 / 持续迭代
 - [Paper Writing Skill](https://github.com/SNL-UCSB/paper-writing-skill) — 把论文写作方法论文成 Agent Skill：五阶段流水线 + 每步风格审查 + 独立红队 + 非数据图合成，规则源自 7600+ 次真实修订实证。  
   标签：论文写作 / 方法论 / 学术 / 红队审查 / LaTeX
+- [中国专利与软著撰写](https://github.com/jaccen/Awesome-Gaussian-Skills/tree/main/skills/patent-software-ip) — 从 AI/大数据方案生成权利要求书、说明书、摘要与软著材料  
+  标签：专利 / 软著 / 权利要求 / 技术交底
 - [写作秩序](https://github.com/rc8s2242sr-cmd/writing-order) — 中文起草、扩写、改写与审校的六段秩序规程  
   标签：中文改稿 / 写作流程 / 结构梳理 / 审校规程
 - [证据核验式文案编辑](https://github.com/TerminalSkills/skills) — 按结构→风格→一致性→校对→逐条查证据顺序改稿，返回改动日志，拒绝为修改编造证明  
@@ -3565,6 +3753,8 @@
   标签：技术博客 / 标题生成 / 开发者写作 / 内容复盘
 - [经济学人风格审校](https://github.com/TAJD/economist-style-guide-plugin/tree/main/economist-style/skills/economist-style) — 按《经济学人》体例做清晰、精确、简洁的专业英文编辑  
   标签：英文编辑 / 风格指南 / 简洁写作 / 审校
+- [11ty 技术文档编写规范](https://github.com/nvidia/elements/tree/main/.agents/skills/authoring-documentation) — 覆盖 Eleventy 模板、shortcodes、JSDoc 与 Markdown 的文档规范  
+  标签：技术文档 / 11ty / JSDoc / 规范
 - [prpm](https://github.com/pr-pm/prpm) — The universal registry for AI coding tools  
   标签：TypeScript / claude / claude-code / cursor
 - [Writer DNA](https://github.com/liangjfblue/writer-dna) — 写作风格 DNA 分析与保持 skill  
@@ -3575,8 +3765,14 @@
   标签：agents-md / agents-md-template / ai / Skill
 - [英译汉翻译润色](https://github.com/HoraceLuBFA/en-zh-translation-polish) — 把英文译成忠实又地道的中文并产出英中对照：按文本软硬定档调节归化尺度，专治翻译腔  
   标签：英译汉 / 翻译润色 / 中英对照 / 去翻译腔
+- [五视角学术同行评审](https://github.com/timpara/opencode-academic-research/tree/main/skills/academic-paper-reviewer) — 模拟主编、三位审稿人与反向辩护人产出结构化评审意见  
+  标签：同行评审 / 论文 / 学术 / 审稿
+- [中文公文国标写作与排版](https://github.com/gongyu0918-debug/chinese-official-writing-skill/tree/main/chinese-official-writing) — 公文全流程起草审校，含 GB/T 9704 国标 Word 排版与去 AI 味  
+  标签：公文 / 国标排版 / 审校 / 中文
 - [Imprint](https://github.com/ilang-ai/Imprint) — Your portable working profile (.dna.md) + personalized i  
   标签：Python / agent-skills / ai-agents / ai-collaboration
+- [一体化科研写作流程](https://github.com/DuBaoxu/distillation-skills/tree/main/academic-research-skills) — 单技能整合文献综合、论文规划、引文核查、评审与修订  
+  标签：科研写作 / Zotero / 引文核查 / 修订
 - [NASA 技术写作](https://github.com/Neeeophytee/agent-stylebooks/tree/main/skills/nasa-technical-writing) — 证据驱动的科学与工程报告体例  
   标签：方法论 / NASA 技术写作
 - [SEC 浅白英语](https://github.com/Neeeophytee/agent-stylebooks/tree/main/skills/sec-plain-english) — 面向投资者的金融与法务披露文件写作  

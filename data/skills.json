@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:03:45.493Z",
+  "updatedAt": "2026-12-28T16:01:19.567Z",
   "items": [
     {
       "name": "归藏 PPT",
@@ -29257,6 +29257,1523 @@
       "bg": "",
       "tool": "video",
       "hot": 100
+    },
+    {
+      "name": "创作者 3D 潮玩自我介绍片",
+      "desc": "把 X 主页头像与帖子转成 3D 黑胶潮玩主角，生成 30 秒自我介绍短片",
+      "url": "https://github.com/ChrisHKAI/ChrisHKAI-Video/tree/main/skills/creator-toy-intro",
+      "category": "ai-video",
+      "tags": [
+        "3D",
+        "潮玩",
+        "自我介绍"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 178
+    },
+    {
+      "name": "Roblox 角色动画",
+      "desc": "基于真实 Blender 骨架为 Roblox R6/R15 角色制作、检查并导出风格化动画",
+      "url": "https://github.com/dillydog580/animate-roblox-characters/tree/main/animate-roblox-characters",
+      "category": "ai-video",
+      "tags": [
+        "Blender",
+        "Roblox",
+        "角色动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 102
+    },
+    {
+      "name": "3D 歌词排版与参考片复刻",
+      "desc": "3D OLED 风格代码动态歌词排版与参考视频复刻技能",
+      "url": "https://github.com/enraidev/lyricsenrai/tree/main/skills/lyricsenrai",
+      "category": "ai-video",
+      "tags": [
+        "歌词排版",
+        "3D",
+        "复刻"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 110
+    },
+    {
+      "name": "大头拼贴人物短片",
+      "desc": "给选题和文案，自动产出 9:16 大头剪纸人物故事短片与 15 节风格卡",
+      "url": "https://github.com/HeyChengC/bighead-collage/tree/main/SKILL.md",
+      "category": "ai-video",
+      "tags": [
+        "拼贴",
+        "人物故事",
+        "9:16"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 109
+    },
+    {
+      "name": "手绘水彩墨线动画",
+      "desc": "用 p5.js + p5.brush 逐帧绘制水彩墨线卡通动画并合成 MP4",
+      "url": "https://github.com/Joker-chichi/claude-mv-skill/tree/main/skills/painted-animation",
+      "category": "ai-video",
+      "tags": [
+        "手绘",
+        "水彩",
+        "p5.js"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 313
+    },
+    {
+      "name": "蛋头角色 3D 故事短片",
+      "desc": "three.js + Canvas 2D 逐帧渲染「蛋头人」风格竖屏故事短片，无 Remotion 依赖",
+      "url": "https://github.com/kodlaciz/yumurta-stili/tree/main/SKILL.md",
+      "category": "ai-video",
+      "tags": [
+        "three.js",
+        "角色动画",
+        "竖屏"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 146
+    },
+    {
+      "name": "Vox 拼贴解说 B-roll",
+      "desc": "把一句口播或抽象概念转成纸片拼贴风格的 Vox 式解说动画",
+      "url": "https://github.com/MegaTroll222/VOX-COLLAGE-BROLL/tree/main/SKILL.md",
+      "category": "ai-video",
+      "tags": [
+        "拼贴",
+        "Vox",
+        "解说"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 349
+    },
+    {
+      "name": "蓝图式前后对比动画",
+      "desc": "用连续蓝图动画逐步讲解 UX 改版决策，把 Before/After 拆成可读动画叙事",
+      "url": "https://github.com/moguzbulbul/blueprint-animation/tree/main/SKILL.md",
+      "category": "ai-video",
+      "tags": [
+        "UX",
+        "蓝图动画",
+        "前后对比"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 462
+    },
+    {
+      "name": "HBG 模拟人生叙事短片",
+      "desc": "用统一漫画 IP 制作中文「人生副本」叙事视频，含开场钩子与多世设定",
+      "url": "https://github.com/Mr-funny/hbg-life-simulation/tree/main/SKILL.md",
+      "category": "ai-video",
+      "tags": [
+        "模拟人生",
+        "漫画 IP",
+        "叙事"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 154
+    },
+    {
+      "name": "唱片折纸微缩动画",
+      "desc": "用纯 Three.js 制作带音乐的旋转唱片折纸微缩动画短片",
+      "url": "https://github.com/Rain-dust/paper-vinyl/tree/main/skills/paper-vinyl",
+      "category": "ai-video",
+      "tags": [
+        "Three.js",
+        "纸艺",
+        "音乐短片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 168
+    },
+    {
+      "name": "程序化孔版动画电影",
+      "desc": "以单文件 Canvas 2D + Web Audio 生成孔版质感动画短片与配乐，含渲染脚本",
+      "url": "https://github.com/sevenevesai/riso-windowseat/tree/main/.claude/skills/riso-film",
+      "category": "ai-video",
+      "tags": [
+        "孔版",
+        "Canvas",
+        "程序动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 334
+    },
+    {
+      "name": "HeyGen 数字人混剪",
+      "desc": "把 URL/脚本做成 HeyGen 数字人出镜片，叠加 HyperFrames 动效背景、字幕与音效",
+      "url": "https://github.com/Upload-Post/avatar-mix/tree/main/.claude/skills/avatar-mix",
+      "category": "ai-video",
+      "tags": [
+        "HeyGen",
+        "数字人",
+        "HyperFrames"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 143
+    },
+    {
+      "name": "孔版信息 B-roll",
+      "desc": "从口播逐字稿/SRT 挑出可视图段落，套用 10 种孔版双色模板生成信息动画",
+      "url": "https://github.com/YIAN6557/eian-riso-broll/tree/main/SKILL.md",
+      "category": "ai-video",
+      "tags": [
+        "Riso",
+        "B-roll",
+        "口播"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 381
+    },
+    {
+      "name": "长直播高光切片",
+      "desc": "把长直播/VOD/游戏录屏剪成竖屏高光片段，含节奏、字幕与平台导出",
+      "url": "https://github.com/alisadiq-ai/favstash-ai-video-editing-skills/tree/main/skills/3-editing/clip-stream",
+      "category": "fullstack",
+      "tags": [
+        "直播切片",
+        "高光",
+        "竖屏"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 215
+    },
+    {
+      "name": "长文转解说教程视频",
+      "desc": "将 X 长文/推文串拆成选题、口播与动效教程视频，含 9 套配色与审看",
+      "url": "https://github.com/bmz404/Cash-Article-2-Video/tree/main/SKILL.md",
+      "category": "fullstack",
+      "tags": [
+        "长文转视频",
+        "教程",
+        "配音"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 133
+    },
+    {
+      "name": "方鑫口播白板动效",
+      "desc": "口播与录屏素材切分、选条，并生成 16:9/9:16 白板 + 真实素材动效成片",
+      "url": "https://github.com/Fangx-AI/fangxin-cut-skill/tree/main/SKILL.md",
+      "category": "fullstack",
+      "tags": [
+        "口播",
+        "白板动效",
+        "录屏"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 188
+    },
+    {
+      "name": "精酿 BrewReel 宣传片",
+      "desc": "产品简报自动选镜头、写文案并校验广告法，一条命令出竖版宣传短片",
+      "url": "https://github.com/Finderchangchang/promo-video-skill/tree/main/SKILL.md",
+      "category": "fullstack",
+      "tags": [
+        "宣传片",
+        "竖版",
+        "广告法"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 203
+    },
+    {
+      "name": "一键产品录屏演示片",
+      "desc": "Agent 探索网站或桌面应用后自动编写并录制带特写的演示视频",
+      "url": "https://github.com/gmpetrov/agent-screenplay/tree/main/skills/screenplay",
+      "category": "fullstack",
+      "tags": [
+        "录屏",
+        "产品演示",
+        "自动运镜"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 155
+    },
+    {
+      "name": "可汗学院黑板讲解视频",
+      "desc": "笔刷边画边讲的黑板/白板讲解视频，本地免费配音，无需 API Key",
+      "url": "https://github.com/haiderfarooq3/khan-explainer/tree/main/skills/khan-explainer",
+      "category": "fullstack",
+      "tags": [
+        "黑板",
+        "讲解",
+        "本地配音"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 182
+    },
+    {
+      "name": "Nikola 中文手绘讲解视频",
+      "desc": "主题或 SRT 转中文手绘知识讲解视频，交付配音、字幕、时间轴与可编辑工程",
+      "url": "https://github.com/hi-nikola/hand-drawn-explainer-video-nikola/tree/main/SKILL.md",
+      "category": "fullstack",
+      "tags": [
+        "手绘",
+        "中文讲解",
+        "配音"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 550
+    },
+    {
+      "name": "书评短视频工厂",
+      "desc": "可审计、版权友好的中文书评短视频生产流水线，含脚本与发布包",
+      "url": "https://github.com/jaxxchen003/book-video-factory/tree/main/skills/book-video-factory",
+      "category": "fullstack",
+      "tags": [
+        "书评",
+        "短视频",
+        "版权"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 115
+    },
+    {
+      "name": "短视频广告剪辑流水线",
+      "desc": "从原始素材到风格克隆、声音设计与逐帧 QA 的端到端广告剪辑技能包",
+      "url": "https://github.com/mrpaidsocial/mrpaidsocial-video-editor-agent/tree/main/.claude/skills/arcads-video-edit",
+      "category": "fullstack",
+      "tags": [
+        "广告",
+        "风格克隆",
+        "音效"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 243
+    },
+    {
+      "name": "9:16 动画短视频引擎",
+      "desc": "Python + ModernGL 生成竖屏动画 Shorts，覆盖故事、配音、字幕与导出",
+      "url": "https://github.com/nocodehack/animation-engine/tree/main/.agents/skills/animation-engine",
+      "category": "fullstack",
+      "tags": [
+        "ModernGL",
+        "Shorts",
+        "配音"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 299
+    },
+    {
+      "name": "新闻纪实代码视频",
+      "desc": "新闻选题调研→6 幕倒叙分镜→剪纸/图表代码渲染→配乐与旁白的端到端技能",
+      "url": "https://github.com/SerenaMugua/news-documentary-video-skill/tree/main/skills/news-documentary-video",
+      "category": "fullstack",
+      "tags": [
+        "新闻纪实",
+        "分镜",
+        "代码渲染"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 116
+    },
+    {
+      "name": "Agent 分镜台",
+      "desc": "本地优先分镜工作台，让 Agent 写分镜、生成图/视频素材与配音并回填表格",
+      "url": "https://github.com/Yuuhann1999/agent-storyboard/tree/main/plugins/agent-storyboard/skills/manage-storyboard-projects",
+      "category": "fullstack",
+      "tags": [
+        "分镜",
+        "工作台",
+        "配音"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 414
+    },
+    {
+      "name": "古人说唱 Battle 导演",
+      "desc": "一句话生成历史人物说唱对决视频：写词、配乐、分镜与对口型全流程",
+      "url": "https://github.com/10291124jcjc-dotcom/ancient-rap-battle/tree/main/SKILL.md",
+      "category": "prompting",
+      "tags": [
+        "说唱",
+        "分镜",
+        "AI 生视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 276
+    },
+    {
+      "name": "Opus 动效提示词复刻",
+      "desc": "把模糊需求转成 Opus 级设计决策与 Remotion 时间线提示词，对齐动效质量",
+      "url": "https://github.com/8533502-dev/deepseek-opus-motion-skill/tree/main/motion-design-prompt-generator",
+      "category": "prompting",
+      "tags": [
+        "提示词",
+        "Remotion",
+        "模型对齐"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 114
+    },
+    {
+      "name": "3D 工程原理短视频",
+      "desc": "策划并渲染 60–75 秒竖屏 3D 机械/工程原理讲解视频，含分镜与镜头脚本",
+      "url": "https://github.com/davidalfasunarna/3d-engineering-video-claude-skills/tree/main/skills/3d-engineering-video",
+      "category": "prompting",
+      "tags": [
+        "3D",
+        "工程科普",
+        "分镜"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 279
+    },
+    {
+      "name": "86 种讲解视频视觉风格",
+      "desc": "内置 86 种 Futurepedia 视觉风格与口播扩展，先预览 20 秒样片再生成讲解视频",
+      "url": "https://github.com/GODGOD126/opus-5-5-86-styles-in-motion/tree/main/SKILL.md",
+      "category": "prompting",
+      "tags": [
+        "视觉风格",
+        "讲解视频",
+        "风格库"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 135
+    },
+    {
+      "name": "Remotion 竖屏 Shorts",
+      "desc": "用内置 Remotion 模板把素材批量渲染为 1080×1920 竖屏短视频",
+      "url": "https://github.com/gitroomhq/postiz-content-skills/tree/main/skills/remotion-shorts",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "Shorts",
+        "9:16"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 103
+    },
+    {
+      "name": "RuiC 动效宣传片",
+      "desc": "一句话 brief 推导色板/字体/运动语法，按 BPM 小节生成 Remotion 动效宣传片",
+      "url": "https://github.com/HRuiCcc/RuiC-motion-reel/tree/main/SKILL.md",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "动效",
+        "BPM"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 216
+    },
+    {
+      "name": "SaaS 产品演示片",
+      "desc": "在 Remotion 中构建 20–45 秒 SaaS 产品演示短片，适配节拍与品牌换肤",
+      "url": "https://github.com/noamdorr/saas-product-demo-video/tree/main/skills/saas-product-demo-video",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "SaaS",
+        "产品演示"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 102
+    },
+    {
+      "name": "Remotion 营销大片",
+      "desc": "用 Remotion 组合式代码制作品牌发布片，含帧级时间轴、动态字幕与双画幅输出",
+      "url": "https://github.com/sub-level/marketing-videos/tree/main/.claude/skills/remotion-marketing-video",
+      "category": "remotion",
+      "tags": [
+        "Remotion",
+        "双画幅",
+        "动效字幕"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 131
+    },
+    {
+      "name": "长视频口误精剪",
+      "desc": "Whisper + 强制对齐精确定位静音与口误并收紧长录屏",
+      "url": "https://github.com/louisedesadeleer/cut-video/tree/main/SKILL.md",
+      "category": "subtitle",
+      "tags": [
+        "口误剪辑",
+        "强制对齐",
+        "长视频"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "video",
+      "hot": 133
+    },
+    {
+      "name": "电影感产品镜头",
+      "desc": "以斜俯特写、浅景深与缓慢运镜拍摄软件 UI 发布短片及同款静帧",
+      "url": "https://github.com/1weiho/skills/tree/main/skills/cinematic-shot",
+      "category": "animation",
+      "tags": [
+        "产品短片",
+        "镜头语言",
+        "UI 影像"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 254
+    },
+    {
+      "name": "交互机械仿真",
+      "desc": "一句话生成照片级物理机械交互 3D 单页仿真，并附 20–30 秒展示片",
+      "url": "https://github.com/AirsupHQ/machine-skill/tree/main/SKILL.md",
+      "category": "animation",
+      "tags": [
+        "3D 仿真",
+        "交互网页",
+        "机械",
+        "动画"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 950
+    },
+    {
+      "name": "手绘 2D 动画",
+      "desc": "纯 JavaScript 制作纸纹、排线质感的手绘短篇 2D 逐帧动画",
+      "url": "https://github.com/buildwithhanif/claude-animation-skill/tree/main/plugins/claude-animation/skills/claude-animation",
+      "category": "animation",
+      "tags": [
+        "手绘动画",
+        "2D",
+        "JavaScript"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 238
+    },
+    {
+      "name": "3D 渲染过程短片",
+      "desc": "用 three.js 让模型切换多种渲染质感，产出「制作过程」产品动效短片",
+      "url": "https://github.com/Moh4696/open-3d-skills/tree/main/skills/render-reel",
+      "category": "animation",
+      "tags": [
+        "three.js",
+        "3D 短片",
+        "渲染质感"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 906
+    },
+    {
+      "name": "滚动逐帧影片",
+      "desc": "滚动驱动逐帧播放预渲染运镜与产品旋转，构建滚动叙事网页段落",
+      "url": "https://github.com/Moh4696/open-3d-skills/tree/main/skills/scroll-film",
+      "category": "animation",
+      "tags": [
+        "滚动叙事",
+        "逐帧",
+        "Web 动效"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 906
+    },
+    {
+      "name": "SVG 角色动效",
+      "desc": "把任意 SVG 图形转成 60fps 可信动效，含眨眼、呼吸与全身表演",
+      "url": "https://github.com/rossark0/rossark-motion-skill/tree/main/SKILL.md",
+      "category": "animation",
+      "tags": [
+        "SVG 动画",
+        "60fps",
+        "角色动效"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1074
+    },
+    {
+      "name": "插画转 Live2D 模型",
+      "desc": "单张立绘或拆件图转可绑定 Live2D Cubism v5 模型，附 WebGL 预览与展示片",
+      "url": "https://github.com/shino369/live2d-from-image/tree/main/SKILL.md",
+      "category": "animation",
+      "tags": [
+        "Live2D",
+        "角色绑定",
+        "WebGL"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 287
+    },
+    {
+      "name": "代码动画动作音效",
+      "desc": "读取 HTML/GSAP/Three.js 时间轴与缓动曲线，程序化合成并对齐动作音效",
+      "url": "https://github.com/Shouzhuo03/Shouzhuo-SFX-skill/tree/main/shouzhuo-sfx",
+      "category": "animation",
+      "tags": [
+        "动效音效",
+        "GSAP",
+        "程序化音频",
+        "WAV"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 204
+    },
+    {
+      "name": "UI 线框揭幕短片",
+      "desc": "把单个 UI 组件包装成 8 秒倾斜线框自绘揭幕动画，用于发布与作品集",
+      "url": "https://github.com/willdphan/willphan-skills/tree/main/skills/ui-wireframe-reveal",
+      "category": "animation",
+      "tags": [
+        "UI 动效",
+        "线框",
+        "揭幕片"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 208
+    },
+    {
+      "name": "CNS 顶刊论文配图",
+      "desc": "面向 Cell/Nature/Science 的主图与结果图统一配色工程与校验",
+      "url": "https://github.com/daydayup-xq/cns-skills/tree/main/skills/cns-figure-skill",
+      "category": "dataviz",
+      "tags": [
+        "科研配图",
+        "CNS",
+        "主图",
+        "配色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 224
+    },
+    {
+      "name": "科研数据图",
+      "desc": "145 个配方与 3 套模板生成统计/建模数据图，兼顾语义与配色",
+      "url": "https://github.com/yjz211/vivid-illustration-skill/tree/main/channels/vivid-figure-skill",
+      "category": "dataviz",
+      "tags": [
+        "数据图",
+        "科研绘图",
+        "模板",
+        "配色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1382
+    },
+    {
+      "name": "精致 UI 舞台截图",
+      "desc": "把真实网页 UI 裁切或置于带圆角阴影的舞台，产出干净宣传截图",
+      "url": "https://github.com/1weiho/skills/tree/main/skills/clean-ui-shot",
+      "category": "design",
+      "tags": [
+        "UI 截图",
+        "产品视觉",
+        "舞台布光"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 254
+    },
+    {
+      "name": "StyleSeed 设计记忆",
+      "desc": "构建并保留项目 UI 设计 DNA，串联令牌、布局、渲染核验与设计评审",
+      "url": "https://github.com/bitjaru/styleseed/tree/main/skills/styleseed",
+      "category": "design",
+      "tags": [
+        "设计系统",
+        "设计令牌",
+        "UI 评审"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1120
+    },
+    {
+      "name": "论文静态主页",
+      "desc": "从 LaTeX 源码生成分节论文网页，保留编号、交叉引用与检索",
+      "url": "https://github.com/claesbackman/AI-research-feedback/tree/main/Skills/paper-website",
+      "category": "design",
+      "tags": [
+        "论文主页",
+        "静态网站",
+        "学术排版"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 715
+    },
+    {
+      "name": "去 AI 味界面",
+      "desc": "清除界面与图表文案中的 AI 套路样式，建立克制、一致的视觉语言",
+      "url": "https://github.com/gwevans/skills/tree/main/skills/deslop-ui",
+      "category": "design",
+      "tags": [
+        "UI 去 AI 味",
+        "界面审查",
+        "视觉规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 767
+    },
+    {
+      "name": "实体店铺品牌系统",
+      "desc": "从真实店铺照片提炼几何标志、门店轻改造、包装物料与社媒视觉系统",
+      "url": "https://github.com/kangarooking/kangarooking-skills/tree/main/storefront-to-brand-system",
+      "category": "design",
+      "tags": [
+        "品牌视觉",
+        "标志设计",
+        "包装",
+        "实体店"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 801
+    },
+    {
+      "name": "纯代码 3D 网页场景",
+      "desc": "不依赖模型文件，用程序化几何在 three.js 中构建建筑、载具与产品场景",
+      "url": "https://github.com/Moh4696/open-3d-skills/tree/main/skills/threejs-scene",
+      "category": "design",
+      "tags": [
+        "three.js",
+        "3D 网页",
+        "程序化建模"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 906
+    },
+    {
+      "name": "沉浸式走入式网页",
+      "desc": "让首屏通过滚动或拖拽把访客「走」进真实店铺、展厅等空间场景",
+      "url": "https://github.com/Motionsites-AI/walk-in-skill/tree/main/plugins/walk-in/skills/walk-in",
+      "category": "design",
+      "tags": [
+        "沉浸式网页",
+        "空间叙事",
+        "交互设计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 331
+    },
+    {
+      "name": "Draw.io 图表技能",
+      "desc": "用 Mermaid 或原生 XML 生成可编辑 .drawio 图表并导出 PNG/SVG/PDF",
+      "url": "https://github.com/jgraph/drawio-mcp/tree/main/plugins/claude-code/skills/drawio",
+      "category": "diagram",
+      "tags": [
+        "draw.io",
+        "Mermaid",
+        "流程图",
+        "架构图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 6044
+    },
+    {
+      "name": "交互式等距机械图解",
+      "desc": "单文件 HTML/SVG 绘制黑白等距线稿机械图，部件可点击并带实时读数",
+      "url": "https://github.com/MrBongoC/ai-iso-skill/tree/main/skills/iso-figure",
+      "category": "diagram",
+      "tags": [
+        "等距线稿",
+        "技术插画",
+        "HTML",
+        "SVG"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 417
+    },
+    {
+      "name": "科研架构图",
+      "desc": "系统/模型架构图 SVG 资产，支持 A/B 候选与可编辑 PPTX/SVG/PDF 交付",
+      "url": "https://github.com/yjz211/vivid-illustration-skill/tree/main/channels/vivid-architecture-diagram-skill",
+      "category": "diagram",
+      "tags": [
+        "架构图",
+        "SVG",
+        "PPTX",
+        "科研绘图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 1382
+    },
+    {
+      "name": "代码程序化绘画",
+      "desc": "不调用生图模型，用代码逐笔绘出 83 种画风（水墨、浮世绘、厚涂等）",
+      "url": "https://github.com/cloveric/claude-drawing-skill/tree/main/SKILL.md",
+      "category": "image-gen",
+      "tags": [
+        "程序化绘画",
+        "83 种画风",
+        "插画",
+        "代码艺术"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 789
+    },
+    {
+      "name": "3D 全息闪卡",
+      "desc": "一句话或参考图生成可拖转、带流光与景深层次的 3D 收藏卡网页",
+      "url": "https://github.com/HRuiCcc/RuiC-card-skill/tree/main/SKILL.md",
+      "category": "image-gen",
+      "tags": [
+        "3D 闪卡",
+        "Three.js",
+        "Blender",
+        "视觉设计"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 771
+    },
+    {
+      "name": "创作者封面工坊",
+      "desc": "结合标题、真人肖像与 IP 元素制作短视频/公众号平台封面与缩略图",
+      "url": "https://github.com/kangarooking/kangarooking-skills/tree/main/cover-skill",
+      "category": "image-gen",
+      "tags": [
+        "封面",
+        "缩略图",
+        "IP 视觉"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 801
+    },
+    {
+      "name": "拾景纸刊视觉",
+      "desc": "把日常照片转为克制的纸质刊物版式与图文排版视觉",
+      "url": "https://github.com/kangarooking/kangarooking-skills/tree/main/shijing-paper-zine",
+      "category": "image-gen",
+      "tags": [
+        "纸刊风",
+        "照片排版",
+        "视觉风格"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 801
+    },
+    {
+      "name": "图片风格蒸馏",
+      "desc": "从 1–3 张参考图蒸馏可复用中文提示词清单，并输出 3:2 风格蒸馏板",
+      "url": "https://github.com/liangdabiao/glm-image-skills/tree/main/image-style-distill",
+      "category": "image-gen",
+      "tags": [
+        "风格蒸馏",
+        "提示词",
+        "视觉分析"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 292
+    },
+    {
+      "name": "照片视觉身份证",
+      "desc": "拆解任意照片的构图、光影、色彩，产出 16:9 可视化分析板与反推提示词",
+      "url": "https://github.com/liangdabiao/glm-image-skills/tree/main/photo-visual-id",
+      "category": "image-gen",
+      "tags": [
+        "视觉分析",
+        "构图",
+        "配色",
+        "提示词"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 292
+    },
+    {
+      "name": "参考图造字体",
+      "desc": "由单张字标参考图提炼字形并产出可安装的 TTF/OTF 字体文件",
+      "url": "https://github.com/qianyushen/fonter-skill/tree/main/SKILL.md",
+      "category": "image-gen",
+      "tags": [
+        "字体设计",
+        "字标",
+        "TTF",
+        "OTF"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 346
+    },
+    {
+      "name": "文章视频封面设计",
+      "desc": "提炼摘要与受众，按公众号/小红书/视频平台画幅生成封面设计方案",
+      "url": "https://github.com/yang0/handraw-style/tree/master/skills/article-cover-designer",
+      "category": "image-gen",
+      "tags": [
+        "封面设计",
+        "公众号",
+        "多画幅"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 9056
+    },
+    {
+      "name": "手绘风格提示词库",
+      "desc": "内置 300+ 画风与主题色，批量产出封面、插图、海报、信息图与组图提示词",
+      "url": "https://github.com/yang0/handraw-style/tree/master/skills/handdraw-style-prompter",
+      "category": "image-gen",
+      "tags": [
+        "手绘风",
+        "提示词",
+        "封面",
+        "信息图"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 9056
+    },
+    {
+      "name": "极简海报提示词",
+      "desc": "按主题、受众、内容密度与主题色输出结构化 AI 海报提示词",
+      "url": "https://github.com/yang0/handraw-style/tree/master/skills/poster-prompt-generator",
+      "category": "image-gen",
+      "tags": [
+        "海报",
+        "提示词",
+        "排版",
+        "配色"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 9056
+    },
+    {
+      "name": "可探索 Beamer 幻灯片",
+      "desc": "论文转 LaTeX Beamer 演示稿，用 TikZ 分阶段推演并逐页校验",
+      "url": "https://github.com/claesbackman/AI-research-feedback/tree/main/Skills/explorable-beamer",
+      "category": "ppt",
+      "tags": [
+        "Beamer",
+        "LaTeX",
+        "学术演讲",
+        "PDF"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 715
+    },
+    {
+      "name": "可探索论文演讲 Deck",
+      "desc": "论文转 Quarto reveal.js 演讲稿，一页一观点并配可交互分步图表",
+      "url": "https://github.com/claesbackman/AI-research-feedback/tree/main/Skills/explorable-deck",
+      "category": "ppt",
+      "tags": [
+        "reveal.js",
+        "Quarto",
+        "学术演讲",
+        "HTML"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 715
+    },
+    {
+      "name": "蓝色看板汇报 PPT",
+      "desc": "36 页蓝色数据看板模板库拼装中文述职/季度汇报 PPT，原生图表可编辑",
+      "url": "https://github.com/dminghao12-dotcom/bluewhite-ppt-skills/tree/main/blue-report-ppt",
+      "category": "ppt",
+      "tags": [
+        "PPTX",
+        "工作汇报",
+        "模板库",
+        "原生图表"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 304
+    },
+    {
+      "name": "科研汇报 PPT",
+      "desc": "论文与实验数据转可编辑科研 PPT，含学者红/学术蓝模板与主图精读",
+      "url": "https://github.com/dminghao12-dotcom/bluewhite-ppt-skills/tree/main/research-ppt-skill",
+      "category": "ppt",
+      "tags": [
+        "科研PPT",
+        "PPTX",
+        "组会",
+        "答辩"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "visual",
+      "hot": 304
+    },
+    {
+      "name": "结构层去 AI 味二遍修",
+      "desc": "针对叙事结构与话语层 AI 痕迹的第二遍深度去味，基于 StoryScope 研究",
+      "url": "https://github.com/JensHeitmann/humanizer-stack/tree/main/skills/structural-humanizer",
+      "category": "humanizer",
+      "tags": [
+        "去AI味",
+        "结构编辑",
+        "叙事",
+        "话语分析"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 428
+    },
+    {
+      "name": "Sloptrim 去 AI 味精修",
+      "desc": "71 种 AI 腔模式 + 本地检测器，分模式清理并重建自然人声",
+      "url": "https://github.com/seyedehsanhadi/sloptrim/tree/main/SKILL.md",
+      "category": "humanizer",
+      "tags": [
+        "去AI味",
+        "AI腔检测",
+        "文风重建",
+        "保真"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 459
+    },
+    {
+      "name": "3D/CG 顶会论文写作",
+      "desc": "面向 NeRF/3DGS/SLAM/CAD 等计算机图形学论文的学术写作方法论",
+      "url": "https://github.com/jaccen/Awesome-Gaussian-Skills/tree/main/skills/cg-paper-writing",
+      "category": "longform",
+      "tags": [
+        "学术论文",
+        "计算机图形学",
+        "3DGS",
+        "顶会"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 253
+    },
+    {
+      "name": "大师课长篇讲解稿",
+      "desc": "以连续论证贯穿课件的长篇讲授稿写法与页面节奏设计",
+      "url": "https://github.com/thu-maic/openmaic/tree/main/skills/agent-runtime/lecture-style",
+      "category": "longform",
+      "tags": [
+        "讲解稿",
+        "课程",
+        "长篇论证",
+        "教育"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 49444
+    },
+    {
+      "name": "实验报告写作",
+      "desc": "跨学科实验与课程报告的结构、润色与模板适配",
+      "url": "https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/lab-report-writer",
+      "category": "longform",
+      "tags": [
+        "实验报告",
+        "学术",
+        "课程",
+        "结构化"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 382
+    },
+    {
+      "name": "理解优先长篇研究报告",
+      "desc": "将多轮调研、架构评审与决策过程重组为可读的长篇报告",
+      "url": "https://github.com/shareai-lab/shareai-skills/tree/main/research-analysis/understanding-first-report",
+      "category": "longform",
+      "tags": [
+        "研究报告",
+        "调研",
+        "结构化叙事",
+        "长文"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 326
+    },
+    {
+      "name": "非虚构图书论证架构师",
+      "desc": "以可追溯论证地图与事实登记册规划并起草非虚构书稿",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills/book-nonfiction-architect",
+      "category": "longform",
+      "tags": [
+        "非虚构",
+        "图书",
+        "论证地图",
+        "长篇"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "创意非虚构写作",
+      "desc": "以文学技法写真实事件，覆盖个人随笔、文学纪实与叙事非虚构",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/creative-nonfiction",
+      "category": "longform",
+      "tags": [
+        "创意非虚构",
+        "随笔",
+        "文学纪实",
+        "叙事"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "回忆录叙事写作",
+      "desc": "从原始记忆到结构化回忆录，处理真实与叙事、情感距离与伦理",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/memoir-writer",
+      "category": "longform",
+      "tags": [
+        "回忆录",
+        "个人叙事",
+        "写作伦理",
+        "结构"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "Substack 长篇专栏写作",
+      "desc": "面向订阅制通讯的长篇选题、论证展开与读者留存写法",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/marketing-sales/substack-writer",
+      "category": "longform",
+      "tags": [
+        "Newsletter",
+        "专栏",
+        "长文",
+        "订阅内容"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "一体化科研写作流程",
+      "desc": "单技能整合文献综合、论文规划、引文核查、评审与修订",
+      "url": "https://github.com/DuBaoxu/distillation-skills/tree/main/academic-research-skills",
+      "category": "methodology",
+      "tags": [
+        "科研写作",
+        "Zotero",
+        "引文核查",
+        "修订"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 102
+    },
+    {
+      "name": "中文公文国标写作与排版",
+      "desc": "公文全流程起草审校，含 GB/T 9704 国标 Word 排版与去 AI 味",
+      "url": "https://github.com/gongyu0918-debug/chinese-official-writing-skill/tree/main/chinese-official-writing",
+      "category": "methodology",
+      "tags": [
+        "公文",
+        "国标排版",
+        "审校",
+        "中文"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 109
+    },
+    {
+      "name": "中国专利与软著撰写",
+      "desc": "从 AI/大数据方案生成权利要求书、说明书、摘要与软著材料",
+      "url": "https://github.com/jaccen/Awesome-Gaussian-Skills/tree/main/skills/patent-software-ip",
+      "category": "methodology",
+      "tags": [
+        "专利",
+        "软著",
+        "权利要求",
+        "技术交底"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 253
+    },
+    {
+      "name": "11ty 技术文档编写规范",
+      "desc": "覆盖 Eleventy 模板、shortcodes、JSDoc 与 Markdown 的文档规范",
+      "url": "https://github.com/nvidia/elements/tree/main/.agents/skills/authoring-documentation",
+      "category": "methodology",
+      "tags": [
+        "技术文档",
+        "11ty",
+        "JSDoc",
+        "规范"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 126
+    },
+    {
+      "name": "内容事实核查",
+      "desc": "在创作与评审阶段核验事实、降低幻觉并标注不确定处",
+      "url": "https://github.com/thu-maic/openmaic/tree/main/skills/agent-runtime/fact-check",
+      "category": "methodology",
+      "tags": [
+        "事实核查",
+        "准确性",
+        "抗幻觉",
+        "审校"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 49444
+    },
+    {
+      "name": "课程稿件专业编辑",
+      "desc": "对已有课程进行结构重组、修订与润色的专业编辑流程",
+      "url": "https://github.com/thu-maic/openmaic/tree/main/skills/agent-runtime/pro-editing",
+      "category": "methodology",
+      "tags": [
+        "课程编辑",
+        "结构重组",
+        "润色",
+        "审校"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 49444
+    },
+    {
+      "name": "OpenSpec 产品文档文风规范",
+      "desc": "行动优先、可扫描、无废话的产品文档起草与改写规范",
+      "url": "https://github.com/fission-ai/openspec/tree/main/.agents/skills/write-openspec-docs",
+      "category": "methodology",
+      "tags": [
+        "技术文档",
+        "文风指南",
+        "信息架构",
+        "可扫描"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 77921
+    },
+    {
+      "name": "申论精细批改与改写",
+      "desc": "按采分点批改申论小题与大作文并支持多轮改写",
+      "url": "https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/civil-service-essay-grader",
+      "category": "methodology",
+      "tags": [
+        "申论",
+        "批改",
+        "采分点",
+        "公文写作"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 382
+    },
+    {
+      "name": "分级概念讲解法",
+      "desc": "按 ELI5 到研究生四级难度，用类比与多例解释复杂概念",
+      "url": "https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/concept-explainer",
+      "category": "methodology",
+      "tags": [
+        "概念讲解",
+        "分级",
+        "类比",
+        "AI教育"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 382
+    },
+    {
+      "name": "有据可查研究简报",
+      "desc": "轻量资料综合与来源核验，产出带证据链的研究简报",
+      "url": "https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/research-brief-skill",
+      "category": "methodology",
+      "tags": [
+        "研究简报",
+        "来源核验",
+        "综合",
+        "证据链"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 382
+    },
+    {
+      "name": "教研与教学文书写作",
+      "desc": "撰写并润色说课稿、教学设计、教研材料等正式教学文书",
+      "url": "https://github.com/mingchen666/Reviva/tree/main/electron/builtin-assets/skills/teaching-document-writing-skill",
+      "category": "methodology",
+      "tags": [
+        "教学文书",
+        "说课稿",
+        "教研",
+        "中文"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 382
+    },
+    {
+      "name": "平台原生内容改写",
+      "desc": "按微信、HN、Reddit、X 等社区语境改写技术内容",
+      "url": "https://github.com/shareai-lab/shareai-skills/tree/main/content-publishing/media-writer",
+      "category": "methodology",
+      "tags": [
+        "平台适配",
+        "技术传播",
+        "内容改写",
+        "社区调性"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 326
+    },
+    {
+      "name": "五视角学术同行评审",
+      "desc": "模拟主编、三位审稿人与反向辩护人产出结构化评审意见",
+      "url": "https://github.com/timpara/opencode-academic-research/tree/main/skills/academic-paper-reviewer",
+      "category": "methodology",
+      "tags": [
+        "同行评审",
+        "论文",
+        "学术",
+        "审稿"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 109
+    },
+    {
+      "name": "学术论文同行评审反馈",
+      "desc": "从方法严谨性、论证结构与证据质量输出可执行评审意见",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/academic-paper-review",
+      "category": "methodology",
+      "tags": [
+        "同行评审",
+        "方法学",
+        "论证",
+        "反馈"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "学术写作全指南",
+      "desc": "覆盖学位论文结构、IMRaD、文献综述、引文管理与学术声线",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/academic-writer",
+      "category": "methodology",
+      "tags": [
+        "学术写作",
+        "IMRaD",
+        "文献综述",
+        "引文"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "教育内容创作方法论",
+      "desc": "面向教学场景设计解释结构、示例梯度与练习衔接的内容创作",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/education/educational-content-creator",
+      "category": "methodology",
+      "tags": [
+        "AI教育",
+        "内容创作",
+        "教学设计",
+        "解释"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "出版前终校勘误",
+      "desc": "逐项检查拼写、语法、标点与排版错误并给出标注修改说明",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/skills/writing/proofreading",
+      "category": "methodology",
+      "tags": [
+        "终校",
+        "校对",
+        "标点",
+        "勘误"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "技术写作代理",
+      "desc": "面向工程受众的技术说明、规范与操作文档写作方法",
+      "url": "https://github.com/ferroxlabs/wayland/tree/main/src/process/resources/skills-library/bodies/agents/engineering/technical-writer",
+      "category": "methodology",
+      "tags": [
+        "技术写作",
+        "说明书",
+        "工程文档",
+        "清晰度"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 623
+    },
+    {
+      "name": "零基础教程包编写法",
+      "desc": "从主题或资料生成自适应调研、课程式大纲与分章教程包",
+      "url": "https://github.com/yaojingang/yao-open-skills/tree/main/skills/yao-tutorial-skill",
+      "category": "methodology",
+      "tags": [
+        "教程",
+        "课程设计",
+        "分章写作",
+        "方法论"
+      ],
+      "icon": "",
+      "bg": "",
+      "tool": "writing",
+      "hot": 1343
     }
   ],
   "categories": [
